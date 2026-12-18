@@ -60,9 +60,9 @@ def head(title, desc, page_class=""):
 <meta property="og:image:alt" content="Código com IA: curso online de codificação agêntica para devs júnior">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="theme-color" content="#16181c">
+<meta name="theme-color" content="#faf7fa">
 <script>try{var t=localStorage.getItem("curso-ia-theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=3">
+<link rel="stylesheet" href="assets/style.css?v=4">
 </head>
 <body%s>
 """ % (esc(title), esc(desc), esc(title), esc(desc), (' class="%s"' % page_class) if page_class else "")
@@ -219,8 +219,8 @@ def build_index():
       <div class="card card-solid">
         <span class="tag" style="background:rgba(255,255,255,.12);color:#fff">Projeto final</span>
         <h3 style="font-family:var(--serif);font-weight:400;font-size:26px;color:#fff">Uma feature real, de ponta a ponta</h3>
-        <p style="color:#c9c4b9;margin-bottom:14px">Em dupla: feature em produto real ou app pequeno e útil, com 3 PRs revisados por outra dupla, postmortem honesto e demo de 5 minutos.</p>
-        <a href="projeto.html" style="color:#ffb38f;font-weight:600;font-size:14.5px">Ver projeto e avaliação →</a>
+        <p style="color:#f6f0fa;margin-bottom:14px">Em dupla: feature em produto real ou app pequeno e útil, com 3 PRs revisados por outra dupla, postmortem honesto e demo de 5 minutos.</p>
+        <a href="projeto.html" style="color:#ffe3ee;font-weight:600;font-size:14.5px">Ver projeto e avaliação →</a>
       </div>
       <div class="card">
         <span class="tag">Avaliação</span>

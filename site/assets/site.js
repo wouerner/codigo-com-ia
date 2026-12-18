@@ -32,7 +32,7 @@
     themeBtn.setAttribute("title", dark ? "Tema claro" : "Tema escuro");
     themeBtn.setAttribute("aria-pressed", dark ? "true" : "false");
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", dark ? "#111419" : "#16181c");
+    if (meta) meta.setAttribute("content", dark ? "#120e1a" : "#faf7fa");
   }
   paintThemeButton();
   if (themeBtn) {
