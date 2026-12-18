@@ -63,7 +63,7 @@ WEEK_1 = {
  ],
  "proximo": "Ler o guia de apoio, trazer o prompts.md concluído e começar a pensar em critérios de aceite: na Semana 2 eles viram contrato escrito.",
  "slides": [
-   {"kind": "title", "kicker": "Semana 1 de 8", "title": "Prompt engineering e como a IA funciona", "sub": "O que é, como funciona e por que critérios de aceite mudam a resposta."},
+   {"kind": "title", "kicker": "Semana 1 de 7", "title": "Prompt engineering e como a IA funciona", "sub": "O que é, como funciona e por que critérios de aceite mudam a resposta."},
    {"kind": "big", "text": "Prompt engineering é <em>comunicação técnica</em>: contexto, tarefa, restrição e prova."},
    {"kind": "bullets", "title": "O que é, e o que não é", "items": ["É organizar instrução, contexto, exemplos e formato para obter uma resposta útil", "Não é palavra mágica nem truque secreto", "É iterativo: pede, verifica, aponta a diferença, pede de novo", "É a primeira camada de controle sobre um agente"]},
    {"kind": "big", "text": "O modelo não sabe. Ele <em>prevê</em> a continuação mais provável."},

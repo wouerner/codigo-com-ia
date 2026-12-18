@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Pagina de ideias para as aulas praticas, alinhada as 8 semanas."""
+"""Pagina de ideias para as aulas praticas, alinhada as 7 semanas."""
 
 
 def build_praticas(ctx):
@@ -332,52 +332,6 @@ def build_praticas(ctx):
                 },
             ],
         },
-        {
-            "n": 8,
-            "title": "Demo e carreira",
-            "intro": "Transformar o projeto em prova de processo: demo curta, postmortem honesto e conversa de entrevista.",
-            "praticas": [
-                {
-                    "t": "Demo de cinco minutos",
-                    "tempo": "30 min",
-                    "treina": "contar o problema e a prova, não listar tecnologia.",
-                    "partida": "O projeto final da dupla, já rodando localmente.",
-                    "passos": [
-                        "Monte o roteiro: problema, o que a pessoa faz, prova de que funciona, uma decisão difícil.",
-                        "Ensaie uma vez cronometrado, com uma pessoa de fora assistindo.",
-                        "Corte tudo o que não ajuda a entender o valor ou a prova.",
-                    ],
-                    "olhe": "demo que começa pela stack perde a plateia; comece pelo problema de quem usa.",
-                    "variacao": "Faça a demo sem compartilhar tela e veja se a história continua de pé.",
-                },
-                {
-                    "t": "Postmortem de uma página",
-                    "tempo": "25 min",
-                    "treina": "assumir decisão e aprendizado, inclusive o que a IA fez.",
-                    "partida": "O histórico de commits e PRs do projeto final.",
-                    "passos": [
-                        "Escreva o que funcionou, o que não funcionou e o que faria diferente.",
-                        "Liste o que o agente fez e o que você decidiu ou corrigiu.",
-                        "Escolha um erro e explique como você o detectou, não só como o consertou.",
-                    ],
-                    "olhe": "postmortem sem erro concreto é release note; o valor está na decisão que você mudaria.",
-                    "variacao": "Troque com outra dupla e peça uma pergunta sobre a decisão mais difícil.",
-                },
-                {
-                    "t": "Entrevista técnica do próprio projeto",
-                    "tempo": "30 min",
-                    "treina": "propriedade sobre o que entregou.",
-                    "partida": "O repositório do projeto final, fechado.",
-                    "passos": [
-                        "Responda de memória: por que essa estrutura, qual o caso de borda mais difícil, o que quebraria primeiro.",
-                        "Abra o código e confira onde sua memória falhou.",
-                        "Reescreva em três frases a decisão que você não soube explicar.",
-                    ],
-                    "olhe": "se você não sabe defender uma linha gerada por IA, ela ainda não é sua.",
-                    "variacao": "Peça a alguém para fazer cinco perguntas de entrevista sobre o projeto, sem aviso.",
-                },
-            ],
-        },
     ]
 
     sections = []
@@ -435,17 +389,17 @@ def build_praticas(ctx):
     )
 
     doc = head(
-        "Aulas práticas: 24 ideias para exercitar · Código com IA",
+        "Aulas práticas: 21 ideias para exercitar · Código com IA",
         "Banco de ideias de aulas práticas para o curso: três exercícios por semana, com o que treinam, ponto de partida, passos, o que observar e variação mais difícil. Mais seis aquecimentos de 5 minutos e um checklist para criar a sua própria prática.",
     )
     doc += header("recursos")
     doc += """
 <header class="page-hero"><div class="wrap">
   <p class="eyebrow">Materiais de apoio · Banco de ideias</p>
-  <h1>Aulas práticas: 24 ideias para exercitar</h1>
+  <h1>Aulas práticas: 21 ideias para exercitar</h1>
   <p class="lead">Três práticas por semana, alinhadas ao exercício oficial, para sair do “assistir aula” e construir. Cada ideia diz o que treina, por onde começar, o que observar e como dificultar. Use a sugestão da semana ou adapte ao seu contexto.</p>
   <div class="meta-row">
-    <span class="chip"><b>24</b> práticas</span>
+    <span class="chip"><b>21</b> práticas</span>
     <span class="chip"><b>6</b> aquecimentos</span>
     <span class="chip"><b>20–30 min</b> cada</span>
     <a class="chip" href="recursos.html" style="text-decoration:none">← Recursos</a>
@@ -491,7 +445,7 @@ def build_praticas(ctx):
       <li><b>Circule com uma pergunta só.</b> “O que prova que isso funciona?” resolve mais do que uma explicação de cinco minutos.</li>
       <li><b>Feche com duas duplas.</b> Uma demo de um minuto cada, do que funcionou e do que travou. O aprendizado está na comparação.</li>
     </ul>
-    <div class="callout tip" style="margin-top:20px"><p><b>Ligação com o resto do curso:</b> cada prática termina em um artefato que serve para a entrega da semana. O exercício oficial está na <a href="index.html#semanas">página da semana</a>; os critérios de avaliação estão no <a href="projeto.html#avaliacao">projeto</a>.</p></div>
+    <div class="callout tip" style="margin-top:20px"><p><b>Ligação com o resto do curso:</b> cada prática termina em um artefato que serve para a entrega da semana. O exercício oficial está na <a href="index.html#semanas">página da semana</a>.</p></div>
   </section>
 
   <div class="pager">
@@ -510,7 +464,6 @@ def build_praticas(ctx):
   <a href="#semana-5">Semana 5 · Revisão</a>
   <a href="#semana-6">Semana 6 · Debug</a>
   <a href="#semana-7">Semana 7 · Refatoração</a>
-  <a href="#semana-8">Semana 8 · Demo</a>
   <a href="#aquecimentos">Aquecimentos</a>
   <a href="#montar">Montar a sua</a>
   <a href="#instrutor">Para o instrutor</a>

@@ -54,7 +54,7 @@ WEEKS_1_4 = [
  ],
  "proximo": "Trazer uma spec de uma funcionalidade real do seu projeto e o AGENTS.md dele, se já existir, para as próximas semanas.",
  "slides": [
-   {"kind": "title", "kicker": "Semana 2 de 8", "title": "Do desejo à especificação", "sub": "Transforme o pedido vago em um contrato verificável."},
+   {"kind": "title", "kicker": "Semana 2 de 7", "title": "Do desejo à especificação", "sub": "Transforme o pedido vago em um contrato verificável."},
    {"kind": "big", "text": "Código é barato de gerar. <em>Clareza</em> é o que ficou caro."},
    {"kind": "bullets", "title": "O que uma boa spec responde", "items": ["O que entra: exemplos de dados reais", "O que sai: formato, códigos de resposta, mensagens", "O que impede: validações e limites", "O que não é o problema agora"]},
    {"kind": "cols", "title": "Critério de verdade", "left_title": "Não é critério", "left": ["'Deve ser seguro'", "'Deve ser rápido'", "'Interface amigável'", "'Trata bem os erros'"], "right_title": "É critério", "right": ["'Senha menor que 8 é recusada'", "'Lista de 100 itens responde em 1s'", "'Botão aparece desabilitado sem e-mail'", "'Erro mostra mensagem e código da linha'"]},
@@ -117,7 +117,7 @@ WEEKS_1_4 = [
  ],
  "proximo": "Deixar o projeto com o AGENTS.md pronto para a semana 4, quando a primeira feature será implementada de verdade.",
  "slides": [
-   {"kind": "title", "kicker": "Semana 3 de 8", "title": "Contexto é tudo", "sub": "Regras do projeto, referências e contexto cirúrgico."},
+   {"kind": "title", "kicker": "Semana 3 de 7", "title": "Contexto é tudo", "sub": "Regras do projeto, referências e contexto cirúrgico."},
    {"kind": "big", "text": "O agente só sabe o que você <em>mostra</em>."},
    {"kind": "bullets", "title": "O que o agente precisa ver", "items": ["Como rodar e testar o projeto", "Stack, versões e convenções que o time segue", "Os arquivos que importam para essa tarefa", "Um exemplo de algo parecido já feito no repositório"]},
    {"kind": "cols", "title": "AGENTS.md: o que entra e o que não entra", "left_title": "Entra", "left": ["Comandos para rodar e testar", "Convenções com exemplo concreto", "'Nunca' que protege produção", "Checklist de fim de tarefa"], "right_title": "Fica de fora", "right": ["História da empresa", "Jargão motivacional", "'Código limpo e escalável'", "Senha, token e credencial"]},
@@ -181,7 +181,7 @@ WEEKS_1_4 = [
  ],
  "proximo": "Trazer o PR aberto para a Semana 5. Vamos revisar o seu e os dos colegas.",
  "slides": [
-   {"kind": "title", "kicker": "Semana 4 de 8", "title": "Ciclo agêntico na prática", "sub": "Teste primeiro, agente depois, commits pequenos."},
+   {"kind": "title", "kicker": "Semana 4 de 7", "title": "Ciclo agêntico na prática", "sub": "Teste primeiro, agente depois, commits pequenos."},
    {"kind": "bullets", "title": "O ciclo que você vai repetir pelo resto da carreira", "items": ["Entender o problema e os critérios", "Escrever o teste que falha", "Pedir ao agente a menor implementação que passa", "Rodar, ler o diff, commit", "Revisar de novo antes do PR"]},
    {"kind": "big", "text": "A IA leva o crédito. Você leva a <em>garantia</em>."},
    {"kind": "bullets", "title": "Por que teste vem antes", "items": ["'Pronto' deixa de ser opinião do modelo", "O agente não tem permissão de mudar o alvo", "Se ele quebrar algo antigo, você percebe na hora", "O commit fica pequeno de forma natural"]},

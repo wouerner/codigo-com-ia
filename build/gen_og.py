@@ -112,7 +112,7 @@ def main():
     d.text((72, 432), "Curso online de codificação agêntica para devs júnior.", font=sans, fill=INK2)
 
     x, y = 72, 500
-    for label in ["8 semanas", "encontros ao vivo", "exercícios práticos", "slides por aula"]:
+    for label in ["7 semanas", "encontros ao vivo", "exercícios práticos", "slides por aula"]:
         tw = d.textlength(label, font=chip)
         d.rounded_rectangle((x, y, x + tw + 36, y + 46), radius=23, fill=(255, 255, 255), outline=LINE, width=2)
         d.text((x + 18, y + 23), label, font=chip, fill=INK, anchor="lm")

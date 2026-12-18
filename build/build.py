@@ -74,7 +74,6 @@ def header(active=""):
         ("requisitos.html", "Requisitos", "requisitos"),
         ("index.html#semanas", "Semanas", "semanas"),
         ("slides.html", "Slides", "slides"),
-        ("projeto.html", "Projeto final", "projeto"),
         ("recursos.html", "Recursos", "recursos"),
     ]
     out = ['<header class="site-header"><div class="wrap">']
@@ -93,7 +92,7 @@ def header(active=""):
 def footer():
     return """<footer class="site-footer"><div class="wrap">
 <div><b>Código com IA</b> · Curso online de codificação agêntica para devs júnior. Feito na Polônia, em português.</div>
-<div>8 semanas · encontros ao vivo · prática semanal</div>
+<div>7 semanas · encontros ao vivo · prática semanal</div>
 </div></footer>
 <script src="assets/site.js?v=3"></script>
 """
@@ -115,21 +114,20 @@ def build_index():
 
     doc = head(
         "Código com IA · Curso de codificação agêntica para devs júnior",
-        "Curso online de 8 semanas para desenvolvedores júnior: aprenda a dirigir agentes de IA com especificação, testes, revisão e projeto real. Aulas, exercícios e slides.",
+        "Curso online de 7 semanas para desenvolvedores júnior: aprenda a dirigir agentes de IA com especificação, testes, revisão e prática real. Aulas, exercícios e slides.",
     )
     doc += header("curso")
     doc += """
 <main>
 <section class="hero">
   <div class="wrap">
-    <p class="eyebrow">Curso online · 8 semanas · encontros ao vivo</p>
+    <p class="eyebrow">Curso online · 7 semanas · encontros ao vivo</p>
     <h1>Código com IA:<br>do prompt ao <em>deploy</em></h1>
     <p class="lead">Um curso para devs júnior entrarem na era da codificação agêntica sem virar apertadores de botão. Você aprende a dirigir o agente: dar contexto, escrever testes, revisar com critério e entregar uma feature de verdade.</p>
     <div class="meta-row">
-      <span class="chip"><b>8</b> encontros ao vivo</span>
+      <span class="chip"><b>7</b> encontros ao vivo</span>
       <span class="chip"><b>90 min</b> por encontro</span>
       <span class="chip"><b>2–3 h</b> de prática por semana</span>
-      <span class="chip"><b>Projeto final</b> em dupla</span>
     </div>
     <div class="meta-row" style="margin-top:26px">
       <a href="semana-1.html" style="background:var(--solid);color:#fff;text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600;font-size:14.5px">Começar pela Semana 1</a>
@@ -161,7 +159,7 @@ def build_index():
 <section id="semanas" style="background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
   <div class="wrap">
     <div class="section-head">
-      <h2>As 8 semanas</h2>
+      <h2>As 7 semanas</h2>
       <p>Cada semana tem aula, exercício prático e um baralho de slides próprio.</p>
     </div>
     <div class="grid cols-4">
@@ -186,7 +184,7 @@ def build_index():
       <div class="card">
         <span class="tag">Formato</span>
         <h3>Online, ao vivo e com prática</h3>
-        <p style="margin-bottom:14px">Os encontros acontecem online, uma vez por semana, com 90 minutos. Entre um encontro e outro, cada pessoa faz de 2 a 3 horas de exercício no próprio repositório. O projeto final é em dupla e tem revisão cruzada entre as duplas.</p>
+        <p style="margin-bottom:14px">Os encontros acontecem online, uma vez por semana, com 90 minutos. Entre um encontro e outro, cada pessoa faz de 2 a 3 horas de exercício no próprio repositório, com revisões entre colegas.</p>
         <ul class="ticks">
           <li>Turma pequena: 15 a 25 pessoas</li>
           <li>Exercícios em evolução: cada semana usa o que a anterior produziu</li>
@@ -207,32 +205,7 @@ def build_index():
       <div class="card"><span class="tag">Sem 3–4</span><h3>Dirigir o agente</h3><p>Dar contexto cirúrgico, planejar antes de codar e implementar com teste primeiro, em commits pequenos.</p></div>
       <div class="card"><span class="tag">Sem 5–6</span><h3>Revisar e depurar</h3><p>Achar defeito em código que parece pronto e consertar bug com reprodução, hipótese e prova.</p></div>
       <div class="card"><span class="tag">Sem 7</span><h3>Refatorar com rede</h3><p>Mexer em legado sem quebrar comportamento, usando testes de caracterização e passos reversíveis.</p></div>
-      <div class="card"><span class="tag">Sem 8</span><h3>Entregar e contar</h3><p>Demo de 5 minutos, postmortem honesto e portfólio que mostra processo, não só tecnologia.</p></div>
       <div class="card"><span class="tag">Sempre</span><h3>Assinar o que entrega</h3><p>Transparência sobre o que a IA fez e responsabilidade sobre cada linha do PR.</p></div>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="grid cols-2">
-      <div class="card card-solid">
-        <span class="tag" style="background:rgba(255,255,255,.12);color:#fff">Projeto final</span>
-        <h3 style="font-family:var(--serif);font-weight:400;font-size:26px;color:#fff">Uma feature real, de ponta a ponta</h3>
-        <p style="color:#f6f0fa;margin-bottom:14px">Em dupla: feature em produto real ou app pequeno e útil, com 3 PRs revisados por outra dupla, postmortem honesto e demo de 5 minutos.</p>
-        <a href="projeto.html" style="color:#ffe3ee;font-weight:600;font-size:14.5px">Ver projeto e avaliação →</a>
-      </div>
-      <div class="card">
-        <span class="tag">Avaliação</span>
-        <h3 style="font-family:var(--serif);font-weight:400;font-size:26px">Como a nota é composta</h3>
-        <table style="margin-top:10px">
-          <tr><td>Exercícios semanais</td><td style="text-align:right"><b>40%</b></td></tr>
-          <tr><td>Projeto final</td><td style="text-align:right"><b>35%</b></td></tr>
-          <tr><td>Participação nas revisões</td><td style="text-align:right"><b>15%</b></td></tr>
-          <tr><td>Postmortem</td><td style="text-align:right"><b>10%</b></td></tr>
-        </table>
-        <a href="projeto.html#avaliacao" style="font-weight:600;font-size:14.5px">Ver rubrica completa →</a>
-      </div>
     </div>
   </div>
 </section>
@@ -388,7 +361,7 @@ def build_week(w):
         material_html,
         esc(w["proximo"]),
         '<a href="semana-%d.html"><small>← Anterior</small>Semana %d · %s</a>' % (n - 1, n - 1, WEEKS[n - 2]["title"] if n > 1 else ""),
-        '<a class="next" href="semana-%d.html"><small>Próxima →</small>Semana %d · %s</a>' % (n + 1, n + 1, WEEKS[n]["title"]) if n < 8 else '<a class="next" href="projeto.html"><small>Próxima →</small>Projeto final e avaliação</a>',
+        '<a class="next" href="semana-%d.html"><small>Próxima →</small>Semana %d · %s</a>' % (n + 1, n + 1, WEEKS[n]["title"]) if n < 7 else '<a class="next" href="recursos.html"><small>Próxima →</small>Recursos e materiais de apoio</a>',
         "\n".join('<a href="#%s">%s</a>' % (a, esc(b)) for a, b in toc),
     )
     if n == 1:
@@ -610,7 +583,7 @@ def build_recursos():
   <section id="materiais" style="padding:0">
     <h2 style="margin-top:0">Materiais de apoio</h2>
     <div class="grid cols-3" style="margin-top:18px">
-      <a class="week-card" href="aulas-praticas.html"><span class="week-num">PRÁTICAS</span><h3>Aulas práticas: 24 ideias</h3><p>Três exercícios por semana, com ponto de partida, passos, o que observar e variação. Mais seis aquecimentos de 5 minutos.</p><span class="arrow">Abrir banco de ideias →</span></a>
+      <a class="week-card" href="aulas-praticas.html"><span class="week-num">PRÁTICAS</span><h3>Aulas práticas: 21 ideias</h3><p>Três exercícios por semana, com ponto de partida, passos, o que observar e variação. Mais seis aquecimentos de 5 minutos.</p><span class="arrow">Abrir banco de ideias →</span></a>
       <a class="week-card" href="material-semana-1.html"><span class="week-num">SEMANA 1</span><h3>Prompt engineering com exemplos</h3><p>Anatomia do prompt, template copiável, cinco comparações lado a lado e checklist antes de enviar.</p><span class="arrow">Abrir guia →</span></a>
       <a class="week-card" href="requisitos.html"><span class="week-num">AMBIENTE</span><h3>Requisitos e agentes gratuitos</h3><p>Instalação do opencode, requisitos de máquina, checklist e alternativas com uso gratuito.</p><span class="arrow">Preparar ambiente →</span></a>
     </div>
@@ -680,7 +653,7 @@ def build_recursos():
   </section>
 
   <div class="pager">
-    <a href="projeto.html"><small>← Anterior</small>Projeto final e avaliação</a>
+    <a href="semana-7.html"><small>← Anterior</small>Semana 7 · Manter e evoluir</a>
     <a class="next" href="index.html"><small>Próxima →</small>Voltar ao início do curso</a>
   </div>
 </main>
@@ -753,7 +726,6 @@ def main():
     for w in WEEKS:
         build_week(w)
     build_slides()
-    build_projeto()
     build_recursos()
     build_material1({"head": head, "header": header, "footer": footer, "code_block": code_block, "esc": esc, "write": write})
     build_requisitos({"head": head, "header": header, "footer": footer, "code_block": code_block, "esc": esc, "write": write})
