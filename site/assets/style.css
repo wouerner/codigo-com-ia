@@ -186,6 +186,7 @@ h3 { font-size: 18px; letter-spacing: -.01em; margin: 0 0 8px; }
 .page-hero .lead { font-size: 18px; margin-bottom: 20px; }
 
 .article { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 56px; padding: 48px 0 72px; align-items: start; }
+.article main { min-width: 0; }
 .article main > h2 { margin-top: 52px; }
 .article main > h2:first-child { margin-top: 0; }
 .article main > section { margin-top: 56px; }
@@ -351,7 +352,7 @@ body.slides-body { background: #0e1116; color: #ece7dd; overflow: hidden; }
 
 /* Responsive */
 @media (max-width: 940px) {
-  .article { grid-template-columns: 1fr; gap: 0; }
+  .article { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .toc { display: none; }
   .grid.cols-3, .grid.cols-4 { grid-template-columns: repeat(2, 1fr); }
 }
