@@ -116,7 +116,7 @@ def footer():
     </div>
     <div class="footer-bottom">
       <span>Feito com preguiça por <a href="https://github.com/wouerner" target="_blank" rel="noopener noreferrer"><b>Wouerner</b></a> · <a href="https://www.soujunior.tech/" target="_blank" rel="noopener noreferrer">SouJunior</a> · CNPJ 32.944.459/0001-30</span>
-      <span>7 semanas · encontros ao vivo · prática semanal</span>
+      <span>7 encontros · seg e qui às 21h · prática guiada</span>
     </div>
   </div>
 </footer>
@@ -147,16 +147,17 @@ def build_index():
 <main>
 <section class="hero">
   <div class="wrap">
-    <p class="eyebrow">Curso online · 7 semanas · encontros ao vivo</p>
+    <p class="eyebrow">Curso online · início em 04/01/2027 · segundas e quintas às 21h</p>
     <h1>Código com IA:<br>do prompt ao <em>deploy</em></h1>
     <p class="lead">Um curso para devs júnior entrarem na era da codificação agêntica sem virar apertadores de botão. Você aprende a dirigir o agente: dar contexto, escrever testes, revisar com critério e entregar uma feature de verdade.</p>
     <div class="meta-row">
       <span class="chip"><b>7</b> encontros ao vivo</span>
+      <span class="chip"><b>Seg e Qui</b> · a partir das 21h</span>
       <span class="chip"><b>90 min</b> por encontro</span>
-      <span class="chip"><b>2–3 h</b> de prática por semana</span>
     </div>
     <div class="meta-row" style="margin-top:26px">
-      <a href="semana-1.html" style="background:var(--solid);color:#fff;text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600;font-size:14.5px">Começar pela Semana 1</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSe6az9_JnEHQsYiDcVWmDUyw3YcUIhagbJRLgAKlxLz4Nl9hQ/viewform?usp=header" target="_blank" rel="noopener noreferrer" style="background:var(--solid);color:#fff;text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600;font-size:14.5px">Inscrever-se no curso ↗</a>
+      <a href="#cronograma" style="border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600;font-size:14.5px">Ver cronograma</a>
       <a href="requisitos.html" style="border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600;font-size:14.5px">Requisitos e agentes grátis</a>
       <a href="slides.html" style="border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600;font-size:14.5px">Abrir os slides</a>
     </div>
@@ -194,11 +195,29 @@ def build_index():
   </div>
 </section>
 
-<section>
+<section id="cronograma">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Cronograma da turma</h2>
+      <p>Início em 4 de janeiro de 2027 · 2 encontros por semana, segundas e quintas-feiras, a partir das 21h.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-row"><div class="timeline-time">Seg · 04/01 · 21h</div><div><h3><a href="semana-1.html">Encontro 1 · Prompt engineering e como a IA funciona</a></h3><p>Como o modelo gera código, anatomia de um bom prompt e critérios de aceite.</p></div></div>
+      <div class="timeline-row"><div class="timeline-time">Qui · 07/01 · 21h</div><div><h3><a href="semana-2.html">Encontro 2 · Do pedido à especificação</a></h3><p>Transformar pedido vago em especificação testável e casos de borda.</p></div></div>
+      <div class="timeline-row"><div class="timeline-time">Seg · 11/01 · 21h</div><div><h3><a href="semana-3.html">Encontro 3 · Contexto é tudo</a></h3><p>Escrever AGENTS.md e entregar contexto cirúrgico para o agente.</p></div></div>
+      <div class="timeline-row"><div class="timeline-time">Qui · 14/01 · 21h</div><div><h3><a href="semana-4.html">Encontro 4 · Ciclo agêntico</a></h3><p>Feature com testes antes do código e commits pequenos.</p></div></div>
+      <div class="timeline-row"><div class="timeline-time">Seg · 18/01 · 21h</div><div><h3><a href="semana-5.html">Encontro 5 · Revisar código de IA</a></h3><p>Encontrar dependência desnecessária, segredos e falhas de validação.</p></div></div>
+      <div class="timeline-row"><div class="timeline-time">Qui · 21/01 · 21h</div><div><h3><a href="semana-6.html">Encontro 6 · Debug agêntico</a></h3><p>Sair do loop quando o agente insiste no mesmo erro.</p></div></div>
+      <div class="timeline-row"><div class="timeline-time">Seg · 25/01 · 21h</div><div><h3><a href="semana-7.html">Encontro 7 · Manter e evoluir</a></h3><p>Refatorar código legado sem quebrar testes e fechar a trilha.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
   <div class="wrap">
     <div class="section-head">
       <h2>Como funciona cada encontro</h2>
-      <p>O mesmo ritmo toda semana, para criar hábito.</p>
+      <p>O mesmo ritmo em todos os encontros, para criar hábito.</p>
     </div>
     <div class="grid cols-2" style="align-items:start">
       <div class="timeline">
@@ -210,7 +229,7 @@ def build_index():
       <div class="card">
         <span class="tag">Formato</span>
         <h3>Online, ao vivo e com prática</h3>
-        <p style="margin-bottom:14px">Os encontros acontecem online, uma vez por semana, com 90 minutos. Entre um encontro e outro, cada pessoa faz de 2 a 3 horas de exercício no próprio repositório, com revisões entre colegas.</p>
+        <p style="margin-bottom:14px">Os encontros acontecem online, duas vezes por semana (segundas e quintas-feiras, a partir das 21h), com 90 minutos cada. Entre um encontro e outro, cada pessoa pratica no próprio repositório, com revisões entre colegas.</p>
         <ul class="ticks">
           <li>Turma pequena: 15 a 25 pessoas</li>
           <li>Exercícios em evolução: cada semana usa o que a anterior produziu</li>
@@ -274,7 +293,7 @@ def build_week(w):
     doc += header("semanas")
     doc += """
 <header class="page-hero"><div class="wrap">
-  <p class="eyebrow">Semana %d de 8 · encontro de 90 min</p>
+  <p class="eyebrow">Semana %d de 7 · encontro de 90 min</p>
   <h1>%s</h1>
   <p class="lead">%s</p>
   <div class="meta-row">
