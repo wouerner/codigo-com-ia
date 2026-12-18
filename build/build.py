@@ -10,6 +10,7 @@ OUT = os.path.join(ROOT, "site")
 sys.path.insert(0, HERE)
 
 from build_material import build_material1
+from build_requisitos import build_requisitos
 from content_week_1 import WEEK_1
 from content_weeks_1_4 import WEEKS_1_4
 from content_weeks_5_8 import WEEKS_5_8
@@ -69,6 +70,7 @@ def head(title, desc, page_class=""):
 def header(active=""):
     links = [
         ("index.html", "O curso", "curso"),
+        ("requisitos.html", "Requisitos", "requisitos"),
         ("index.html#semanas", "Semanas", "semanas"),
         ("slides.html", "Slides", "slides"),
         ("projeto.html", "Projeto final", "projeto"),
@@ -130,6 +132,7 @@ def build_index():
     </div>
     <div class="meta-row" style="margin-top:26px">
       <a href="semana-1.html" style="background:var(--solid);color:#fff;text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600;font-size:14.5px">Começar pela Semana 1</a>
+      <a href="requisitos.html" style="border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600;font-size:14.5px">Requisitos e agentes grátis</a>
       <a href="slides.html" style="border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600;font-size:14.5px">Abrir os slides</a>
     </div>
   </div>
@@ -608,12 +611,13 @@ def build_recursos():
     <ul class="ticks" style="margin-top:16px">
       <li>Um editor de código (VS Code ou similar) e terminal</li>
       <li>Git e GitHub com uma conta funcionando, fluxo de branch e PR</li>
-      <li>Um agente de código instalado e autenticado. O curso funciona com pelo menos duas opções, sem prender a uma marca</li>
+      <li>Um agente de código instalado e autenticado — o padrão do curso é o <a href="requisitos.html">opencode</a>, com alternativas gratuitas — sem prender a uma marca</li>
       <li>Uma linguagem só: TypeScript ou Python</li>
       <li>Um repositório da turma com os exercícios quebrados e as branches por semana</li>
       <li>Credenciais de teste, nunca credenciais reais, nos arquivos de exemplo</li>
     </ul>
-    <div class="callout tip" style="margin-top:22px"><p><b>Material da Semana 1:</b> o <a href="material-semana-1.html">guia de prompt engineering com exemplos</a> tem anatomia do prompt, template copiável, cinco comparações lado a lado e checklist antes de enviar.</p></div>
+    <div class="callout tip" style="margin-top:22px"><p><b>Monte o ambiente:</b> o guia de <a href="requisitos.html">requisitos e agentes gratuitos</a> traz os requisitos de máquina, o passo a passo de instalação do opencode, checklist e outros agentes com uso gratuito (Copilot Free, Antigravity, Cline, Kilo Code, Aider e mais).</p></div>
+    <div class="callout tip"><p><b>Material da Semana 1:</b> o <a href="material-semana-1.html">guia de prompt engineering com exemplos</a> tem anatomia do prompt, template copiável, cinco comparações lado a lado e checklist antes de enviar.</p></div>
   </section>
 
   <section id="agents" style="padding:0">
@@ -741,6 +745,7 @@ def main():
     build_projeto()
     build_recursos()
     build_material1({"head": head, "header": header, "footer": footer, "code_block": code_block, "esc": esc, "write": write})
+    build_requisitos({"head": head, "header": header, "footer": footer, "code_block": code_block, "esc": esc, "write": write})
     print("ok:", sorted(os.listdir(OUT)))
 
 

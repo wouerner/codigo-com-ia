@@ -127,10 +127,11 @@ Rubrica simples por exercício: **não fez / fez com ajuda / fez sozinho / fez e
 ## Ferramentas e ambiente
 
 - Editor: VS Code ou similar.
-- Um agente de código no terminal ou no editor. O curso deve funcionar com pelo menos duas opções, sem prender a turma a uma marca.
+- Agente padrão: **opencode** (open source, roda no terminal e tem modelos gratuitos no OpenCode Zen, sem conta e sem cartão). O curso não prende a turma a uma marca: alternativas com uso gratuito (GitHub Copilot Free, Google Antigravity, Codex no ChatGPT Free, Cline, Kilo Code, Aider, Goose, OpenHands, Qwen Code) e modelos locais via Ollama/LM Studio estão em `site/requisitos.html`, com data de verificação.
 - Git e GitHub, com fluxo de branch e PR.
 - Uma linguagem só, de preferência TypeScript ou Python, para reduzir ruído.
-- Ambiente pronto na semana 1: script de setup, repositório da turma, credenciais de teste.
+- Ambiente pronto na semana 1: guia de requisitos com passo a passo do opencode e checklist, repositório da turma, credenciais de teste.
+- Requisitos mínimos: Linux, macOS ou Windows com WSL; 8 GB de RAM (16 GB recomendado); 5 GB livres; Git 2.40+; Node.js 20 LTS+ (trilha TypeScript); VS Code ou similar.
 
 ## Antipadrões que o curso combate
 
@@ -146,7 +147,7 @@ Rubrica simples por exercício: **não fez / fez com ajuda / fez sozinho / fez e
 ## Cuidados operacionais
 
 - **Privacidade**: não colar código proprietário em ferramenta pública sem autorização. Ensinar a checar política da empresa.
-- **Custo**: cada aluno precisa saber o custo da assinatura ou do token. Uma aula curta sobre isso na semana 1.
+- **Custo**: cada aluno precisa saber o custo da assinatura ou do token. O curso inteiro pode ser feito com as opções gratuitas (opencode + modelos free rotativos, com Copilot Free ou Antigravity como reserva); uma aula curta sobre limites, dados e custo entra na semana 1.
 - **Dependência**: exercício sem agente em pelo menos duas semanas, para não perder o fundamento.
 - **Nível da turma**: se houver muita variação, formar duplas mistas e ter exercício extra para quem termina antes.
 - **Gravação**: gravar os encontros e liberar por 30 dias, com exercício vinculado.
@@ -154,7 +155,7 @@ Rubrica simples por exercício: **não fez / fez com ajuda / fez sozinho / fez e
 ## Próximos passos sugeridos
 
 1. Fechar duração e dia da semana (padrão: 8 semanas, terça 19h, 90 min).
-2. Definir a linguagem e o agente padrão do curso.
+2. ~~Definir a linguagem e o agente padrão do curso.~~ Definido: TypeScript como base (Python como alternativa) e opencode como agente padrão, com alternativas gratuitas listadas no site.
 3. Montar o repositório da turma com os exercícios quebrados.
 4. Escrever o AGENTS.md modelo e o checklist de PR.
 5. Testar a semana 1 com 2 ou 3 pessoas antes de abrir a turma.

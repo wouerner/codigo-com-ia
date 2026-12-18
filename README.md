@@ -12,6 +12,7 @@ Site do curso online de codificação agêntica para desenvolvedores júnior. Oi
 | `site/index.html` | Página inicial com a tese do curso, as 8 semanas e a avaliação. |
 | `site/semana-1.html` a `semana-8.html` | Aulas completas: objetivos, conceitos, roteiro do encontro, exercício com checklist, armadilhas e material de apoio. |
 | `site/material-semana-1.html` | Guia de prompt engineering com exemplos: anatomia do prompt, template copiável, 5 comparações de prompt fraco contra prompt engenheirado, técnicas, antipadrões e checklist. |
+| `site/requisitos.html` | Requisitos do curso e agentes de código com uso gratuito: opencode como agente padrão (instalação passo a passo), requisitos de máquina, checklist de ambiente e alternativas (Copilot Free, Antigravity, Codex, Cline, Kilo Code, Aider, Goose, OpenHands, Qwen Code). Lista verificada em 18/12/2026. |
 | `site/slides.html` | 78 slides em 8 baralhos, um por encontro. Setas do teclado navegam, Esc volta ao curso. |
 | `site/projeto.html` | Projeto final, cronograma, entregáveis, rubrica e modelo de postmortem. |
 | `site/recursos.html` | Modelo de `AGENTS.md`, checklist de revisão de PR, antipadrões, cuidados operacionais e glossário. |
@@ -33,6 +34,7 @@ O script `build/build.py` importa os conteúdos de:
 - `build/content_weeks_1_4.py` — Semanas 2 a 4
 - `build/content_weeks_5_8.py` — Semanas 5 a 8
 - `build/build_material.py` — página de material de apoio da Semana 1
+- `build/build_requisitos.py` — página de requisitos e agentes gratuitos (camadas gratuitas mudam; confira as datas antes de republicar)
 
 O CSS e o JavaScript ficam em `site/assets/` e são editados à mão.
 
@@ -47,6 +49,7 @@ Depois de regerar, publique a pasta `site/` em qualquer hospedagem estática. O 
 
 ## Funcionalidades do site
 
+- **Agente padrão gratuito:** o curso usa o opencode (open source, modelos grátis no OpenCode Zen) e a página de requisitos lista alternativas com uso gratuito. A camada gratuita de cada serviço muda com frequência; a página leva data de verificação.
 - **Tema claro e escuro:** botão de sol/lua no topo de todas as páginas. A escolha fica salva no navegador; na primeira visita, segue a preferência do sistema.
 - **Checklists interativos:** passos do exercício e checklist de revisão de PR ficam marcados localmente, por usuário.
 - **Slides:** baralhos em tela cheia, com seletor de semana, setas do teclado e link direto para cada slide (ex.: `slides.html#s1-3`).
