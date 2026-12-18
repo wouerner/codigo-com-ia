@@ -13,6 +13,7 @@ Site do curso online de codificação agêntica para desenvolvedores júnior. Oi
 | `site/semana-1.html` a `semana-8.html` | Aulas completas: objetivos, conceitos, roteiro do encontro, exercício com checklist, armadilhas e material de apoio. |
 | `site/material-semana-1.html` | Guia de prompt engineering com exemplos: anatomia do prompt, template copiável, 5 comparações de prompt fraco contra prompt engenheirado, técnicas, antipadrões e checklist. |
 | `site/requisitos.html` | Requisitos do curso e agentes de código com uso gratuito: opencode como agente padrão (instalação passo a passo), requisitos de máquina, checklist de ambiente e alternativas (Copilot Free, Antigravity, Codex, Cline, Kilo Code, Aider, Goose, OpenHands, Qwen Code). Lista verificada em 18/12/2026. |
+| `site/aulas-praticas.html` | Banco de ideias para as aulas práticas: 24 exercícios (três por semana), com o que treinam, ponto de partida, passos, o que observar e variação. Mais seis aquecimentos de 5 minutos, checklist para montar a própria prática e notas para o instrutor. |
 | `site/slides.html` | 78 slides em 8 baralhos, um por encontro. Setas do teclado navegam, Esc volta ao curso. |
 | `site/projeto.html` | Projeto final, cronograma, entregáveis, rubrica e modelo de postmortem. |
 | `site/recursos.html` | Modelo de `AGENTS.md`, checklist de revisão de PR, antipadrões, cuidados operacionais e glossário. |
@@ -35,6 +36,7 @@ O script `build/build.py` importa os conteúdos de:
 - `build/content_weeks_5_8.py` — Semanas 5 a 8
 - `build/build_material.py` — página de material de apoio da Semana 1
 - `build/build_requisitos.py` — página de requisitos e agentes gratuitos (camadas gratuitas mudam; confira as datas antes de republicar)
+- `build/build_praticas.py` — banco de ideias de aulas práticas, alinhado às 8 semanas
 
 O CSS e o JavaScript ficam em `site/assets/` e são editados à mão.
 

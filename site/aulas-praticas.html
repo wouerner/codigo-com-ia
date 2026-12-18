@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aulas práticas: 24 ideias para exercitar · Código com IA</title>
+<meta name="description" content="Banco de ideias de aulas práticas para o curso: três exercícios por semana, com o que treinam, ponto de partida, passos, o que observar e variação mais difícil. Mais seis aquecimentos de 5 minutos e um checklist para criar a sua própria prática.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aulas práticas: 24 ideias para exercitar · Código com IA">
+<meta property="og:description" content="Banco de ideias de aulas práticas para o curso: três exercícios por semana, com o que treinam, ponto de partida, passos, o que observar e variação mais difícil. Mais seis aquecimentos de 5 minutos e um checklist para criar a sua própria prática.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://codigo-com-ia-curso-de-codificacao-agentica-para-jwrkz28xyx.openbot.site/assets/og.png">
+<meta property="og:image:alt" content="Código com IA: curso online de codificação agêntica para devs júnior">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#16181c">
+<script>try{var t=localStorage.getItem("curso-ia-theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html"><span class="brand-mark">&gt;_</span><span>Código com IA<small>do prompt ao deploy</small></span></a>
+<nav class="nav" aria-label="Navegação principal">
+<a href="index.html">O curso</a>
+<a href="requisitos.html">Requisitos</a>
+<a href="index.html#semanas">Semanas</a>
+<a href="slides.html">Slides</a>
+<a href="projeto.html">Projeto final</a>
+<a href="recursos.html" class="active">Recursos</a>
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Alternar tema claro e escuro"><span aria-hidden="true">☾</span></button>
+</nav></div></header>
+<header class="page-hero"><div class="wrap">
+  <p class="eyebrow">Materiais de apoio · Banco de ideias</p>
+  <h1>Aulas práticas: 24 ideias para exercitar</h1>
+  <p class="lead">Três práticas por semana, alinhadas ao exercício oficial, para sair do “assistir aula” e construir. Cada ideia diz o que treina, por onde começar, o que observar e como dificultar. Use a sugestão da semana ou adapte ao seu contexto.</p>
+  <div class="meta-row">
+    <span class="chip"><b>24</b> práticas</span>
+    <span class="chip"><b>6</b> aquecimentos</span>
+    <span class="chip"><b>20–30 min</b> cada</span>
+    <a class="chip" href="recursos.html" style="text-decoration:none">← Recursos</a>
+  </div>
+</div></header>
+
+<div class="wrap article">
+<main>
+  <section id="como-usar" style="padding:0">
+    <h2 style="margin-top:0">Como usar esta página</h2>
+    <div class="grid cols-2" style="margin-top:18px">
+      <div class="card"><span class="tag">Para quem aprende</span><h3>Uma prática por vez</h3><p>Escolha a prática da semana, leia o ponto de partida e faça em 20–30 minutos. Guarde o artefato: prompt, spec, AGENTS.md, teste ou diff. É ele que vira portfólio e assunto na revisão.</p></div>
+      <div class="card"><span class="tag">Para quem ensina</span><h3>Uma demo e uma prática</h3><p>Use uma ideia como demonstração ao vivo, errando de propósito, e outra como prática guiada. Deixe a turma tentar antes de mostrar a resposta. Feche com a prova de duas duplas, não com a sua solução.</p></div>
+    </div>
+    <div class="callout tip"><p><b>Regra das práticas:</b> uma habilidade por vez e uma prova no final. Se ninguém consegue dizer “passou” ou “não passou” olhando o resultado, a prática ainda está vaga. Nada de dado real: use o repositório de exercícios e dados de exemplo.</p></div>
+  </section>
+
+  <section id="semana-1" style="padding:0">
+  <h2>Semana 1 · Prompt engineering</h2>
+  <p>Práticas curtas para separar prompt que parece bom de prompt que produz resultado verificável.</p>
+  <div class="grid cols-3" style="margin-top:18px">
+    <article class="card pratica-card">
+  <span class="tag">20 min</span>
+  <h3>Detetive de prompt</h3>
+  <p><b>Treina:</b> reconhecer qual bloco falta em um pedido.</p>
+  <p><b>Ponto de partida:</b> Três prompts vagos sobre a mesma tarefa (um leitor de CSV, por exemplo), escritos por você ou tirados de um exemplo do curso.</p>
+  <ol class="mini-steps"><li>Marque em cada prompt o que existe: papel, tarefa, contexto, restrição, critério de aceite e formato.</li><li>Reescreva o pior deles completando só os blocos que faltam.</li><li>Rode as duas versões com o mesmo arquivo de teste e compare as respostas.</li></ol>
+  <p><b>Olhe para:</b> se a resposta melhorou por causa de um bloco identificável ou se o prompt só ficou maior.</p>
+  <p><b>Variação:</b> Reescreva até outra pessoa conseguir executar o pedido sem te fazer nenhuma pergunta.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">25 min</span>
+  <h3>Few-shot em três exemplos</h3>
+  <p><b>Treina:</b> fixar formato e critério de julgamento com exemplos.</p>
+  <p><b>Ponto de partida:</b> Uma tarefa de classificação simples: separar tickets em bug, feature ou dúvida.</p>
+  <ol class="mini-steps"><li>Rode com zero exemplos e guarde a resposta.</li><li>Acrescente um exemplo de cada categoria, incluindo um caso ambíguo.</li><li>Rode de novo e compare formato, consistência e acertos.</li></ol>
+  <p><b>Olhe para:</b> se os exemplos enviesaram demais: tudo passou a ser classificado como o último exemplo?</p>
+  <p><b>Variação:</b> Crie um exemplo que quase pertence a duas categorias e veja como o modelo se decide.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">30 min</span>
+  <h3>Prompt às cegas</h3>
+  <p><b>Treina:</b> escrever para outra pessoa executar, não para você entender.</p>
+  <p><b>Ponto de partida:</b> Uma spec curta da Semana 2 ou um bilhete de cliente, e duas pessoas na dupla.</p>
+  <ol class="mini-steps"><li>A escreve o prompt sem mostrar para B.</li><li>B executa o prompt sem fazer perguntas e sem pedir esclarecimento.</li><li>Comparem o resultado com o que A esperava e listem onde B teve que adivinhar.</li></ol>
+  <p><b>Olhe para:</b> cada adivinhação de B é um critério que faltou no prompt de A.</p>
+  <p><b>Variação:</b> Ajustem o prompt juntos e repitam: a meta é B não precisar adivinhar nada.</p>
+</article>
+  </div>
+</section>
+<section id="semana-2" style="padding:0">
+  <h2>Semana 2 · Do desejo à especificação</h2>
+  <p>Transformar pedido vago em contrato de uma página, com critérios que dá para conferir.</p>
+  <div class="grid cols-3" style="margin-top:18px">
+    <article class="card pratica-card">
+  <span class="tag">20 min</span>
+  <h3>Bilhete do cliente em 20 minutos</h3>
+  <p><b>Treina:</b> converter desejo em entrada, saída, bordas e fora de escopo.</p>
+  <p><b>Ponto de partida:</b> Três bilhetes vagos, como “quero uma página de agendamento e não pode marcar duas vezes o mesmo horário”.</p>
+  <ol class="mini-steps"><li>Escolha um bilhete e escreva a spec em uma página: problema, usuário, entrada, saída, regras e fora de escopo.</li><li>Liste cinco casos de borda que o bilhete não menciona.</li><li>Peça a alguém para apontar uma frase que ainda dá margem a duas interpretações.</li></ol>
+  <p><b>Olhe para:</b> quantas perguntas você ainda precisaria fazer ao cliente para começar.</p>
+  <p><b>Variação:</b> Escreva a spec inteira sem usar as palavras “rápido”, “seguro”, “amigável” ou “simples”.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">15 min</span>
+  <h3>Caça ao critério falso</h3>
+  <p><b>Treina:</b> transformar adjetivo em teste sim ou não.</p>
+  <p><b>Ponto de partida:</b> Uma lista de critérios vagos: “validar bem o formulário”, “tratar os erros”, “ser seguro”.</p>
+  <ol class="mini-steps"><li>Para cada critério, escreva o que uma pessoa veria ou faria para dizer “passou”.</li><li>Reescreva como CA numerado, com situação e resultado esperado.</li><li>Descarte o critério que não conseguir tornar testável sem inventar requisito.</li></ol>
+  <p><b>Olhe para:</b> se o critério novo pode ser reprovado por um teste automatizado ou por uma pessoa em 30 segundos.</p>
+  <p><b>Variação:</b> Troque com outra dupla e tente reprovar os critérios deles com um caso de borda.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">25 min</span>
+  <h3>Contrato antes do código</h3>
+  <p><b>Treina:</b> revisar spec como se fosse contrato, não redação.</p>
+  <p><b>Ponto de partida:</b> A spec de uma página que cada dupla escreveu para a feature da semana.</p>
+  <ol class="mini-steps"><li>Troque a spec com outra dupla e leia sem perguntar nada.</li><li>Escreva três perguntas que o documento não responde.</li><li>Devolva as perguntas; a dupla dona responde no próprio documento.</li></ol>
+  <p><b>Olhe para:</b> perguntas sobre permissão, dado vazio, erro e limite aparecem em toda spec que pula bordas.</p>
+  <p><b>Variação:</b> Acrescente à spec uma seção “o que este trabalho não faz” com três itens.</p>
+</article>
+  </div>
+</section>
+<section id="semana-3" style="padding:0">
+  <h2>Semana 3 · Contexto é tudo</h2>
+  <p>Dar ao agente o contexto certo, sem afogar o modelo em informação irrelevante.</p>
+  <div class="grid cols-3" style="margin-top:18px">
+    <article class="card pratica-card">
+  <span class="tag">25 min</span>
+  <h3>AGENTS.md em 30 linhas</h3>
+  <p><b>Treina:</b> escrever regra que muda decisão de código.</p>
+  <p><b>Ponto de partida:</b> Um repositório de exercício e o modelo de AGENTS.md da página de Recursos.</p>
+  <ol class="mini-steps"><li>Liste comandos, stack, convenções e três coisas que o agente não pode fazer.</li><li>Corte tudo o que não mudaria uma decisão de código.</li><li>Peça ao agente uma tarefa pequena e veja se ele segue as regras sem você repetir.</li></ol>
+  <p><b>Olhe para:</b> regras que o agente ignorou: são vagas, conflitantes ou estão enterradas no meio.</p>
+  <p><b>Variação:</b> Reduza para 15 linhas sem perder nenhuma regra que mudou o resultado.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">20 min</span>
+  <h3>Mapa do repositório</h3>
+  <p><b>Treina:</b> verificar o que o agente “sabe” sobre o projeto.</p>
+  <p><b>Ponto de partida:</b> Um repositório que você conhece bem, de preferência com testes.</p>
+  <ol class="mini-steps"><li>Peça um mapa de uma página: pastas, pontos de entrada, comandos e testes.</li><li>Confira cada afirmação contra os arquivos reais.</li><li>Corrija o AGENTS.md com o que o agente errou ou inventou.</li></ol>
+  <p><b>Olhe para:</b> função ou comando inventado com nome convincente: é o mesmo risco de uma dependência falsa.</p>
+  <p><b>Variação:</b> Peça o mapa de um repositório que você nunca viu e marque o que precisaria confirmar.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">30 min</span>
+  <h3>Contexto cirúrgico</h3>
+  <p><b>Treina:</b> escolher o que anexar e o que deixar de fora.</p>
+  <p><b>Ponto de partida:</b> A mesma tarefa pequena, com três níveis de contexto: nenhum, um arquivo e três arquivos + teste que falha.</p>
+  <ol class="mini-steps"><li>Rode a tarefa nos três níveis e guarde as respostas.</li><li>Anote tempo, tamanho da resposta e número de suposições erradas.</li><li>Repita o melhor nível com um arquivo irrelevante a mais e veja se piora.</li></ol>
+  <p><b>Olhe para:</b> mais contexto nem sempre é melhor: ruído também faz o agente errar.</p>
+  <p><b>Variação:</b> Peça ao agente para listar as suposições que ele fez antes de escrever código.</p>
+</article>
+  </div>
+</section>
+<section id="semana-4" style="padding:0">
+  <h2>Semana 4 · Ciclo agêntico</h2>
+  <p>Implementar com teste antes, passos pequenos e um histórico que outra pessoa consegue revisar.</p>
+  <div class="grid cols-3" style="margin-top:18px">
+    <article class="card pratica-card">
+  <span class="tag">25 min</span>
+  <h3>Teste vermelho primeiro</h3>
+  <p><b>Treina:</b> provar que o teste falha antes de pedir a implementação.</p>
+  <p><b>Ponto de partida:</b> Uma função nova ou um bug pequeno com comportamento esperado claro.</p>
+  <ol class="mini-steps"><li>Escreva um teste que descreve o comportamento e rode: precisa falhar pelo motivo certo.</li><li>Peça ao agente a implementação mínima para passar, sem refatorar de passagem.</li><li>Rode a suíte inteira e leia o diff antes de aceitar.</li></ol>
+  <p><b>Olhe para:</b> teste que passa antes da implementação: ou ele não testa nada, ou o comportamento já existia.</p>
+  <p><b>Variação:</b> Acrescente um caso de borda que o agente não considerou e repita o ciclo.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">30 min</span>
+  <h3>Commits de 10 minutos</h3>
+  <p><b>Treina:</b> fatiar trabalho em passos reversíveis.</p>
+  <p><b>Ponto de partida:</b> Uma feature pequena já especificada, com testes verdes no início.</p>
+  <ol class="mini-steps"><li>Liste quatro entregas pequenas que, juntas, completam a feature.</li><li>Implemente uma por vez, com teste e commit, deixando a suíte verde em cada passo.</li><li>Leia o histórico como se fosse de outra pessoa e veja se dá para entender a ordem.</li></ol>
+  <p><b>Olhe para:</b> commit que mistura refatoração, feature e formatação: é o que esconde o defeito na revisão.</p>
+  <p><b>Variação:</b> Reorganize a ordem dos commits com git rebase interativo no seu branch de exercício.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">25 min</span>
+  <h3>Agente no volante, você no freio</h3>
+  <p><b>Treina:</b> revisar incrementalmente em vez de aceitar o pacote pronto.</p>
+  <p><b>Ponto de partida:</b> Uma tarefa de duas ou três etapas e um agente que aceita plano antes de codar.</p>
+  <ol class="mini-steps"><li>Peça o plano e aprove só a primeira etapa.</li><li>A cada diff, peça uma explicação de uma frase e diga o que conferir.</li><li>Autorize a próxima etapa só depois de rodar o teste ou ler o trecho alterado.</li></ol>
+  <p><b>Olhe para:</b> quantas vezes você aceitou sem entender; cada uma é uma dívida que você assinou.</p>
+  <p><b>Variação:</b> Faça a mesma tarefa aceitando tudo de uma vez e compare o tempo gasto na revisão final.</p>
+</article>
+  </div>
+</section>
+<section id="semana-5" style="padding:0">
+  <h2>Semana 5 · Revisar código de IA</h2>
+  <p>Achar o defeito que funciona na superfície e quebra na vida real, com checklist e gravidade.</p>
+  <div class="grid cols-3" style="margin-top:18px">
+    <article class="card pratica-card">
+  <span class="tag">25 min</span>
+  <h3>Defeito plantado</h3>
+  <p><b>Treina:</b> revisar com hipótese, não com impressão.</p>
+  <p><b>Ponto de partida:</b> Um PR de outra dupla com três defeitos plantados: permissão, validação e segredo no log.</p>
+  <ol class="mini-steps"><li>Leia o diff inteiro antes de rodar qualquer coisa.</li><li>Anote cada achado com arquivo, linha, caso que quebra e gravidade.</li><li>Compare com a lista de defeitos plantados e discuta os que passaram.</li></ol>
+  <p><b>Olhe para:</b> achado sem caso concreto é opinião; o review bom mostra o que acontece.</p>
+  <p><b>Variação:</b> Plante um defeito que só aparece com entrada vazia e veja se a outra dupla encontra.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">20 min</span>
+  <h3>Revisão em seis perguntas</h3>
+  <p><b>Treina:</b> usar checklist fixo para não revisar por humor.</p>
+  <p><b>Ponto de partida:</b> Um PR gerado por agente e o checklist de revisão da página de Recursos.</p>
+  <ol class="mini-steps"><li>Passe o checklist inteiro, marcando achado ou “sem achados” em cada categoria.</li><li>Classifique cada achado em alta, média ou baixa com uma frase de impacto.</li><li>Escreva o comentário como pergunta ou sugestão, não como sentença.</li></ol>
+  <p><b>Olhe para:</b> categorias sempre vazias: talvez você esteja revisando só o caminho feliz.</p>
+  <p><b>Variação:</b> Peça ao agente para revisar o próprio diff e compare com a sua lista.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">20 min</span>
+  <h3>Revisão do próprio código</h3>
+  <p><b>Treina:</b> olhar o que você entregou como se fosse de outra pessoa.</p>
+  <p><b>Ponto de partida:</b> O diff da sua entrega da semana anterior.</p>
+  <ol class="mini-steps"><li>Leia o diff sem abrir o editor e escreva o que ele faz em três frases.</li><li>Marque dois trechos que você mudaria hoje e explique por quê.</li><li>Corrija um deles em um commit separado, com teste.</li></ol>
+  <p><b>Olhe para:</b> se você não consegue explicar um trecho, ele não deveria ter sido commitado.</p>
+  <p><b>Variação:</b> Peça a um colega para escolher o trecho mais difícil e explique linha a linha.</p>
+</article>
+  </div>
+</section>
+<section id="semana-6" style="padding:0">
+  <h2>Semana 6 · Debug agêntico</h2>
+  <p>Reproduzir, isolar e provar: o bug só está resolvido quando existe um teste que o pega.</p>
+  <div class="grid cols-3" style="margin-top:18px">
+    <article class="card pratica-card">
+  <span class="tag">30 min</span>
+  <h3>Bug intermitente</h3>
+  <p><b>Treina:</b> coletar evidência antes de pedir correção.</p>
+  <p><b>Ponto de partida:</b> Um projeto com bug que aparece às vezes, como uma falha de travessia de dados.</p>
+  <ol class="mini-steps"><li>Rode o teste 20 vezes e conte quantas falham, guardando a saída.</li><li>Escreva três hipóteses ordenadas por probabilidade e o log que derruba cada uma.</li><li>Peça ao agente um teste que reproduza a hipótese mais provável, não a correção.</li></ol>
+  <p><b>Olhe para:</b> correção sem reprodução é chute; o teste que falha é o que transforma o bug em problema.</p>
+  <p><b>Variação:</b> Force a falha com uma entrada específica e veja se o teste novo continua pegando.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">25 min</span>
+  <h3>Bissecção de commit</h3>
+  <p><b>Treina:</b> achar a origem do defeito no histórico.</p>
+  <p><b>Ponto de partida:</b> Um repositório com bug e um commit bom conhecido.</p>
+  <ol class="mini-steps"><li>Use git bisect, ou divida o histórico à mão, até achar o commit que introduziu o problema.</li><li>Leia o diff desse commit e escreva a hipótese do que quebrou.</li><li>Crie um teste de regressão que falha no commit ruim e passa no bom.</li></ol>
+  <p><b>Olhe para:</b> o commit culpado costuma ser maior do que deveria: anote o que ele misturou.</p>
+  <p><b>Variação:</b> Faça o mesmo com um bug que já foi corrigido e confira se o teste de regressão existe.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">15 min</span>
+  <h3>Rubber duck com agente</h3>
+  <p><b>Treina:</b> explicar o fluxo antes de pedir solução.</p>
+  <p><b>Ponto de partida:</b> Um bug que você não entende e um agente disponível.</p>
+  <ol class="mini-steps"><li>Explique o fluxo em voz alta, do entrada ao erro, sem pedir correção.</li><li>Peça ao agente três perguntas sobre o que você não explicou.</li><li>Responda às perguntas por escrito; só depois peça uma hipótese.</li></ol>
+  <p><b>Olhe para:</b> a pergunta que você não sabe responder é o próximo arquivo ou log que precisa abrir.</p>
+  <p><b>Variação:</b> Peça ao agente para repetir sua explicação e veja o que ele entendeu errado.</p>
+</article>
+  </div>
+</section>
+<section id="semana-7" style="padding:0">
+  <h2>Semana 7 · Manter e evoluir</h2>
+  <p>Refatorar sem mudar comportamento, com rede de testes e passos que dá para reverter.</p>
+  <div class="grid cols-3" style="margin-top:18px">
+    <article class="card pratica-card">
+  <span class="tag">25 min</span>
+  <h3>Teste de caracterização</h3>
+  <p><b>Treina:</b> travar o comportamento atual antes de mexer.</p>
+  <p><b>Ponto de partida:</b> Um módulo legado sem testes ou com cobertura fraca.</p>
+  <ol class="mini-steps"><li>Escreva testes que capturam o comportamento atual, inclusive as esquisitices.</li><li>Rode e deixe tudo verde antes de tocar no código de produção.</li><li>Anote um comportamento estranho que você decidiu preservar de propósito.</li></ol>
+  <p><b>Olhe para:</b> teste que falha no código atual não é caracterização: é expectativa sua.</p>
+  <p><b>Variação:</b> Marque com um comentário curto o que é bug conhecido e o que é regra de negócio.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">30 min</span>
+  <h3>Refatoração em três passos</h3>
+  <p><b>Treina:</b> mudar estrutura sem mudar comportamento.</p>
+  <p><b>Ponto de partida:</b> Uma função longa ou uma regra duplicada em dois lugares.</p>
+  <ol class="mini-steps"><li>Extraia uma função pequena e rode os testes.</li><li>Mova ou renomeie com o teste verde e faça um commit só disso.</li><li>Repita uma terceira transformação e pare antes de ampliar o escopo.</li></ol>
+  <p><b>Olhe para:</b> se a suíte ficou vermelha, o passo foi grande demais; reverta e divida.</p>
+  <p><b>Variação:</b> Faça a mesma refatoração com o agente e revise cada diff antes de aceitar.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">20 min</span>
+  <h3>Painel antes e depois</h3>
+  <p><b>Treina:</b> medir melhoria em vez de sentir melhoria.</p>
+  <p><b>Ponto de partida:</b> O mesmo módulo do exercício de refatoração.</p>
+  <ol class="mini-steps"><li>Anote números simples antes: linhas por função, duplicações, dependências, tempo da suíte.</li><li>Refatore com testes verdes.</li><li>Compare os números e reverta se o resultado não melhorou de forma clara.</li></ol>
+  <p><b>Olhe para:</b> arquivo menor com mais responsabilidades escondidas não é melhoria.</p>
+  <p><b>Variação:</b> Peça ao agente uma métrica que ele usaria e confira se ela mede o problema certo.</p>
+</article>
+  </div>
+</section>
+<section id="semana-8" style="padding:0">
+  <h2>Semana 8 · Demo e carreira</h2>
+  <p>Transformar o projeto em prova de processo: demo curta, postmortem honesto e conversa de entrevista.</p>
+  <div class="grid cols-3" style="margin-top:18px">
+    <article class="card pratica-card">
+  <span class="tag">30 min</span>
+  <h3>Demo de cinco minutos</h3>
+  <p><b>Treina:</b> contar o problema e a prova, não listar tecnologia.</p>
+  <p><b>Ponto de partida:</b> O projeto final da dupla, já rodando localmente.</p>
+  <ol class="mini-steps"><li>Monte o roteiro: problema, o que a pessoa faz, prova de que funciona, uma decisão difícil.</li><li>Ensaie uma vez cronometrado, com uma pessoa de fora assistindo.</li><li>Corte tudo o que não ajuda a entender o valor ou a prova.</li></ol>
+  <p><b>Olhe para:</b> demo que começa pela stack perde a plateia; comece pelo problema de quem usa.</p>
+  <p><b>Variação:</b> Faça a demo sem compartilhar tela e veja se a história continua de pé.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">25 min</span>
+  <h3>Postmortem de uma página</h3>
+  <p><b>Treina:</b> assumir decisão e aprendizado, inclusive o que a IA fez.</p>
+  <p><b>Ponto de partida:</b> O histórico de commits e PRs do projeto final.</p>
+  <ol class="mini-steps"><li>Escreva o que funcionou, o que não funcionou e o que faria diferente.</li><li>Liste o que o agente fez e o que você decidiu ou corrigiu.</li><li>Escolha um erro e explique como você o detectou, não só como o consertou.</li></ol>
+  <p><b>Olhe para:</b> postmortem sem erro concreto é release note; o valor está na decisão que você mudaria.</p>
+  <p><b>Variação:</b> Troque com outra dupla e peça uma pergunta sobre a decisão mais difícil.</p>
+</article>
+<article class="card pratica-card">
+  <span class="tag">30 min</span>
+  <h3>Entrevista técnica do próprio projeto</h3>
+  <p><b>Treina:</b> propriedade sobre o que entregou.</p>
+  <p><b>Ponto de partida:</b> O repositório do projeto final, fechado.</p>
+  <ol class="mini-steps"><li>Responda de memória: por que essa estrutura, qual o caso de borda mais difícil, o que quebraria primeiro.</li><li>Abra o código e confira onde sua memória falhou.</li><li>Reescreva em três frases a decisão que você não soube explicar.</li></ol>
+  <p><b>Olhe para:</b> se você não sabe defender uma linha gerada por IA, ela ainda não é sua.</p>
+  <p><b>Variação:</b> Peça a alguém para fazer cinco perguntas de entrevista sobre o projeto, sem aviso.</p>
+</article>
+  </div>
+</section>
+
+  <section id="aquecimentos" style="padding:0">
+    <h2>Aquecimentos de 5 minutos</h2>
+    <p>Para começar o encontro ou destravar uma dupla. Não precisam de preparação e funcionam com qualquer agente.</p>
+    <div class="grid cols-3" style="margin-top:18px">
+      <div class="card"><span class="tag">5 min</span><h3>Explique o diff</h3><p>Abra o último diff e explique cada trecho em voz alta. Onde você travar é onde não revisou.</p></div><div class="card"><span class="tag">3 min</span><h3>Palpite antes de rodar</h3><p>Antes de executar o teste, escreva o resultado esperado. Rode e compare com o palpite.</p></div><div class="card"><span class="tag">5 min</span><h3>Uma pergunta melhor</h3><p>Transforme “não funciona” em uma pergunta com contexto, saída real e resultado esperado.</p></div><div class="card"><span class="tag">3 min</span><h3>Caça ao segredo</h3><p>Procure no diff por token, senha, e-mail, CPF e caminho absoluto. Corrija antes do commit.</p></div><div class="card"><span class="tag">3 min</span><h3>Mensagem de commit</h3><p>Escreva a mensagem antes de commitar. Se não couber em uma linha, o commit está grande.</p></div><div class="card"><span class="tag">5 min</span><h3>Desfaça e refaça</h3><p>Reverta o último passo, rode os testes, refaça. Treina a confiança de que dá para voltar.</p></div>
+    </div>
+  </section>
+
+  <section id="montar" style="padding:0">
+    <h2>Monte a sua própria prática</h2>
+    <p>Se a ideia da semana não encaixar no seu projeto, crie uma. Seis perguntas antes de começar:</p>
+    <div class="card check" style="margin-top:16px">
+      <label><input type="checkbox" class="progress-check" data-key="prat-0"><span>A prática cabe em 20–30 minutos?</span></label>
+<label><input type="checkbox" class="progress-check" data-key="prat-1"><span>Ela treina uma habilidade só?</span></label>
+<label><input type="checkbox" class="progress-check" data-key="prat-2"><span>Tem um ponto de partida concreto: repo, arquivo, bug, prompt ou bilhete?</span></label>
+<label><input type="checkbox" class="progress-check" data-key="prat-3"><span>Termina com uma prova: teste, diff explicado, demo ou checklist?</span></label>
+<label><input type="checkbox" class="progress-check" data-key="prat-4"><span>Dá para fazer em dupla, com papéis que trocam?</span></label>
+<label><input type="checkbox" class="progress-check" data-key="prat-5"><span>Usa só dados de exemplo, sem segredo ou dado real?</span></label>
+    </div>
+    <p style="margin-top:16px">Se alguma resposta for “não”, a prática ainda não está pronta. O problema quase sempre é escopo: pequeno demais para render aprendizado ou grande demais para caber no encontro.</p>
+  </section>
+
+  <section id="instrutor" style="padding:0">
+    <h2>Notas para o instrutor</h2>
+    <ul class="ticks" style="margin-top:16px">
+      <li><b>Demonstre errando.</b> A turma precisa ver o erro sendo percebido, não só o resultado bonito. Comente o que você olhou para desconfiar.</li>
+      <li><b>Vinte minutos de prática no encontro.</b> O resto fica entre encontros. Prática longa demais ao vivo vira tutorial e ninguém acompanha.</li>
+      <li><b>Peça o artefato.</b> Prompt, spec, AGENTS.md, teste, diff ou demo. Sem artefato, o feedback vira opinião sobre a pessoa.</li>
+      <li><b>Circule com uma pergunta só.</b> “O que prova que isso funciona?” resolve mais do que uma explicação de cinco minutos.</li>
+      <li><b>Feche com duas duplas.</b> Uma demo de um minuto cada, do que funcionou e do que travou. O aprendizado está na comparação.</li>
+    </ul>
+    <div class="callout tip" style="margin-top:20px"><p><b>Ligação com o resto do curso:</b> cada prática termina em um artefato que serve para a entrega da semana. O exercício oficial está na <a href="index.html#semanas">página da semana</a>; os critérios de avaliação estão no <a href="projeto.html#avaliacao">projeto</a>.</p></div>
+  </section>
+
+  <div class="pager">
+    <a href="recursos.html"><small>← Recursos</small>Materiais de apoio</a>
+    <a class="next" href="semana-1.html"><small>Começar →</small>Semana 1 · Prompt engineering</a>
+  </div>
+</main>
+
+<aside class="toc" aria-label="Nesta página">
+  <p>Nesta página</p>
+  <a href="#como-usar">Como usar</a>
+  <a href="#semana-1">Semana 1 · Prompt</a>
+  <a href="#semana-2">Semana 2 · Spec</a>
+  <a href="#semana-3">Semana 3 · Contexto</a>
+  <a href="#semana-4">Semana 4 · Ciclo</a>
+  <a href="#semana-5">Semana 5 · Revisão</a>
+  <a href="#semana-6">Semana 6 · Debug</a>
+  <a href="#semana-7">Semana 7 · Refatoração</a>
+  <a href="#semana-8">Semana 8 · Demo</a>
+  <a href="#aquecimentos">Aquecimentos</a>
+  <a href="#montar">Montar a sua</a>
+  <a href="#instrutor">Para o instrutor</a>
+</aside>
+</div>
+<footer class="site-footer"><div class="wrap">
+<div><b>Código com IA</b> · Curso online de codificação agêntica para devs júnior. Feito na Polônia, em português.</div>
+<div>8 semanas · encontros ao vivo · prática semanal</div>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

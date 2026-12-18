@@ -10,6 +10,7 @@ OUT = os.path.join(ROOT, "site")
 sys.path.insert(0, HERE)
 
 from build_material import build_material1
+from build_praticas import build_praticas
 from build_requisitos import build_requisitos
 from content_week_1 import WEEK_1
 from content_weeks_1_4 import WEEKS_1_4
@@ -189,7 +190,7 @@ def build_index():
         <ul class="ticks">
           <li>Turma pequena: 15 a 25 pessoas</li>
           <li>Exercícios em evolução: cada semana usa o que a anterior produziu</li>
-          <li>Slides de cada encontro disponíveis neste site</li>
+          <li>Slides de cada encontro e um <a href="aulas-praticas.html">banco de ideias para as práticas</a></li>
           <li>Linguagem base: TypeScript ou Python</li>
         </ul>
       </div>
@@ -606,6 +607,15 @@ def build_recursos():
 
 <div class="wrap article">
 <main>
+  <section id="materiais" style="padding:0">
+    <h2 style="margin-top:0">Materiais de apoio</h2>
+    <div class="grid cols-3" style="margin-top:18px">
+      <a class="week-card" href="aulas-praticas.html"><span class="week-num">PRÁTICAS</span><h3>Aulas práticas: 24 ideias</h3><p>Três exercícios por semana, com ponto de partida, passos, o que observar e variação. Mais seis aquecimentos de 5 minutos.</p><span class="arrow">Abrir banco de ideias →</span></a>
+      <a class="week-card" href="material-semana-1.html"><span class="week-num">SEMANA 1</span><h3>Prompt engineering com exemplos</h3><p>Anatomia do prompt, template copiável, cinco comparações lado a lado e checklist antes de enviar.</p><span class="arrow">Abrir guia →</span></a>
+      <a class="week-card" href="requisitos.html"><span class="week-num">AMBIENTE</span><h3>Requisitos e agentes gratuitos</h3><p>Instalação do opencode, requisitos de máquina, checklist e alternativas com uso gratuito.</p><span class="arrow">Preparar ambiente →</span></a>
+    </div>
+  </section>
+
   <section id="ambiente" style="padding:0">
     <h2 style="margin-top:0">Ambiente pronto na Semana 1</h2>
     <ul class="ticks" style="margin-top:16px">
@@ -676,6 +686,7 @@ def build_recursos():
 </main>
 <aside class="toc" aria-label="Nesta página">
   <p>Nesta página</p>
+  <a href="#materiais">Materiais de apoio</a>
   <a href="#ambiente">Ambiente</a>
   <a href="#agents">Modelo de AGENTS.md</a>
   <a href="#checklist">Checklist de PR</a>
@@ -746,6 +757,7 @@ def main():
     build_recursos()
     build_material1({"head": head, "header": header, "footer": footer, "code_block": code_block, "esc": esc, "write": write})
     build_requisitos({"head": head, "header": header, "footer": footer, "code_block": code_block, "esc": esc, "write": write})
+    build_praticas({"head": head, "header": header, "footer": footer, "esc": esc, "write": write})
     print("ok:", sorted(os.listdir(OUT)))
 
 

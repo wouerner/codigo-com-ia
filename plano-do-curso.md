@@ -131,6 +131,7 @@ Rubrica simples por exercício: **não fez / fez com ajuda / fez sozinho / fez e
 - Git e GitHub, com fluxo de branch e PR.
 - Uma linguagem só, de preferência TypeScript ou Python, para reduzir ruído.
 - Ambiente pronto na semana 1: guia de requisitos com passo a passo do opencode e checklist, repositório da turma, credenciais de teste.
+- Banco de ideias para as aulas práticas em `site/aulas-praticas.html`: três práticas por semana, com prova e variação, mais aquecimentos de 5 minutos.
 - Requisitos mínimos: Linux, macOS ou Windows com WSL; 8 GB de RAM (16 GB recomendado); 5 GB livres; Git 2.40+; Node.js 20 LTS+ (trilha TypeScript); VS Code ou similar.
 
 ## Antipadrões que o curso combate
