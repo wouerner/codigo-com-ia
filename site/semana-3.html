@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semana 3 · Contexto é tudo · Código com IA</title>
+<meta name="description" content="Contexto é tudo: Como dar ao agente o contexto certo, sem afogar ele em informação.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Semana 3 · Contexto é tudo · Código com IA">
+<meta property="og:description" content="Contexto é tudo: Como dar ao agente o contexto certo, sem afogar ele em informação.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://codigo-com-ia-curso-de-codificacao-agentica-para-jwrkz28xyx.openbot.site/assets/og.png">
+<meta property="og:image:alt" content="Código com IA: curso online de codificação agêntica para devs júnior">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#16181c">
+<script>try{var t=localStorage.getItem("curso-ia-theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html"><span class="brand-mark">&gt;_</span><span>Código com IA<small>do prompt ao deploy</small></span></a>
+<nav class="nav" aria-label="Navegação principal">
+<a href="index.html">O curso</a>
+<a href="index.html#semanas" class="active">Semanas</a>
+<a href="slides.html">Slides</a>
+<a href="projeto.html">Projeto final</a>
+<a href="recursos.html">Recursos</a>
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Alternar tema claro e escuro"><span aria-hidden="true">☾</span></button>
+</nav></div></header>
+<header class="page-hero"><div class="wrap">
+  <p class="eyebrow">Semana 3 de 8 · encontro de 90 min</p>
+  <h1>Contexto é tudo</h1>
+  <p class="lead">O agente só sabe o que você mostra. As regras do projeto, o padrão de código e as referências certas são o que separa um código genérico de um código que o time aceita.</p>
+  <div class="meta-row">
+    <span class="chip"><b>Encontro</b> 90 min ao vivo</span>
+    <span class="chip"><b>Prática</b> 2–3 h</span>
+    <span class="chip"><b>Entrega</b> exercício individual</span>
+    <a class="chip" href="slides.html#s3-0" style="text-decoration:none;background:var(--solid);color:#fff;border-color:var(--solid)">▶ Abrir slides da semana</a>
+  </div>
+</div></header>
+
+<div class="wrap article">
+<main>
+  <section id="objetivos" style="padding:0">
+    <h2 style="margin-top:0">O que você leva desta semana</h2>
+    <ul class="ticks" style="margin-top:16px">
+      <li>Escrever um AGENTS.md útil: curto, com regras que mudam decisão.</li>
+<li>Escolher arquivos de referência em vez de despejar o repositório inteiro.</li>
+<li>Reconhecer quando falta contexto e formular a pergunta certa ao agente.</li>
+    </ul>
+  </section>
+
+  <section id="conceitos" style="padding:0">
+    <h2>Conceitos</h2>
+    <div class="grid cols-2" style="margin-top:20px">
+      <div class="card"><span class="tag">Conceito</span><h3>Regras do projeto</h3><p>AGENTS.md (ou arquivo equivalente do seu agente) é o lugar onde ficam combinados: stack, como rodar testes, convenções de nomes, o que nunca mexer. Ele vale para todas as tarefas e evita repetir as mesmas instruções em cada pedido.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Contexto cirúrgico</h3><p>Apontar os 3 a 5 arquivos que importam, o teste que quebra e o trecho relevante vale mais que anexar o repositório inteiro. Mais texto não é mais entendimento; é mais ruído para o modelo filtrar.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Referência de estilo</h3><p>Se o time já resolveu algo parecido, diga: &#x27;siga o padrão de src/users&#x27;. O agente copia convenções muito bem quando vê um exemplo e tende a inventar padrão novo quando não vê nenhum.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Contexto que envelhece</h3><p>Arquivo de regras desatualizado é pior que ausência dele, porque o agente segue com confiança. Regra que virou mentira deve sair no mesmo PR que mudou o comportamento.</p></div>
+    </div>
+  </section>
+
+  <section id="roteiro" style="padding:0">
+    <h2>Roteiro do encontro</h2>
+    <div class="timeline" style="margin-top:14px">
+      <div class="timeline-row"><div class="timeline-time">0–15 min</div><div><h3>Conceito</h3><p>O que entra no AGENTS.md e o que é conversa fiada.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">15–55 min</div><div><h3>Ao vivo</h3><p>Instrutor abre um repo bagunçado com dois padrões conflitantes, pede uma feature ao agente sem contexto e mostra o Frankenstein. Depois escreve o AGENTS.md e repete.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">55–78 min</div><div><h3>Prática guiada</h3><p>Cada pessoa escreve as cinco regras do seu próprio projeto e testa com um pedido real.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">78–90 min</div><div><h3>Fechamento</h3><p>Antes e depois, dúvidas, checklist.</p></div></div>
+    </div>
+  </section>
+
+  <section id="exercicio" style="padding:0">
+    <h2>Exercício da semana</h2>
+    <div class="exercise">
+      <p class="label">Prática · vale nota</p>
+      <h3>O manual do seu repositório</h3>
+      <p>Seu projeto (pessoal ou de estudo) vai receber uma feature nova nesta semana. Antes disso, você vai escrever o documento que qualquer agente precisa ler para trabalhar nele sem fazer feio.</p>
+      <h3 style="font-family:var(--sans);font-size:15px;font-weight:700;margin-top:22px">Passo a passo</h3>
+      <ol class="steps check" style="margin-top:10px">
+        <li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s3-p1"><span>Crie AGENTS.md na raiz do projeto com no máximo 60 linhas. Nada de história da empresa: só o que muda uma decisão de código.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s3-p2"><span>Inclua obrigatoriamente: como rodar o projeto e os testes; stack e versões principais; convenções de nome e de estrutura de pastas; o que nunca fazer (ex.: commitar direto na main, adicionar dependência sem avisar, mexer em migrations).</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s3-p3"><span>Adicione uma seção &#x27;antes de terminar&#x27;: a lista de verificação que o agente deve seguir (rodar testes, lint, atualizar doc, formato de commit).</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s3-p4"><span>Teste o documento: peça ao agente uma mudança pequena em duas condições, com e sem o arquivo (remova temporariamente ou compare com a resposta anterior).</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s3-p5"><span>Anote uma regra que o agente ignorou e reescreva com exemplo concreto (&#x27;use structuredClone, não JSON.parse(JSON.stringify())&#x27;) no lugar de &#x27;escreva código moderno&#x27;.</span></label></li>
+      </ol>
+      <p style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:18px 0 0">AGENTS.md mínimo (exemplo)</p><pre><code><span class="c"># Projeto trilha-viagens</span>
+
+<span class="c">## Rodar</span>
+- npm install
+- npm run dev  (http://localhost:5173)
+- npm test     (todos os testes devem passar)
+
+<span class="c">## Stack</span>
+- TypeScript strict + React 18 + Vite
+- Testes: Vitest + Testing Library
+- Sem novos pacotes de UI sem combinar com o time
+
+<span class="c">## Convencoes</span>
+- Componentes em src/components/PascalCase.tsx
+- Regras de negocio ficam em src/domain, nunca no componente
+- Datas trafegam como ISO string; formatacao so na borda
+
+<span class="c">## Nunca</span>
+- Commitar segredo, .env ou credencial
+- Mexer em migrations sem aviso
+- Ignorar teste que esta falhando
+
+<span class="c">## Antes de terminar</span>
+1. rodar npm test e npm run lint
+2. explicar em 3 linhas o que mudou e por que
+3. listar o que ficou fora, se algo ficou</code></pre>
+      <div class="callout tip"><p><b>Dica:</b> Regra boa é regra que você consegue mostrar em um arquivo real do seu repositório. Se não existe exemplo, talvez a regra seja só uma preferência pessoal.</p></div>
+      <div class="grid cols-2" style="margin-top:18px;gap:24px">
+        <div>
+          <h3 style="font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3)">O que entregar</h3>
+          <ul class="clean" style="margin-top:8px"><li>AGENTS.md commitado no projeto</li>
+<li>Breve registro da comparação: o que mudou na resposta com contexto e qual regra precisou de exemplo</li></ul>
+        </div>
+        <div>
+          <h3 style="font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3)">Critérios de aceite do exercício</h3>
+          <ul class="clean" style="margin-top:8px"><li>O documento tem menos de 60 linhas e cada regra é específica o suficiente para ser seguida.</li>
+<li>Existe pelo menos uma regra com exemplo prático do &#x27;faça assim&#x27;.</li>
+<li>Você testou de fato, com e sem o arquivo, e percebeu diferença em algo além da formatação.</li>
+<li>Não há segredo, senha ou dado sensível no documento.</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="armadilhas" style="padding:0">
+    <h2>Armadilhas comuns</h2>
+    <div class="grid cols-1" style="margin-top:18px;gap:12px">
+      <div class="card"><h3>Anexar o repositório inteiro</h3><p>Milhares de linhas irrelevantes aumentam custo e distraem o modelo. Escolha os arquivos que importam para a tarefa.</p></div>
+<div class="card"><h3>Regra vaga e bonita</h3><p>&#x27;Escreva código limpo e escalável&#x27; não muda nada. &#x27;Toda rota nova valida entrada com zod&#x27; muda.</p></div>
+<div class="card"><h3>Segredo no arquivo de contexto</h3><p>Nunca coloque chave, token ou senha no AGENTS.md. Ele vai parar no repositório e no contexto de ferramentas externas.</p></div>
+    </div>
+  </section>
+
+  <section id="slides" style="padding:0">
+    <h2>Slides do encontro</h2>
+    <div class="card" style="margin-top:16px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+      <div>
+        <h3 style="margin-bottom:4px">Baralho da Semana 3</h3>
+        <p>9 slides para conduzir o encontro do início ao fechamento. Setas do teclado navegam, Esc volta para o curso.</p>
+      </div>
+      <a href="slides.html#s3-0" style="background:var(--solid);color:#fff;text-decoration:none;padding:11px 18px;border-radius:10px;font-weight:600;font-size:14px;white-space:nowrap">▶ Apresentar</a>
+    </div>
+  </section>
+
+  
+  <div class="callout warn" style="margin-top:36px"><p><b>Para a próxima semana:</b> Deixar o projeto com o AGENTS.md pronto para a semana 4, quando a primeira feature será implementada de verdade.</p></div>
+
+  <div class="pager">
+    <a href="semana-2.html"><small>← Anterior</small>Semana 2 · Do desejo à especificação</a>
+    <a class="next" href="semana-4.html"><small>Próxima →</small>Semana 4 · Ciclo agêntico na prática</a>
+  </div>
+</main>
+
+<aside class="toc" aria-label="Nesta página">
+  <p>Nesta aula</p>
+  <a href="#objetivos">O que você leva</a>
+<a href="#conceitos">Conceitos</a>
+<a href="#roteiro">Roteiro do encontro</a>
+<a href="#exercicio">Exercício da semana</a>
+<a href="#armadilhas">Armadilhas</a>
+<a href="#slides">Slides</a>
+</aside>
+</div>
+<footer class="site-footer"><div class="wrap">
+<div><b>Código com IA</b> · Curso online de codificação agêntica para devs júnior. Feito na Polônia, em português.</div>
+<div>8 semanas · encontros ao vivo · prática semanal</div>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

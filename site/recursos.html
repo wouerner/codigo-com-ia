@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recursos e materiais de apoio · Código com IA</title>
+<meta name="description" content="AGENTS.md modelo, checklist de revisão de PR, glossário, antipadrões e cuidados de privacidade e custo do curso Código com IA.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Recursos e materiais de apoio · Código com IA">
+<meta property="og:description" content="AGENTS.md modelo, checklist de revisão de PR, glossário, antipadrões e cuidados de privacidade e custo do curso Código com IA.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://codigo-com-ia-curso-de-codificacao-agentica-para-jwrkz28xyx.openbot.site/assets/og.png">
+<meta property="og:image:alt" content="Código com IA: curso online de codificação agêntica para devs júnior">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#16181c">
+<script>try{var t=localStorage.getItem("curso-ia-theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html"><span class="brand-mark">&gt;_</span><span>Código com IA<small>do prompt ao deploy</small></span></a>
+<nav class="nav" aria-label="Navegação principal">
+<a href="index.html">O curso</a>
+<a href="index.html#semanas">Semanas</a>
+<a href="slides.html">Slides</a>
+<a href="projeto.html">Projeto final</a>
+<a href="recursos.html" class="active">Recursos</a>
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Alternar tema claro e escuro"><span aria-hidden="true">☾</span></button>
+</nav></div></header>
+<header class="page-hero"><div class="wrap">
+  <p class="eyebrow">Materiais de apoio</p>
+  <h1>Recursos do curso</h1>
+  <p class="lead">Tudo o que você vai reutilizar durante as oito semanas e depois: modelo de regras do projeto, checklist de revisão, glossário e os cuidados que ninguém lembra de ensinar.</p>
+</div></header>
+
+<div class="wrap article">
+<main>
+  <section id="ambiente" style="padding:0">
+    <h2 style="margin-top:0">Ambiente pronto na Semana 1</h2>
+    <ul class="ticks" style="margin-top:16px">
+      <li>Um editor de código (VS Code ou similar) e terminal</li>
+      <li>Git e GitHub com uma conta funcionando, fluxo de branch e PR</li>
+      <li>Um agente de código instalado e autenticado. O curso funciona com pelo menos duas opções, sem prender a uma marca</li>
+      <li>Uma linguagem só: TypeScript ou Python</li>
+      <li>Um repositório da turma com os exercícios quebrados e as branches por semana</li>
+      <li>Credenciais de teste, nunca credenciais reais, nos arquivos de exemplo</li>
+    </ul>
+    <div class="callout tip" style="margin-top:22px"><p><b>Material da Semana 1:</b> o <a href="material-semana-1.html">guia de prompt engineering com exemplos</a> tem anatomia do prompt, template copiável, cinco comparações lado a lado e checklist antes de enviar.</p></div>
+  </section>
+
+  <section id="agents" style="padding:0">
+    <h2>Modelo de <code>AGENTS.md</code></h2>
+    <p>Copie para a raiz do seu projeto e adapte. Regra de ouro: no máximo 60 linhas, só o que muda uma decisão de código.</p>
+    <pre><code><span class="c"># Projeto meu-projeto</span>
+
+<span class="c">## Rodar</span>
+- npm install
+- npm run dev
+- npm test      (todos os testes devem passar)
+
+<span class="c">## Stack</span>
+- TypeScript strict + React 18 + Vite
+- Testes: Vitest + Testing Library
+- Sem novos pacotes de UI sem combinar com o time
+
+<span class="c">## Convencoes</span>
+- Componentes em src/components/PascalCase.tsx
+- Regras de negocio ficam em src/domain, nunca no componente
+- Datas trafegam como ISO string; formatacao so na borda
+
+<span class="c">## Nunca</span>
+- Commitar segredo, .env ou credencial
+- Mexer em migrations sem aviso
+- Ignorar teste que esta falhando
+
+<span class="c">## Antes de terminar</span>
+1. rodar npm test e npm run lint
+2. explicar em 3 linhas o que mudou e por que
+3. listar o que ficou fora, se algo ficou</code></pre>
+  </section>
+
+  <section id="checklist" style="padding:0">
+    <h2>Checklist de revisão de PR</h2>
+    <p>Use em todo PR, seu ou de colega. Marque os itens abaixo conforme for conferindo (o progresso fica salvo neste navegador).</p>
+    <div class="card check" style="margin-top:16px">
+      <label><input type="checkbox" class="progress-check" data-key="pr-0"><span>Li o diff inteiro, não só o resumo do agente.</span></label>
+<label><input type="checkbox" class="progress-check" data-key="pr-1"><span>Testei entrada vazia, enorme e com caracteres estranhos.</span></label>
+<label><input type="checkbox" class="progress-check" data-key="pr-2"><span>Verifiquei se a rota ou função checa quem está pedindo.</span></label>
+<label><input type="checkbox" class="progress-check" data-key="pr-3"><span>Nenhum segredo, token ou dado pessoal aparece em código, log ou erro.</span></label>
+<label><input type="checkbox" class="progress-check" data-key="pr-4"><span>Cada dependência nova é necessária, tem manutenção e licença adequada.</span></label>
+<label><input type="checkbox" class="progress-check" data-key="pr-5"><span>Erros foram tratados, não engolidos em silêncio.</span></label>
+<label><input type="checkbox" class="progress-check" data-key="pr-6"><span>Os testes cobrem caso de borda, não só o caminho feliz.</span></label>
+<label><input type="checkbox" class="progress-check" data-key="pr-7"><span>Rodei os testes eu mesmo e vi a saída verde.</span></label>
+<label><input type="checkbox" class="progress-check" data-key="pr-8"><span>Consigo explicar em 3 frases o que mudou e por quê.</span></label>
+    </div>
+  </section>
+
+  <section id="antipadroes" style="padding:0">
+    <h2>Antipadrões que o curso combate</h2>
+    <div class="table-wrap" style="margin-top:18px">
+      <table>
+        <tr><th>Antipadrão</th><th>Por que dói</th><th>O que ensinamos</th></tr>
+        <tr><td><b>Aceitar tudo sem ler</b></td><td>Bug silencioso e dívida técnica</td><td>Ler e explicar cada trecho antes de commitar</td></tr>
+        <tr><td><b>Prompt gigante</b></td><td>Agente se perde no meio</td><td>Contexto cirúrgico e plano em etapas</td></tr>
+        <tr><td><b>Sem testes</b></td><td>Não há como provar que funciona</td><td>Teste antes, verificação a cada passo</td></tr>
+        <tr><td><b>"Funciona na minha máquina"</b></td><td>Quebra no deploy</td><td>Reprodução e ambiente igual</td></tr>
+        <tr><td><b>Colar código de outro lugar</b></td><td>Licença e segurança</td><td>Origem, licença e revisão</td></tr>
+        <tr><td><b>Esconder o uso de IA</b></td><td>Perde a chance de aprender</td><td>Transparência no PR e no postmortem</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="cuidados" style="padding:0">
+    <h2>Cuidados operacionais</h2>
+    <div class="grid cols-2" style="margin-top:18px">
+      <div class="card"><span class="tag warn-tag">Privacidade</span><h3>Não colar código proprietário em ferramenta pública</h3><p>Antes de usar o agente no trabalho, confira a política da empresa. Em dúvida, pergunte ao time de segurança e prefira a ferramenta aprovada.</p></div>
+      <div class="card"><span class="tag warn-tag">Custo</span><h3>Assinatura ou token tem preço</h3><p>Cada pessoa precisa saber quanto o uso custa. Na Semana 1 há uma aula curta sobre isso, e os exercícios devem caber no plano mais barato.</p></div>
+      <div class="card"><span class="tag warn-tag">Dependência</span><h3>Pelo menos duas semanas sem agente</h3><p>Há exercício sem IA nas Semanas 1, 2 e 7. Saber fazer sem ela é o que permite perceber quando ela erra.</p></div>
+      <div class="card"><span class="tag warn-tag">Segredos</span><h3>Nunca no código, nunca no contexto</h3><p>Chave de API, token ou senha não entram no <code>AGENTS.md</code>, no prompt nem no repositório. Use variáveis de ambiente e credenciais de teste.</p></div>
+    </div>
+  </section>
+
+  <section id="glossario" style="padding:0">
+    <h2>Glossário sem enrolação</h2>
+    <div class="table-wrap" style="margin-top:18px">
+      <table>
+        <tr><th>Termo</th><th>Em português claro</th></tr>
+        <tr><td><b>Agente de codificação</b></td><td>Programa de IA que lê arquivos, propõe e executa mudanças no seu projeto, não apenas responde texto.</td></tr>
+<tr><td><b>Contexto</b></td><td>Tudo o que o modelo considera naquela resposta: instruções, arquivos, histórico da conversa, regras do projeto.</td></tr>
+<tr><td><b>Token</b></td><td>Pedacinho de texto que o modelo processa. Custo e limite de contexto são contados em tokens, não em palavras.</td></tr>
+<tr><td><b>Alucinação</b></td><td>Resposta com forma convincente e conteúdo inventado, como uma função ou pacote que não existe.</td></tr>
+<tr><td><b>Spec</b></td><td>Especificação: o documento curto que diz o que entra, o que sai e quais critérios tornam a tarefa &#x27;pronta&#x27;.</td></tr>
+<tr><td><b>Critério de aceite</b></td><td>Frase testável que só pode ser julgada como verdadeira ou falsa sobre o resultado.</td></tr>
+<tr><td><b>Teste de caracterização</b></td><td>Teste que trava o comportamento atual de código legado, inclusive esquisitices, para permitir refatorar com segurança.</td></tr>
+<tr><td><b>Teste de regressão</b></td><td>Teste criado depois de um bug para garantir que ele não volte.</td></tr>
+<tr><td><b>PR (pull request)</b></td><td>Pedido para juntar uma branch ao projeto principal, onde a revisão acontece.</td></tr>
+<tr><td><b>Loop do agente</b></td><td>Ciclo em que o mesmo erro volta depois das tentativas de correção. Sinal para parar de tentar e investigar.</td></tr>
+<tr><td><b>Dívida técnica</b></td><td>Atalho ou limitação assumida agora que vai custar trabalho mais tarde. Pode ser consciente, se registrada.</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <div class="pager">
+    <a href="projeto.html"><small>← Anterior</small>Projeto final e avaliação</a>
+    <a class="next" href="index.html"><small>Próxima →</small>Voltar ao início do curso</a>
+  </div>
+</main>
+<aside class="toc" aria-label="Nesta página">
+  <p>Nesta página</p>
+  <a href="#ambiente">Ambiente</a>
+  <a href="#agents">Modelo de AGENTS.md</a>
+  <a href="#checklist">Checklist de PR</a>
+  <a href="#antipadroes">Antipadrões</a>
+  <a href="#cuidados">Cuidados</a>
+  <a href="#glossario">Glossário</a>
+</aside>
+</div>
+<footer class="site-footer"><div class="wrap">
+<div><b>Código com IA</b> · Curso online de codificação agêntica para devs júnior. Feito na Polônia, em português.</div>
+<div>8 semanas · encontros ao vivo · prática semanal</div>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

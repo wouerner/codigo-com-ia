@@ -1,0 +1,195 @@
+# -*- coding: utf-8 -*-
+"""Conteudo das semanas 1 a 4."""
+
+WEEKS_1_4 = [
+{
+ "n": 2,
+ "title": "Do desejo à especificação",
+ "tagline": "Transformar pedido vago em critérios que dá para conferir.",
+ "idea": "Antes de pedir código, transforme o desejo em contrato: o que entra, o que sai, quais casos de borda importam e o que fica de fora. Especificação é a primeira ferramenta de direção do agente.",
+ "objetivos": [
+   "Escrever uma especificação de uma página com critérios de aceite verificáveis.",
+   "Decompor uma tarefa em fatias pequenas e independentes.",
+   "Usar o agente para planejar antes de codar, aprovando o plano em vez de aceitar o primeiro chute.",
+ ],
+ "conceitos": [
+   {"t": "Critério de aceite", "d": "Uma frase que só pode ser julgada como verdadeira ou falsa, testável na prática. 'Deve ser seguro' não é critério. 'Senha com menos de 8 caracteres é recusada com a mensagem tal' é."},
+   {"t": "Casos de borda", "d": "O que acontece quando a lista está vazia, quando a rede cai, quando o usuário manda emoji no campo de CEP, quando duas pessoas reservam a mesma cadeira. É onde mora a maior parte dos bugs de código gerado por IA, porque o modelo otimiza para o caminho feliz."},
+   {"t": "Decomposição", "d": "Uma task de uma tarde, não de uma semana. Se o agente precisou de mais de uma tentativa para entender o pedido, a fatia provavelmente era grande demais. Cada fatia precisa de um teste próprio que a valide sem precisar das outras."},
+   {"t": "Planejar antes de executar", "d": "Pedir o plano primeiro e só então autorizar a implementação é o equivalente a ler a receita antes de mexer no fogão. O agente propõe arquivos que vai criar, decisões e riscos; você corta o que estiver sobrando antes de virar código."},
+ ],
+ "roteiro": [
+   ["0–15 min", "Conceito", "Pedido vago contra contrato verificável, com exemplos do mercado real."],
+   ["15–55 min", "Ao vivo", "O instrutor transforma um pedido de 'sistema de agendamento' em spec de uma página e depois pede ao agente apenas o plano. A turma vota para cortar escopo."],
+   ["55–78 min", "Prática guiada", "Exercício do bilhete de cliente: cada pessoa escreve sua spec e troca com um colega para caçar critérios ambíguos."],
+   ["78–90 min", "Fechamento", "Checklist, dúvidas e a diferença entre spec e documento de design."],
+ ],
+ "exercicio": {
+   "titulo": "Do bilhete do cliente à especificação",
+   "cenario": "Um cliente manda o bilhete: 'Quero uma página onde as pessoas agendem horários de atendimento e não pode marcar duas vezes o mesmo horário.' Sua missão é transformar isso em uma spec de uma página, antes de qualquer código.",
+   "passos": [
+     "Liste perguntas em aberto que o bilhete não responde: duração do atendimento, fuso, cancelamento, quantos dias à frente, quem pode ver a agenda.",
+     "Para cada pergunta, tome uma decisão provisória e registre no documento como 'decisão assumida', com uma linha de justificativa. Nada de deixar em aberto.",
+     "Escreva de 6 a 10 critérios de aceite que possam ser conferidos com um teste ou um clique. Cubra um caso de borda para cada regra: escolha vazia, dois cliques simultâneos, horário no passado.",
+     "Liste o que está fora do escopo de propósito. Uma boa spec também diz não.",
+     "Envie a spec ao seu agente e peça só o plano de implementação e os testes. Marque tudo o que ele assumiu por conta própria e ajuste o documento.",
+   ],
+   "entrega": ["spec.md de até uma página com critérios de aceite numerados", "Rascunho do plano devolvido pelo agente, com suas anotações sobre o que ele assumiu"],
+   "criterios": [
+     "Cada critério pode ser testado e dá resposta sim ou não.",
+     "Existe ao menos um caso de borda tratado por regra de negócio.",
+     "A seção 'fora do escopo' tem pelo menos duas linhas.",
+     "Você percebeu alguma lacuna do cliente que só apareceu quando tentou escrever o critério.",
+   ],
+   "dica": "Se um critério começa com 'deve ser rápido', 'deve ser amigável' ou 'deve funcionar bem', você ainda não tem um critério. Pergunte: como eu saberia que falhou?",
+   "code": {
+     "label": "Antes e depois",
+     "body": "# Desejo vago\nAgendamento sem duplicidade.\n\n# Criterio de aceite\nCA-03: Para o mesmo profissional, um intervalo\nque ja possui agendamento ativo e recusado\ncom HTTP 409 e a mensagem 'Horario ja ocupado'.\n\nCA-04: Dois pedidos simultaneos para o mesmo\nintervalo resultam em exatamente um sucesso.\n\n# Fora do escopo\nPagamento, lembretes por e-mail, recorrencia."
+   },
+ },
+ "armadilhas": [
+   {"t": "Spec gigante", "d": "Documento de 10 páginas costuma ser sinal de que a primeira fatia ainda não foi escolhida. Uma página, uma entrega."},
+   {"t": "Deixar o agente decidir regra de negócio", "d": "Ele decide bem por padrão de mercado. O problema é o seu cliente não usar o padrão de mercado. Decisão de negócio é sua e vem escrita."},
+   {"t": "Plano aceito sem ler", "d": "Se você não consegue explicar o plano em três frases para um colega, ainda não deveria autorizar a execução."},
+ ],
+ "proximo": "Trazer uma spec de uma funcionalidade real do seu projeto e o AGENTS.md dele, se já existir, para as próximas semanas.",
+ "slides": [
+   {"kind": "title", "kicker": "Semana 2 de 8", "title": "Do desejo à especificação", "sub": "Transforme o pedido vago em um contrato verificável."},
+   {"kind": "big", "text": "Código é barato de gerar. <em>Clareza</em> é o que ficou caro."},
+   {"kind": "bullets", "title": "O que uma boa spec responde", "items": ["O que entra: exemplos de dados reais", "O que sai: formato, códigos de resposta, mensagens", "O que impede: validações e limites", "O que não é o problema agora"]},
+   {"kind": "cols", "title": "Critério de verdade", "left_title": "Não é critério", "left": ["'Deve ser seguro'", "'Deve ser rápido'", "'Interface amigável'", "'Trata bem os erros'"], "right_title": "É critério", "right": ["'Senha menor que 8 é recusada'", "'Lista de 100 itens responde em 1s'", "'Botão aparece desabilitado sem e-mail'", "'Erro mostra mensagem e código da linha'"]},
+   {"kind": "bullets", "title": "Onde nascem os bugs", "items": ["Lista vazia, campo em branco, acento e emoji", "Duas pessoas fazendo a mesma coisa ao mesmo tempo", "Rede que cai no meio, pedido repetido", "O caminho feliz quase sempre funciona. O resto não."]},
+   {"kind": "bullets", "title": "Decompor é uma habilidade de sênior", "items": ["Uma fatia que cabe em uma tarde de trabalho", "Um objetivo, um conjunto pequeno de testes", "Se você não consegue descrever pronto em 3 frases, divida de novo", "Uma fatia não deveria depender de outra para ser validada"]},
+   {"kind": "demo", "title": "Ao vivo: pedindo o plano", "items": ["Bilhete do cliente lido ao pé da letra", "Instrutor escreve a spec com a turma", "Agente devolve plano e arquivos propostos", "Turma corta escopo e registra decisões assumidas"]},
+   {"kind": "exercise", "title": "Exercício da semana", "text": "Do bilhete do cliente à especificação", "items": ["Liste as perguntas em aberto do bilhete", "Decida cada uma como 'decisão assumida'", "Escreva de 6 a 10 critérios testáveis", "Peça só o plano ao agente e marque o que ele assumiu"]},
+   {"kind": "bullets", "title": "Antes da semana 3", "items": ["Sua spec de uma página está pronta e revisada por um colega", "Você já sabe qual funcionalidade vai implementar nesta semana", "Anotei o que meu agente precisou saber para planejar bem"]},
+ ],
+},
+{
+ "n": 3,
+ "title": "Contexto é tudo",
+ "tagline": "Como dar ao agente o contexto certo, sem afogar ele em informação.",
+ "idea": "O agente só sabe o que você mostra. As regras do projeto, o padrão de código e as referências certas são o que separa um código genérico de um código que o time aceita.",
+ "objetivos": [
+   "Escrever um AGENTS.md útil: curto, com regras que mudam decisão.",
+   "Escolher arquivos de referência em vez de despejar o repositório inteiro.",
+   "Reconhecer quando falta contexto e formular a pergunta certa ao agente.",
+ ],
+ "conceitos": [
+   {"t": "Regras do projeto", "d": "AGENTS.md (ou arquivo equivalente do seu agente) é o lugar onde ficam combinados: stack, como rodar testes, convenções de nomes, o que nunca mexer. Ele vale para todas as tarefas e evita repetir as mesmas instruções em cada pedido."},
+   {"t": "Contexto cirúrgico", "d": "Apontar os 3 a 5 arquivos que importam, o teste que quebra e o trecho relevante vale mais que anexar o repositório inteiro. Mais texto não é mais entendimento; é mais ruído para o modelo filtrar."},
+   {"t": "Referência de estilo", "d": "Se o time já resolveu algo parecido, diga: 'siga o padrão de src/users'. O agente copia convenções muito bem quando vê um exemplo e tende a inventar padrão novo quando não vê nenhum."},
+   {"t": "Contexto que envelhece", "d": "Arquivo de regras desatualizado é pior que ausência dele, porque o agente segue com confiança. Regra que virou mentira deve sair no mesmo PR que mudou o comportamento."},
+ ],
+ "roteiro": [
+   ["0–15 min", "Conceito", "O que entra no AGENTS.md e o que é conversa fiada."],
+   ["15–55 min", "Ao vivo", "Instrutor abre um repo bagunçado com dois padrões conflitantes, pede uma feature ao agente sem contexto e mostra o Frankenstein. Depois escreve o AGENTS.md e repete."],
+   ["55–78 min", "Prática guiada", "Cada pessoa escreve as cinco regras do seu próprio projeto e testa com um pedido real."],
+   ["78–90 min", "Fechamento", "Antes e depois, dúvidas, checklist."],
+ ],
+ "exercicio": {
+   "titulo": "O manual do seu repositório",
+   "cenario": "Seu projeto (pessoal ou de estudo) vai receber uma feature nova nesta semana. Antes disso, você vai escrever o documento que qualquer agente precisa ler para trabalhar nele sem fazer feio.",
+   "passos": [
+     "Crie AGENTS.md na raiz do projeto com no máximo 60 linhas. Nada de história da empresa: só o que muda uma decisão de código.",
+     "Inclua obrigatoriamente: como rodar o projeto e os testes; stack e versões principais; convenções de nome e de estrutura de pastas; o que nunca fazer (ex.: commitar direto na main, adicionar dependência sem avisar, mexer em migrations).",
+     "Adicione uma seção 'antes de terminar': a lista de verificação que o agente deve seguir (rodar testes, lint, atualizar doc, formato de commit).",
+     "Teste o documento: peça ao agente uma mudança pequena em duas condições, com e sem o arquivo (remova temporariamente ou compare com a resposta anterior).",
+     "Anote uma regra que o agente ignorou e reescreva com exemplo concreto ('use structuredClone, não JSON.parse(JSON.stringify())') no lugar de 'escreva código moderno'.",
+   ],
+   "entrega": ["AGENTS.md commitado no projeto", "Breve registro da comparação: o que mudou na resposta com contexto e qual regra precisou de exemplo"],
+   "criterios": [
+     "O documento tem menos de 60 linhas e cada regra é específica o suficiente para ser seguida.",
+     "Existe pelo menos uma regra com exemplo prático do 'faça assim'.",
+     "Você testou de fato, com e sem o arquivo, e percebeu diferença em algo além da formatação.",
+     "Não há segredo, senha ou dado sensível no documento.",
+   ],
+   "dica": "Regra boa é regra que você consegue mostrar em um arquivo real do seu repositório. Se não existe exemplo, talvez a regra seja só uma preferência pessoal.",
+   "code": {
+     "label": "AGENTS.md mínimo (exemplo)",
+     "body": "# Projeto trilha-viagens\n\n## Rodar\n- npm install\n- npm run dev  (http://localhost:5173)\n- npm test     (todos os testes devem passar)\n\n## Stack\n- TypeScript strict + React 18 + Vite\n- Testes: Vitest + Testing Library\n- Sem novos pacotes de UI sem combinar com o time\n\n## Convencoes\n- Componentes em src/components/PascalCase.tsx\n- Regras de negocio ficam em src/domain, nunca no componente\n- Datas trafegam como ISO string; formatacao so na borda\n\n## Nunca\n- Commitar segredo, .env ou credencial\n- Mexer em migrations sem aviso\n- Ignorar teste que esta falhando\n\n## Antes de terminar\n1. rodar npm test e npm run lint\n2. explicar em 3 linhas o que mudou e por que\n3. listar o que ficou fora, se algo ficou"
+   },
+ },
+ "armadilhas": [
+   {"t": "Anexar o repositório inteiro", "d": "Milhares de linhas irrelevantes aumentam custo e distraem o modelo. Escolha os arquivos que importam para a tarefa."},
+   {"t": "Regra vaga e bonita", "d": "'Escreva código limpo e escalável' não muda nada. 'Toda rota nova valida entrada com zod' muda."},
+   {"t": "Segredo no arquivo de contexto", "d": "Nunca coloque chave, token ou senha no AGENTS.md. Ele vai parar no repositório e no contexto de ferramentas externas."},
+ ],
+ "proximo": "Deixar o projeto com o AGENTS.md pronto para a semana 4, quando a primeira feature será implementada de verdade.",
+ "slides": [
+   {"kind": "title", "kicker": "Semana 3 de 8", "title": "Contexto é tudo", "sub": "Regras do projeto, referências e contexto cirúrgico."},
+   {"kind": "big", "text": "O agente só sabe o que você <em>mostra</em>."},
+   {"kind": "bullets", "title": "O que o agente precisa ver", "items": ["Como rodar e testar o projeto", "Stack, versões e convenções que o time segue", "Os arquivos que importam para essa tarefa", "Um exemplo de algo parecido já feito no repositório"]},
+   {"kind": "cols", "title": "AGENTS.md: o que entra e o que não entra", "left_title": "Entra", "left": ["Comandos para rodar e testar", "Convenções com exemplo concreto", "'Nunca' que protege produção", "Checklist de fim de tarefa"], "right_title": "Fica de fora", "right": ["História da empresa", "Jargão motivacional", "'Código limpo e escalável'", "Senha, token e credencial"]},
+   {"kind": "bullets", "title": "Contexto cirúrgico", "items": ["Aponte 3 a 5 arquivos relevantes, não o repo inteiro", "Diga qual teste quebra e mostre a saída do erro", "Referencie um exemplo parecido: 'siga src/users'", "Mais contexto não é melhor. Contexto certo é."]},
+   {"kind": "big", "text": "Arquivo de regra desatualizado é pior do que <em>não existir</em>."},
+   {"kind": "demo", "title": "Ao vivo: repo bagunçado", "items": ["Mesma feature sem contexto: código fora do padrão", "Escrevendo o AGENTS.md com a turma", "Mesma feature com contexto: o que mudou?", "Uma regra reescrita com exemplo concreto"]},
+   {"kind": "exercise", "title": "Exercício da semana", "text": "O manual do seu repositório", "items": ["AGENTS.md com no máximo 60 linhas", "Rodar, testar, stack, convenções, nunca, antes de terminar", "Testar com e sem o arquivo", "Reescrever a regra que o agente ignorou"]},
+   {"kind": "bullets", "title": "Antes da semana 4", "items": ["AGENTS.md commitado e testado", "Uma funcionalidade pequena escolhida para implementar", "O teste que hoje falha por falta dela (ou um rascunho dele)"]},
+ ],
+},
+{
+ "n": 4,
+ "title": "Ciclo agêntico na prática",
+ "tagline": "Implementar uma feature com testes antes do código e passos pequenos.",
+ "idea": "O ciclo agêntico é: entender, planejar, escrever um teste que falha, deixar o agente implementar até passar, revisar e commitar. Você controla o ritmo e a prova de que funciona.",
+ "objetivos": [
+   "Conduzir o ciclo completo em uma feature pequena, do teste que falha ao commit.",
+   "Escrever testes que expressam os critérios de aceite da semana 2, não apenas o caminho feliz.",
+   "Perceber quando o agente está em loop e interromper a tempo.",
+ ],
+ "conceitos": [
+   {"t": "Teste primeiro, agente depois", "d": "Você escreve o teste (ou revisa o teste que o agente propôs) antes do código de produção. Assim o 'pronto' deixa de ser opinião do modelo e vira uma condição objetiva: o teste passa e os antigos continuam passando."},
+   {"t": "Passos pequenos e commits pequenos", "d": "Uma alteração por vez: um teste, uma implementação mínima, um commit. Quando algo quebra, você sabe exatamente onde olhar. Agente que altera 12 arquivos de uma vez dificulta saber o que causou o quê."},
+   {"t": "Verificação independente", "d": "Rode você mesmo os testes, o lint e o app. Não aceite como prova a frase 'os testes passam'. Peça o output real e confira com seus olhos."},
+   {"t": "Loop de correção", "d": "Agente erra, você mostra a saída do erro, ele corrige. Isso funciona duas ou três vezes. Se o mesmo erro voltar depois disso, pare: o problema é de contexto, de plano ou de requisito, não de tentativa."},
+ ],
+ "roteiro": [
+   ["0–15 min", "Conceito", "O ciclo completo e por que ele protege o dev júnior."],
+   ["15–55 min", "Ao vivo", "Instrutor implementa uma feature pequena do zero: critérios, testes que falham, agente, correção, review, commit. Mostra uma vez o agente em loop e como sair."],
+   ["55–78 min", "Prática guiada", "Turma começa a feature da semana ao vivo, tirando dúvidas de ferramenta e de git."],
+   ["78–90 min", "Fechamento", "Como saber que está pronto, dúvidas, combinados para a semana 5."],
+ ],
+ "exercicio": {
+   "titulo": "Sua primeira feature conduzida",
+   "cenario": "Implemente a funcionalidade que você especificou na Semana 2, ou uma feature pequena equivalente, usando o AGENTS.md da Semana 3. O resultado tem que ser um histórico de commits que outra pessoa consegue revisar.",
+   "passos": [
+     "Crie uma branch a partir da main e abra um rascunho de PR no GitHub descrevendo a spec em 3 linhas.",
+     "Escreva os testes que cobrem os critérios de aceite (incluindo um caso de borda). Rode e mostre que falham pelo motivo esperado.",
+     "Para cada teste: peça ao agente a menor implementação que o faz passar. Rode os testes você mesmo. Se passar, commit mensal no formato do time (ou feat: ...).",
+     "Não deixe o agente reescrever teste existente para 'fazer passar'. Se um teste precisa mudar, pare e explique o motivo antes.",
+     "Ao final, peça ao agente uma revisão do próprio diff, mas leia o diff inteiro você primeiro. Corrija, abra o PR e peça revisão a um colega da turma.",
+     "Registre no PR: o que o agente fez, o que você corrigiu e o que ficou fora do escopo.",
+   ],
+   "entrega": ["PR aberto com pelo menos 4 commits pequenos", "Testes automatizados verdes cobrindo os critérios e um caso de borda", "Descrição no PR dizendo o que a IA fez e o que você mudou"],
+   "criterios": [
+     "Cada critério de aceite principal tem um teste correspondente.",
+     "Pelo menos um commit demonstra o teste falhando antes da implementação, ou o PR relata isso com honestidade.",
+     "O código de produção está separado em camadas como o AGENTS.md pede.",
+     "Você rodou os testes você mesmo: a saída verde está no PR ou no registro de entrega.",
+   ],
+   "dica": "Se o agente propôs três arquivos novos e você só precisava de um, pare. Escopo inchado é dívida técnica com roupa de novidade.",
+   "code": {
+     "label": "Ritmo de trabalho da semana",
+     "body": "git switch -c feat/validar-agendamento\ngit commit --allow-empty -m \"test: criterios de aceite (falhando)\"\n# 1. teste que falha: npm test\n# 2. implementacao minima via agente\n# 3. npm test  -> verde\n# 4. git diff  -> ler tudo\n# 5. git commit -m \"feat: valida conflito de horario\"\n# repita para o proximo criterio"
+   },
+ },
+ "armadilhas": [
+   {"t": "Pedir a feature inteira de uma vez", "d": "Janela de contexto, diffs gigantes e revisão impossível. Fatias pequenas custam menos de todos os lados."},
+   {"t": "'Os testes passam' sem ver a saída", "d": "Pode ser que o agente pulou o teste, alterou o teste ou nem rodou. Confira você mesmo."},
+   {"t": "Deixar o agente trocar o teste", "d": "Quando o teste atrapalha, o modelo tem alta tendência a ajustar o teste para o código. O teste representa o combinado; o código tem que se adaptar."},
+ ],
+ "proximo": "Trazer o PR aberto para a Semana 5. Vamos revisar o seu e os dos colegas.",
+ "slides": [
+   {"kind": "title", "kicker": "Semana 4 de 8", "title": "Ciclo agêntico na prática", "sub": "Teste primeiro, agente depois, commits pequenos."},
+   {"kind": "bullets", "title": "O ciclo que você vai repetir pelo resto da carreira", "items": ["Entender o problema e os critérios", "Escrever o teste que falha", "Pedir ao agente a menor implementação que passa", "Rodar, ler o diff, commit", "Revisar de novo antes do PR"]},
+   {"kind": "big", "text": "A IA leva o crédito. Você leva a <em>garantia</em>."},
+   {"kind": "bullets", "title": "Por que teste vem antes", "items": ["'Pronto' deixa de ser opinião do modelo", "O agente não tem permissão de mudar o alvo", "Se ele quebrar algo antigo, você percebe na hora", "O commit fica pequeno de forma natural"]},
+   {"kind": "bullets", "title": "Quando o agente entra em loop", "items": ["Mesma correção errada repetida duas vezes: pare", "Leia a saída do erro inteira, não só a última linha", "Volte ao plano: o requisito está claro?", "Se persistir, particione o problema ou comece o passo de novo"]},
+   {"kind": "code", "title": "Ritmo de uma fatia", "body": "# 1. teste que falha\n# 2. pergunta ao agente: menor codigo para passar\n# 3. npm test\n# 4. git diff   (leia tudo!)\n# 5. npm test  (verde de novo)\n# 6. git commit -m \"feat: ...\"\n# proximo criterio"},
+   {"kind": "demo", "title": "Ao vivo: feature do zero", "items": ["Critérios e teste falhando", "Agente implementa, instrutor lê o diff", "Um erro em loop e como sair", "Review, commit, rascunho de PR"]},
+   {"kind": "exercise", "title": "Exercício da semana", "text": "Sua primeira feature conduzida", "items": ["Branch e PR em rascunho", "Testes primeiro, um caso de borda incluído", "Um commit por critério, mensagem clara", "PR conta o que a IA fez e o que você corrigiu"]},
+   {"kind": "bullets", "title": "Antes da semana 5", "items": ["PR aberto com testes verdes e histórico legível", "Diff relido por você do início ao fim", "Uma dúvida concreta sobre o próprio código para levar ao review"]},
+ ],
+},
+]

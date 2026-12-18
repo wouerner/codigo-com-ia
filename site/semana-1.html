@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semana 1 · Prompt engineering e como a IA funciona · Código com IA</title>
+<meta name="description" content="Prompt engineering e como a IA funciona: O que é, como funciona e por que critérios de aceite mudam a resposta.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Semana 1 · Prompt engineering e como a IA funciona · Código com IA">
+<meta property="og:description" content="Prompt engineering e como a IA funciona: O que é, como funciona e por que critérios de aceite mudam a resposta.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://codigo-com-ia-curso-de-codificacao-agentica-para-jwrkz28xyx.openbot.site/assets/og.png">
+<meta property="og:image:alt" content="Código com IA: curso online de codificação agêntica para devs júnior">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#16181c">
+<script>try{var t=localStorage.getItem("curso-ia-theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html"><span class="brand-mark">&gt;_</span><span>Código com IA<small>do prompt ao deploy</small></span></a>
+<nav class="nav" aria-label="Navegação principal">
+<a href="index.html">O curso</a>
+<a href="index.html#semanas" class="active">Semanas</a>
+<a href="slides.html">Slides</a>
+<a href="projeto.html">Projeto final</a>
+<a href="recursos.html">Recursos</a>
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Alternar tema claro e escuro"><span aria-hidden="true">☾</span></button>
+</nav></div></header>
+<header class="page-hero"><div class="wrap">
+  <p class="eyebrow">Semana 1 de 8 · encontro de 90 min</p>
+  <h1>Prompt engineering e como a IA funciona</h1>
+  <p class="lead">Prompt engineering não é truque de mágica: é comunicação técnica. Um modelo de linguagem prevê a continuação mais provável do texto, então tudo o que você dá a ele (papel, tarefa, contexto, restrições, exemplos e critérios de aceite) muda o que ele produz. Aprender a montar esse pedido é o primeiro passo para dirigir um agente.</p>
+  <div class="meta-row">
+    <span class="chip"><b>Encontro</b> 90 min ao vivo</span>
+    <span class="chip"><b>Prática</b> 2–3 h</span>
+    <span class="chip"><b>Entrega</b> exercício individual</span>
+    <a class="chip" href="slides.html#s1-0" style="text-decoration:none;background:var(--solid);color:#fff;border-color:var(--solid)">▶ Abrir slides da semana</a>
+  </div>
+</div></header>
+
+<div class="wrap article">
+<main>
+  <section id="objetivos" style="padding:0">
+    <h2 style="margin-top:0">O que você leva desta semana</h2>
+    <ul class="ticks" style="margin-top:16px">
+      <li>Explicar o que é prompt engineering e por que ele é comunicação técnica, não adivinhação.</li>
+<li>Descrever como um modelo de linguagem gera código: tokens, previsão, contexto e limites.</li>
+<li>Montar um prompt com papel, tarefa única, contexto, restrições, critérios de aceite e formato de saída.</li>
+<li>Reconhecer prompts fracos e reescrevê-los com exemplos e critérios que dá para verificar.</li>
+    </ul>
+  </section>
+
+  <section id="conceitos" style="padding:0">
+    <h2>Conceitos</h2>
+    <div class="grid cols-2" style="margin-top:20px">
+      <div class="card"><span class="tag">Conceito</span><h3>O que é prompt engineering</h3><p>É a prática de organizar a instrução, o contexto e os exemplos para obter do modelo uma resposta útil, confiável e verificável. Envolve decidir o que pedir, o que mostrar, o que proibir, como exemplificar e em que formato a resposta deve voltar. Não existe frase secreta: existe pedido claro e iteração com verificação.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Como a IA gera código</h3><p>O modelo quebra o texto em pedaços chamados tokens e prevê o próximo, por probabilidade. Ele aprendeu isso lendo milhões de repositórios, então imita muito bem o estilo de programar de gente de verdade. Mas imitar não é conferir: ele não roda o seu código e não conhece o seu sistema a menos que você mostre.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Contexto é o que ele vê</h3><p>Tudo o que o modelo considera são as regras do projeto, o seu pedido, os arquivos anexados e o histórico da conversa. O que não está lá, ele preenche com o padrão mais comum. Na maioria das vezes o erro nasce aí: não por falta de inteligência, mas por falta de informação ou de critério.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Anatomia de um prompt que funciona</h3><p>Seis blocos: papel e projeto (onde estamos), tarefa única e específica, contexto real (arquivos, trechos, logs), restrições e o que não fazer, critérios de aceite (quando está pronto) e formato da resposta (como você quer receber). Nem todo prompt precisa dos seis, mas o problema quase sempre é um bloco que faltou.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Técnicas que ajudam de verdade</h3><p>Few-shot: mostrar um ou dois exemplos de entrada e saída esperada. Formato estruturado: pedir lista, tabela, JSON ou diff. Decomposição: uma tarefa por pedido. Planejar antes: pedir o plano e aprovar antes do código. Estado do erro: colar a saída real, não resumir. Iteração: verificar, apontar a diferença e pedir de novo.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Critérios de aceite são a prova</h3><p>O prompt diz o que você quer; o critério de aceite diz como saber se veio. &#x27;Validar bem o CSV&#x27; não é critério. &#x27;Linha sem vírgula vai para a lista de erros com o número da linha e o arquivo vazio retorna lista vazia sem quebrar&#x27; é. Sem critério testável, o agente escolhe o padrão médio dele, e você descobre o defeito tarde.</p></div>
+    </div>
+  </section>
+
+  <section id="roteiro" style="padding:0">
+    <h2>Roteiro do encontro</h2>
+    <div class="timeline" style="margin-top:14px">
+      <div class="timeline-row"><div class="timeline-time">0–15 min</div><div><h3>Conceito</h3><p>Prompt engineering em linguagem simples: comunicação técnica, não truque. Como o modelo gera código e quais são as camadas de contexto.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">15–55 min</div><div><h3>Ao vivo: do vago ao engenheirado</h3><p>O instrutor pede uma leitura de CSV com uma frase vaga, aceita a primeira resposta e caça os defeitos. Depois reescreve o prompt com os seis blocos, roda de novo e compara. Fica claro o que mudou por causa de cada bloco.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">55–78 min</div><div><h3>Prática guiada</h3><p>Cada pessoa reescreve o próprio pedido usando o modelo de prompt do material de apoio. Depois troca com um vizinho, que procura o bloco faltando ou o adjetivo sem critério.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">78–90 min</div><div><h3>Fechamento</h3><p>Tour pelo material de apoio com os exemplos, checklist do exercício e a ponte para a Semana 2: critérios de aceite.</p></div></div>
+    </div>
+  </section>
+
+  <section id="exercicio" style="padding:0">
+    <h2>Exercício da semana</h2>
+    <div class="exercise">
+      <p class="label">Prática · vale nota</p>
+      <h3>Do prompt vago ao prompt engenheirado</h3>
+      <p>Você recebeu de um cliente imaginário o pedido vago: &#x27;quero uma função que leia um arquivo CSV de clientes e valide os dados&#x27;. Seu trabalho não é acertar de primeira: é mostrar, com dois prompts, como a engenharia de prompt muda a qualidade do que a IA entrega.</p>
+      <h3 style="font-family:var(--sans);font-size:15px;font-weight:700;margin-top:22px">Passo a passo</h3>
+      <ol class="steps check" style="margin-top:10px">
+        <li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s1-p1"><span>Em um repositório novo, envie ao seu agente só a frase do cliente, sem explicação extra. Salve o código gerado como versão A e guarde o prompt usado.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s1-p2"><span>Leia a versão A linha por linha e liste pelo menos 3 problemas reais: suposição sobre o separador, falta de tratamento de célula vazia, validação fraca de e-mail, erro engolido. Para cada um, escreva por que ele passa despercebido.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s1-p3"><span>Monte o prompt B com os seis blocos do material de apoio: papel e projeto, tarefa única, contexto, restrições inclusive o que não fazer, critérios de aceite numerados e formato da resposta. Use os exemplos do guia como referência.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s1-p4"><span>Envie o prompt B e salve o código como versão B. Rode as duas versões com um caso normal e dois casos de borda (arquivo vazio, linha malformada).</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s1-p5"><span>Compare: aponte três diferenças concretas e uma coisa que a versão B ainda errou ou exagerou. Em seguida, teste um ajuste fino de prompt (um exemplo a mais ou uma restrição mais clara) e diga o que mudou.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s1-p6"><span>Guarde os dois prompts no arquivo prompts.md, separados, com três linhas de reflexão sobre o que cada bloco acrescentou.</span></label></li>
+      </ol>
+      <p style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:18px 0 0">Modelo de prompt engenheirado (adaptado ao exercício)</p><pre><code><span class="c"># Prompt B: leitor de CSV de clientes</span>
+
+Papel: voce e um dev senior em TypeScript, em um repo
+sem dependencias externas alem do runtime.
+Tarefa: implementar lerClientes(caminho): Resultado.
+
+Contexto:
+- CSV com cabecalho nome,email,telefone
+- separador pode ser virgula ou ponto e virgula
+- arquivo pode estar vazio ou ter linha malformada
+
+Restricoes:
+- nao adicionar nenhuma dependencia
+- nao lancar excecao nao tratada
+
+Criterios de aceite (numerados):
+CA-1: arquivo vazio retorna lista vazia e erros vazios
+CA-2: linha sem 3 colunas vai para erros com numero da linha
+CA-3: email sem @ vai para erros com motivo &#x27;email invalido&#x27;
+CA-4: separador detectado pelo cabecalho
+CA-5: BOM e CRLF tratados sem sujeira na primeira coluna
+
+Formato da resposta:
+1. plano curto em 3 linhas
+2. codigo de lerClientes e do tipo Resultado
+3. 5 testes rodaveis, um caso de borda por teste
+Se algo for ambiguo, pergunte antes de escrever codigo.</code></pre>
+      <div class="callout tip"><p><b>Dica:</b> Prompt bom não é o mais longo: é o que elimina dúvida. Se ficou maior e ainda vago, você só aumentou o volume. Troque cada adjetivo (&#x27;seguro&#x27;, &#x27;robusto&#x27;, &#x27;cuidadoso&#x27;) por um critério que dá para testar.</p></div>
+      <div class="grid cols-2" style="margin-top:18px;gap:24px">
+        <div>
+          <h3 style="font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3)">O que entregar</h3>
+          <ul class="clean" style="margin-top:8px"><li>prompts.md com o prompt A, o prompt B e a reflexão de três linhas</li>
+<li>Arquivos versao_a e versao_b (ou um único arquivo com as duas funções claramente separadas)</li>
+<li>Registro do teste com um caso normal e dois casos de borda</li></ul>
+        </div>
+        <div>
+          <h3 style="font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3)">Critérios de aceite do exercício</h3>
+          <ul class="clean" style="margin-top:8px"><li>O prompt B tem os seis blocos e pelo menos 4 critérios de aceite que só se julgam com sim ou não.</li>
+<li>O prompt B inclui pelo menos uma restrição do tipo &#x27;não faça&#x27; e um formato de resposta explícito.</li>
+<li>Os 3 problemas apontados na versão A são reais e você explica o efeito de cada um.</li>
+<li>Você tentou rodar as duas versões e mostrou o que aconteceu nos casos de borda.</li>
+<li>Você mostra um ajuste de prompt e o que ele mudou, em vez de apenas comparar vago contra bonito.</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="armadilhas" style="padding:0">
+    <h2>Armadilhas comuns</h2>
+    <div class="grid cols-1" style="margin-top:18px;gap:12px">
+      <div class="card"><h3>Achar que prompt engineering é truque mágico</h3><p>Não existe &#x27;frase que força o modelo a acertar&#x27;. Existe pedido claro, critério verificável e iteração. Quem procura fórmula secreta só troca o problema de lugar.</p></div>
+<div class="card"><h3>&#x27;Seja cuidadoso e escreva código seguro&#x27;</h3><p>Adjetivo não vira instrução. &#x27;Seja seguro&#x27; não diz o que validar nem o que está proibido. Troque por regras concretas: validar tal entrada, não logar token, recusar tamanho maior que X.</p></div>
+<div class="card"><h3>Várias tarefas num prompt só</h3><p>&#x27;Lê o CSV, cria a API, monta a tela e escreve a doc&#x27; dilui o foco e multiplica o que pode sair errado. Uma tarefa por pedido, uma entrega por tarefa.</p></div>
+<div class="card"><h3>Prompt maior sem mais critério</h3><p>Contexto excessivo distrai o modelo e aumenta o custo. Mais parágrafos não compensam falta de critério de aceite.</p></div>
+<div class="card"><h3>&#x27;A IA usou essa biblioteca, logo existe&#x27;</h3><p>Um pacote com nome convincente pode não existir ou estar abandonado. Sempre verifique no registro oficial antes de instalar.</p></div>
+    </div>
+  </section>
+
+  <section id="slides" style="padding:0">
+    <h2>Slides do encontro</h2>
+    <div class="card" style="margin-top:16px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+      <div>
+        <h3 style="margin-bottom:4px">Baralho da Semana 1</h3>
+        <p>16 slides para conduzir o encontro do início ao fechamento. Setas do teclado navegam, Esc volta para o curso.</p>
+      </div>
+      <a href="slides.html#s1-0" style="background:var(--solid);color:#fff;text-decoration:none;padding:11px 18px;border-radius:10px;font-weight:600;font-size:14px;white-space:nowrap">▶ Apresentar</a>
+    </div>
+  </section>
+
+  <section id="material" style="padding:0"><h2>Material de apoio</h2><div class="grid cols-1" style="margin-top:16px"><a class="week-card" href="material-semana-1.html"><span class="week-num">MATERIAL DE APOIO</span><h3>Prompt engineering: guia de apoio com exemplos</h3><p>Anatomia do prompt, template copiável, 5 comparações de prompt ruim contra prompt engenheirado (feature, bug, testes, refatoração e revisão), técnicas em ação, antipadrões e checklist.</p><span class="arrow">Abrir material →</span></a></div></section>
+  <div class="callout warn" style="margin-top:36px"><p><b>Para a próxima semana:</b> Ler o guia de apoio, trazer o prompts.md concluído e começar a pensar em critérios de aceite: na Semana 2 eles viram contrato escrito.</p></div>
+
+  <div class="pager">
+    <a href="index.html"><small>← Anterior</small>O curso</a>
+    <a class="next" href="semana-2.html"><small>Próxima →</small>Semana 2 · Do desejo à especificação</a>
+  </div>
+</main>
+
+<aside class="toc" aria-label="Nesta página">
+  <p>Nesta aula</p>
+  <a href="#objetivos">O que você leva</a>
+<a href="#conceitos">Conceitos</a>
+<a href="#roteiro">Roteiro do encontro</a>
+<a href="#exercicio">Exercício da semana</a>
+<a href="#armadilhas">Armadilhas</a>
+<a href="#material">Material de apoio</a>
+<a href="#slides">Slides</a>
+</aside>
+</div>
+<footer class="site-footer"><div class="wrap">
+<div><b>Código com IA</b> · Curso online de codificação agêntica para devs júnior. Feito na Polônia, em português.</div>
+<div>8 semanas · encontros ao vivo · prática semanal</div>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

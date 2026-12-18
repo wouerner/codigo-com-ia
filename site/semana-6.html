@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semana 6 · Debug agêntico · Código com IA</title>
+<meta name="description" content="Debug agêntico: Quando o agente se perde: reproduzir, isolar, provar.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Semana 6 · Debug agêntico · Código com IA">
+<meta property="og:description" content="Debug agêntico: Quando o agente se perde: reproduzir, isolar, provar.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://codigo-com-ia-curso-de-codificacao-agentica-para-jwrkz28xyx.openbot.site/assets/og.png">
+<meta property="og:image:alt" content="Código com IA: curso online de codificação agêntica para devs júnior">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#16181c">
+<script>try{var t=localStorage.getItem("curso-ia-theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html"><span class="brand-mark">&gt;_</span><span>Código com IA<small>do prompt ao deploy</small></span></a>
+<nav class="nav" aria-label="Navegação principal">
+<a href="index.html">O curso</a>
+<a href="index.html#semanas" class="active">Semanas</a>
+<a href="slides.html">Slides</a>
+<a href="projeto.html">Projeto final</a>
+<a href="recursos.html">Recursos</a>
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Alternar tema claro e escuro"><span aria-hidden="true">☾</span></button>
+</nav></div></header>
+<header class="page-hero"><div class="wrap">
+  <p class="eyebrow">Semana 6 de 8 · encontro de 90 min</p>
+  <h1>Debug agêntico</h1>
+  <p class="lead">Depurar com agente não é pedir &#x27;conserte essa bagunça&#x27;. É reproduzir o bug de forma confiável, reduzir o problema ao menor caso possível e só então pedir uma correção que você consegue provar.</p>
+  <div class="meta-row">
+    <span class="chip"><b>Encontro</b> 90 min ao vivo</span>
+    <span class="chip"><b>Prática</b> 2–3 h</span>
+    <span class="chip"><b>Entrega</b> exercício individual</span>
+    <a class="chip" href="slides.html#s6-0" style="text-decoration:none;background:var(--solid);color:#fff;border-color:var(--solid)">▶ Abrir slides da semana</a>
+  </div>
+</div></header>
+
+<div class="wrap article">
+<main>
+  <section id="objetivos" style="padding:0">
+    <h2 style="margin-top:0">O que você leva desta semana</h2>
+    <ul class="ticks" style="margin-top:16px">
+      <li>Reproduzir um bug de forma determinística antes de alterar qualquer código.</li>
+<li>Isolar o problema com técnica de redução: logs, testes, divisão ao meio.</li>
+<li>Reconhecer o loop do agente e sair dele com hipótese, não com tentativa.</li>
+    </ul>
+  </section>
+
+  <section id="conceitos" style="padding:0">
+    <h2>Conceitos</h2>
+    <div class="grid cols-2" style="margin-top:20px">
+      <div class="card"><span class="tag">Conceito</span><h3>Reproduzir antes de explicar</h3><p>Bug que você não reproduz não pode ser consertado, só fantasiado. O primeiro entregável é um caso que falha sempre, de preferência um teste automatizado. Sem reprodução, toda correção é chute com sorte.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Hipótese e prova</h3><p>Escreva o que você acha que está causando o erro e como pode confirmar. &#x27;O valor chega como string e a comparação é numérica&#x27; testa-se com um log ou um breakpoint. O agente é ótimo para sugerir hipóteses; quem escolhe a próxima é você.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Redução</h3><p>Diminua o caso: menos entrada, menos arquivos, menos chamadas. Metade do problema é mais fácil que o problema inteiro. O agente ajuda muito quando você envia um caso mínimo e o erro exato.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>O loop</h3><p>Você diz &#x27;deu erro&#x27;, o agente troca uma linha, você diz &#x27;deu o mesmo erro&#x27;, ele troca outra. Depois de duas repetições pare: mande a saída do erro completa, releia o requisito e questione seu próprio pressuposto.</p></div>
+    </div>
+  </section>
+
+  <section id="roteiro" style="padding:0">
+    <h2>Roteiro do encontro</h2>
+    <div class="timeline" style="margin-top:14px">
+      <div class="timeline-row"><div class="timeline-time">0–15 min</div><div><h3>Conceito</h3><p>Reproduzir, isolar, provar. O loop e como escapar.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">15–55 min</div><div><h3>Ao vivo</h3><p>Instrutor recebe um bug em um projeto que nunca viu, mostra o raciocínio de investigação antes de tocar no agente, e depois conduz o agente com hipóteses e a saída real do erro.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">55–78 min</div><div><h3>Prática guiada</h3><p>Turma começa o exercício cronometrado: primeiro que tiver um teste que reproduz o bug mostra a tela.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">78–90 min</div><div><h3>Fechamento</h3><p>Post-mortem rápido: qual foi a pista que destravou. Dúvidas.</p></div></div>
+    </div>
+  </section>
+
+  <section id="exercicio" style="padding:0">
+    <h2>Exercício da semana</h2>
+    <div class="exercise">
+      <p class="label">Prática · vale nota</p>
+      <h3>Plantão de bug às cegas</h3>
+      <p>Você recebe um projeto que nunca viu (ou um repositório da turma sorteado) com um bug intermitente: às vezes a travessia de dados falha, às vezes o teste passa. A missão é entregar um teste que reproduz o defeito, a correção mínima e uma explicação de 5 linhas.</p>
+      <h3 style="font-family:var(--sans);font-size:15px;font-weight:700;margin-top:22px">Passo a passo</h3>
+      <ol class="steps check" style="margin-top:10px">
+        <li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s6-p1"><span>Leia o README e rode a suíte. Se tudo passar, rode três vezes: intermitência é informação, não azar.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s6-p2"><span>Procure a descrição do bug nas issues ou no relatório recebido e reescreva em uma frase o comportamento observado contra o esperado.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s6-p3"><span>Tente reproduzir de forma determinística: de o mesmo comando, mesma entrada, mesma hora. Use logs e breakpoints para achar em que ponto o estado diverge. Não peça correção ao agente antes de ter uma reprodução.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s6-p4"><span>Reduza o caso ao menor trecho possível e escreva um teste que falha. Rode e mostre que falha pelo motivo certo, não por erro de sintaxe.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s6-p5"><span>Agora conduza o agente: descreva o sintoma, cole a saída do erro e o teste. Peça hipóteses primeiro, corrija depois. Se o mesmo erro voltar duas vezes, pare e mostre o caminho todo.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s6-p6"><span>Rode a suíte inteira, faça o commit e escreva a causa raiz em 5 linhas: o que estava errado, por que os testes antigos não pegaram, o que o teste novo garante.</span></label></li>
+      </ol>
+      <p style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:18px 0 0">Roteiro para o agente fora do loop</p><pre><code>Sintoma: o segundo item da lista aparece duplicado
+quando o filtro e limpo e digitado de novo.
+
+Reproducao: npm test -- filtro.test.ts
+  Expected [&quot;Ana&quot;, &quot;Bruno&quot;]
+  Received [&quot;Ana&quot;, &quot;Bruno&quot;, &quot;Bruno&quot;]
+
+Ja tentei: limpar o estado no useEffect
+
+Pedido: liste 3 hipoteses para a duplicacao,
+ordene pela mais provavel e diga qual log
+ou teste confirma ou derruba cada uma.
+Nao altere codigo ainda.</code></pre>
+      <div class="callout tip"><p><b>Dica:</b> Cole a saída do erro inteira, incluindo número da linha e a pilha de chamadas. A última linha costuma ser consequência; a causa mora algumas linhas acima.</p></div>
+      <div class="grid cols-2" style="margin-top:18px;gap:24px">
+        <div>
+          <h3 style="font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3)">O que entregar</h3>
+          <ul class="clean" style="margin-top:8px"><li>Teste que reproduz o bug, no commit anterior à correção ou descrito no PR</li>
+<li>Correção mínima em commit separado com a suíte verde</li>
+<li>Explicação da causa raiz em 5 linhas</li></ul>
+        </div>
+        <div>
+          <h3 style="font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3)">Critérios de aceite do exercício</h3>
+          <ul class="clean" style="margin-top:8px"><li>O teste falha sem a correção e passa com ela, de forma consistente.</li>
+<li>A correção altera o mínimo necessário e não desliga nenhum teste existente.</li>
+<li>A causa raiz é explicada em linguagem simples e sem culpar o agente.</li>
+<li>Você descreve ao menos uma hipótese que levantou e descartou.</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="armadilhas" style="padding:0">
+    <h2>Armadilhas comuns</h2>
+    <div class="grid cols-1" style="margin-top:18px;gap:12px">
+      <div class="card"><h3>Descrever o erro com &#x27;não funciona&#x27;</h3><p>Sem sintoma, sem saída, sem passos. O agente preenche cada lacuna com o bug mais comum do manual, que pode não ser o seu.</p></div>
+<div class="card"><h3>Corrigir vários suspeitos de uma vez</h3><p>Se você mudou três coisas e funcionou, não aprendeu qual delas era. Uma hipótese por vez, um commit por vez.</p></div>
+<div class="card"><h3>Apagar o teste que incomoda</h3><p>Teste que falha não é o inimigo. É a única prova de que o problema existia.</p></div>
+    </div>
+  </section>
+
+  <section id="slides" style="padding:0">
+    <h2>Slides do encontro</h2>
+    <div class="card" style="margin-top:16px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+      <div>
+        <h3 style="margin-bottom:4px">Baralho da Semana 6</h3>
+        <p>9 slides para conduzir o encontro do início ao fechamento. Setas do teclado navegam, Esc volta para o curso.</p>
+      </div>
+      <a href="slides.html#s6-0" style="background:var(--solid);color:#fff;text-decoration:none;padding:11px 18px;border-radius:10px;font-weight:600;font-size:14px;white-space:nowrap">▶ Apresentar</a>
+    </div>
+  </section>
+
+  
+  <div class="callout warn" style="margin-top:36px"><p><b>Para a próxima semana:</b> Levar uma causa raiz escrita em 5 linhas e um bug da sua própria vida. Na Semana 7 vamos refatorar sem medo.</p></div>
+
+  <div class="pager">
+    <a href="semana-5.html"><small>← Anterior</small>Semana 5 · Revisar código de IA</a>
+    <a class="next" href="semana-7.html"><small>Próxima →</small>Semana 7 · Manter e evoluir</a>
+  </div>
+</main>
+
+<aside class="toc" aria-label="Nesta página">
+  <p>Nesta aula</p>
+  <a href="#objetivos">O que você leva</a>
+<a href="#conceitos">Conceitos</a>
+<a href="#roteiro">Roteiro do encontro</a>
+<a href="#exercicio">Exercício da semana</a>
+<a href="#armadilhas">Armadilhas</a>
+<a href="#slides">Slides</a>
+</aside>
+</div>
+<footer class="site-footer"><div class="wrap">
+<div><b>Código com IA</b> · Curso online de codificação agêntica para devs júnior. Feito na Polônia, em português.</div>
+<div>8 semanas · encontros ao vivo · prática semanal</div>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

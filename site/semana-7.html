@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semana 7 · Manter e evoluir · Código com IA</title>
+<meta name="description" content="Manter e evoluir: Refatorar código legado sem quebrar o que já funciona.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Semana 7 · Manter e evoluir · Código com IA">
+<meta property="og:description" content="Manter e evoluir: Refatorar código legado sem quebrar o que já funciona.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://codigo-com-ia-curso-de-codificacao-agentica-para-jwrkz28xyx.openbot.site/assets/og.png">
+<meta property="og:image:alt" content="Código com IA: curso online de codificação agêntica para devs júnior">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#16181c">
+<script>try{var t=localStorage.getItem("curso-ia-theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html"><span class="brand-mark">&gt;_</span><span>Código com IA<small>do prompt ao deploy</small></span></a>
+<nav class="nav" aria-label="Navegação principal">
+<a href="index.html">O curso</a>
+<a href="index.html#semanas" class="active">Semanas</a>
+<a href="slides.html">Slides</a>
+<a href="projeto.html">Projeto final</a>
+<a href="recursos.html">Recursos</a>
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Alternar tema claro e escuro"><span aria-hidden="true">☾</span></button>
+</nav></div></header>
+<header class="page-hero"><div class="wrap">
+  <p class="eyebrow">Semana 7 de 8 · encontro de 90 min</p>
+  <h1>Manter e evoluir</h1>
+  <p class="lead">Código gerado por IA envelhece como qualquer outro, e mais rápido quando ninguém entendeu. Refatorar é mudar a forma sem mudar o comportamento, com uma rede de testes que segura o seu pulso.</p>
+  <div class="meta-row">
+    <span class="chip"><b>Encontro</b> 90 min ao vivo</span>
+    <span class="chip"><b>Prática</b> 2–3 h</span>
+    <span class="chip"><b>Entrega</b> exercício individual</span>
+    <a class="chip" href="slides.html#s7-0" style="text-decoration:none;background:var(--solid);color:#fff;border-color:var(--solid)">▶ Abrir slides da semana</a>
+  </div>
+</div></header>
+
+<div class="wrap article">
+<main>
+  <section id="objetivos" style="padding:0">
+    <h2 style="margin-top:0">O que você leva desta semana</h2>
+    <ul class="ticks" style="margin-top:16px">
+      <li>Refatorar um módulo legado em segurança, com testes que funcionam como rede.</li>
+<li>Renomear, extrair e simplificar com o agente, em passos reversíveis.</li>
+<li>Documentar decisões de forma que o próximo leitor (humano ou agente) entenda o porquê.</li>
+    </ul>
+  </section>
+
+  <section id="conceitos" style="padding:0">
+    <h2>Conceitos</h2>
+    <div class="grid cols-2" style="margin-top:20px">
+      <div class="card"><span class="tag">Conceito</span><h3>Refatorar não é corrigir bug</h3><p>Refatoração muda a estrutura mantendo o comportamento idêntico. Se o comportamento mudar, é outra tarefa. Misturar as duas torna a revisão impossível e o teste inconclusivo.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Rede de segurança</h3><p>Antes de mexer em código sem teste, escreva testes que travam o comportamento atual, mesmo que estejam feios. Eles são a única forma de provar que a refatoração não quebrou nada.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Passos reversíveis</h3><p>Cada passo pequeno deixa a suíte verde: extrai uma função, roda testes, commita; renomeia, roda, commita. Se algo quebrar, você sabe exatamente qual passo desfazer.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Dívida técnica e honestidade</h3><p>Em vez de reescrever tudo no fim de semana, negocie: este módulo tem 12 duplicações, resolver duas agora e registrar o resto como tarefa com critério. O agente pode listar os problemas, priorizar é com você.</p></div>
+    </div>
+  </section>
+
+  <section id="roteiro" style="padding:0">
+    <h2>Roteiro do encontro</h2>
+    <div class="timeline" style="margin-top:14px">
+      <div class="timeline-row"><div class="timeline-time">0–15 min</div><div><h3>Conceito</h3><p>O que é refatoração, por que parece lenta e por que é mais rápida do que parece.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">15–55 min</div><div><h3>Ao vivo</h3><p>Instrutor reduz um módulo duplicado em oito commits pequenos, todos com a suíte verde. Mostra um caso em que o agente propõe reescrever tudo e como recusar.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">55–78 min</div><div><h3>Prática guiada</h3><p>Turma faz o primeiro passo do exercício ao vivo: escrever o teste de caracterização.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">78–90 min</div><div><h3>Fechamento</h3><p>Como dizer não a uma reescrita grande. Preparação para o projeto final.</p></div></div>
+    </div>
+  </section>
+
+  <section id="exercicio" style="padding:0">
+    <h2>Exercício da semana</h2>
+    <div class="exercise">
+      <p class="label">Prática · vale nota</p>
+      <h3>Cirurgia no legado</h3>
+      <p>Escolha um módulo bagunçado do seu projeto (ou use um dos repositórios da turma): funções longas, nomes ruins, lógica duplicada. O objetivo é reduzir a duplicação mais óbvia mantendo a suíte verde do primeiro ao último commit.</p>
+      <h3 style="font-family:var(--sans);font-size:15px;font-weight:700;margin-top:22px">Passo a passo</h3>
+      <ol class="steps check" style="margin-top:10px">
+        <li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s7-p1"><span>Rode a suíte atual e salve o resultado. Identifique o trecho mais doloroso e liste três problemas concretos (ex.: a mesma regra de desconto em quatro lugares).</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s7-p2"><span>Escreva testes de caracterização que travam o comportamento atual desse trecho, inclusive os detalhes estranhos. Eles passam no código feio, e isso é esperado.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s7-p3"><span>Refatore em passos de 15 a 30 minutos: extraia uma função, renomeie, apague a duplicação. Depois de cada passo rode a suíte inteira e commite com mensagem &#x27;refactor: ...&#x27;.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s7-p4"><span>Deixe o agente sugerir, mas nunca um &#x27;reescreve tudo&#x27;. Peça um passo de cada vez e leia o diff inteiro antes de commitar.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s7-p5"><span>Atualize o AGENTS.md ou o README se criou uma convenção nova. Documente o que ficou de dívida e por quê.</span></label></li>
+      </ol>
+      <p style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:18px 0 0">1 passo, 1 commit, 1 suíte verde</p><pre><code><span class="c"># antes: regra de desconto copiada em 4 lugares</span>
+
+<span class="c"># passo 1: teste de caracterizacao</span>
+it(&quot;cliente ouro tem 10% de desconto&quot;, ...)
+
+<span class="c"># passo 2: extrair calcularDesconto(cliente, total)</span>
+<span class="c"># git commit -m &quot;refactor: extrai regra de desconto&quot;</span>
+
+<span class="c"># passo 3: substituir as copias pela funcao</span>
+<span class="c"># git commit -m &quot;refactor: usa calcularDesconto nas vendas&quot;</span>
+
+<span class="c"># passo 4: apagar a duplicacao original</span>
+<span class="c"># git commit -m &quot;refactor: remove regra duplicada&quot;</span></code></pre>
+      <div class="callout tip"><p><b>Dica:</b> Se você não consegue explicar em uma frase por que cada commit está lá, o passo estava grande demais. Divida antes de continuar.</p></div>
+      <div class="grid cols-2" style="margin-top:18px;gap:24px">
+        <div>
+          <h3 style="font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3)">O que entregar</h3>
+          <ul class="clean" style="margin-top:8px"><li>Histórico de commits pequenos de refatoração, todos com testes verdes</li>
+<li>Testes de caracterização adicionados ao repositório</li>
+<li>Lista de dívidas que ficaram para depois, com uma justificativa</li></ul>
+        </div>
+        <div>
+          <h3 style="font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3)">Critérios de aceite do exercício</h3>
+          <ul class="clean" style="margin-top:8px"><li>Nenhum comportamento externo mudou ao final.</li>
+<li>Cada commit deixa a suíte verde comprovadamente.</li>
+<li>A duplicação escolhida sumiu ou diminuiu de forma mensurável.</li>
+<li>Existe uma lista honesta do que ficou para depois.</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="armadilhas" style="padding:0">
+    <h2>Armadilhas comuns</h2>
+    <div class="grid cols-1" style="margin-top:18px;gap:12px">
+      <div class="card"><h3>Reescrita total</h3><p>Agente adora propor &#x27;vamos reescrever com arquitetura moderna&#x27;. Reescrita sem rede de testes só troca um legado por um legado que ninguém entende, agora com mais arquivos.</p></div>
+<div class="card"><h3>Misturar refatoração com feature</h3><p>Fica impossível dizer se o teste que falhou é por causa da limpeza ou da nova regra. Duas branches, duas tarefas.</p></div>
+<div class="card"><h3>Nome bonito, comportamento perdido</h3><p>Renomear e simplificar é ótimo, desde que os testes de caracterização segurem os detalhes estranhos que alguém, em algum lugar, depende.</p></div>
+    </div>
+  </section>
+
+  <section id="slides" style="padding:0">
+    <h2>Slides do encontro</h2>
+    <div class="card" style="margin-top:16px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+      <div>
+        <h3 style="margin-bottom:4px">Baralho da Semana 7</h3>
+        <p>9 slides para conduzir o encontro do início ao fechamento. Setas do teclado navegam, Esc volta para o curso.</p>
+      </div>
+      <a href="slides.html#s7-0" style="background:var(--solid);color:#fff;text-decoration:none;padding:11px 18px;border-radius:10px;font-weight:600;font-size:14px;white-space:nowrap">▶ Apresentar</a>
+    </div>
+  </section>
+
+  
+  <div class="callout warn" style="margin-top:36px"><p><b>Para a próxima semana:</b> Conteúdo do projeto final. Na Semana 8, demo day e postmortem.</p></div>
+
+  <div class="pager">
+    <a href="semana-6.html"><small>← Anterior</small>Semana 6 · Debug agêntico</a>
+    <a class="next" href="semana-8.html"><small>Próxima →</small>Semana 8 · Projeto final e carreira</a>
+  </div>
+</main>
+
+<aside class="toc" aria-label="Nesta página">
+  <p>Nesta aula</p>
+  <a href="#objetivos">O que você leva</a>
+<a href="#conceitos">Conceitos</a>
+<a href="#roteiro">Roteiro do encontro</a>
+<a href="#exercicio">Exercício da semana</a>
+<a href="#armadilhas">Armadilhas</a>
+<a href="#slides">Slides</a>
+</aside>
+</div>
+<footer class="site-footer"><div class="wrap">
+<div><b>Código com IA</b> · Curso online de codificação agêntica para devs júnior. Feito na Polônia, em português.</div>
+<div>8 semanas · encontros ao vivo · prática semanal</div>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

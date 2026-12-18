@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semana 2 · Do desejo à especificação · Código com IA</title>
+<meta name="description" content="Do desejo à especificação: Transformar pedido vago em critérios que dá para conferir.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Semana 2 · Do desejo à especificação · Código com IA">
+<meta property="og:description" content="Do desejo à especificação: Transformar pedido vago em critérios que dá para conferir.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://codigo-com-ia-curso-de-codificacao-agentica-para-jwrkz28xyx.openbot.site/assets/og.png">
+<meta property="og:image:alt" content="Código com IA: curso online de codificação agêntica para devs júnior">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#16181c">
+<script>try{var t=localStorage.getItem("curso-ia-theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html"><span class="brand-mark">&gt;_</span><span>Código com IA<small>do prompt ao deploy</small></span></a>
+<nav class="nav" aria-label="Navegação principal">
+<a href="index.html">O curso</a>
+<a href="index.html#semanas" class="active">Semanas</a>
+<a href="slides.html">Slides</a>
+<a href="projeto.html">Projeto final</a>
+<a href="recursos.html">Recursos</a>
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Alternar tema claro e escuro"><span aria-hidden="true">☾</span></button>
+</nav></div></header>
+<header class="page-hero"><div class="wrap">
+  <p class="eyebrow">Semana 2 de 8 · encontro de 90 min</p>
+  <h1>Do desejo à especificação</h1>
+  <p class="lead">Antes de pedir código, transforme o desejo em contrato: o que entra, o que sai, quais casos de borda importam e o que fica de fora. Especificação é a primeira ferramenta de direção do agente.</p>
+  <div class="meta-row">
+    <span class="chip"><b>Encontro</b> 90 min ao vivo</span>
+    <span class="chip"><b>Prática</b> 2–3 h</span>
+    <span class="chip"><b>Entrega</b> exercício individual</span>
+    <a class="chip" href="slides.html#s2-0" style="text-decoration:none;background:var(--solid);color:#fff;border-color:var(--solid)">▶ Abrir slides da semana</a>
+  </div>
+</div></header>
+
+<div class="wrap article">
+<main>
+  <section id="objetivos" style="padding:0">
+    <h2 style="margin-top:0">O que você leva desta semana</h2>
+    <ul class="ticks" style="margin-top:16px">
+      <li>Escrever uma especificação de uma página com critérios de aceite verificáveis.</li>
+<li>Decompor uma tarefa em fatias pequenas e independentes.</li>
+<li>Usar o agente para planejar antes de codar, aprovando o plano em vez de aceitar o primeiro chute.</li>
+    </ul>
+  </section>
+
+  <section id="conceitos" style="padding:0">
+    <h2>Conceitos</h2>
+    <div class="grid cols-2" style="margin-top:20px">
+      <div class="card"><span class="tag">Conceito</span><h3>Critério de aceite</h3><p>Uma frase que só pode ser julgada como verdadeira ou falsa, testável na prática. &#x27;Deve ser seguro&#x27; não é critério. &#x27;Senha com menos de 8 caracteres é recusada com a mensagem tal&#x27; é.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Casos de borda</h3><p>O que acontece quando a lista está vazia, quando a rede cai, quando o usuário manda emoji no campo de CEP, quando duas pessoas reservam a mesma cadeira. É onde mora a maior parte dos bugs de código gerado por IA, porque o modelo otimiza para o caminho feliz.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Decomposição</h3><p>Uma task de uma tarde, não de uma semana. Se o agente precisou de mais de uma tentativa para entender o pedido, a fatia provavelmente era grande demais. Cada fatia precisa de um teste próprio que a valide sem precisar das outras.</p></div>
+<div class="card"><span class="tag">Conceito</span><h3>Planejar antes de executar</h3><p>Pedir o plano primeiro e só então autorizar a implementação é o equivalente a ler a receita antes de mexer no fogão. O agente propõe arquivos que vai criar, decisões e riscos; você corta o que estiver sobrando antes de virar código.</p></div>
+    </div>
+  </section>
+
+  <section id="roteiro" style="padding:0">
+    <h2>Roteiro do encontro</h2>
+    <div class="timeline" style="margin-top:14px">
+      <div class="timeline-row"><div class="timeline-time">0–15 min</div><div><h3>Conceito</h3><p>Pedido vago contra contrato verificável, com exemplos do mercado real.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">15–55 min</div><div><h3>Ao vivo</h3><p>O instrutor transforma um pedido de &#x27;sistema de agendamento&#x27; em spec de uma página e depois pede ao agente apenas o plano. A turma vota para cortar escopo.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">55–78 min</div><div><h3>Prática guiada</h3><p>Exercício do bilhete de cliente: cada pessoa escreve sua spec e troca com um colega para caçar critérios ambíguos.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">78–90 min</div><div><h3>Fechamento</h3><p>Checklist, dúvidas e a diferença entre spec e documento de design.</p></div></div>
+    </div>
+  </section>
+
+  <section id="exercicio" style="padding:0">
+    <h2>Exercício da semana</h2>
+    <div class="exercise">
+      <p class="label">Prática · vale nota</p>
+      <h3>Do bilhete do cliente à especificação</h3>
+      <p>Um cliente manda o bilhete: &#x27;Quero uma página onde as pessoas agendem horários de atendimento e não pode marcar duas vezes o mesmo horário.&#x27; Sua missão é transformar isso em uma spec de uma página, antes de qualquer código.</p>
+      <h3 style="font-family:var(--sans);font-size:15px;font-weight:700;margin-top:22px">Passo a passo</h3>
+      <ol class="steps check" style="margin-top:10px">
+        <li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s2-p1"><span>Liste perguntas em aberto que o bilhete não responde: duração do atendimento, fuso, cancelamento, quantos dias à frente, quem pode ver a agenda.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s2-p2"><span>Para cada pergunta, tome uma decisão provisória e registre no documento como &#x27;decisão assumida&#x27;, com uma linha de justificativa. Nada de deixar em aberto.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s2-p3"><span>Escreva de 6 a 10 critérios de aceite que possam ser conferidos com um teste ou um clique. Cubra um caso de borda para cada regra: escolha vazia, dois cliques simultâneos, horário no passado.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s2-p4"><span>Liste o que está fora do escopo de propósito. Uma boa spec também diz não.</span></label></li>
+<li><label style="display:flex;gap:11px;align-items:flex-start;cursor:pointer"><input type="checkbox" class="progress-check" data-key="s2-p5"><span>Envie a spec ao seu agente e peça só o plano de implementação e os testes. Marque tudo o que ele assumiu por conta própria e ajuste o documento.</span></label></li>
+      </ol>
+      <p style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:18px 0 0">Antes e depois</p><pre><code><span class="c"># Desejo vago</span>
+Agendamento sem duplicidade.
+
+<span class="c"># Criterio de aceite</span>
+CA-03: Para o mesmo profissional, um intervalo
+que ja possui agendamento ativo e recusado
+com HTTP 409 e a mensagem &#x27;Horario ja ocupado&#x27;.
+
+CA-04: Dois pedidos simultaneos para o mesmo
+intervalo resultam em exatamente um sucesso.
+
+<span class="c"># Fora do escopo</span>
+Pagamento, lembretes por e-mail, recorrencia.</code></pre>
+      <div class="callout tip"><p><b>Dica:</b> Se um critério começa com &#x27;deve ser rápido&#x27;, &#x27;deve ser amigável&#x27; ou &#x27;deve funcionar bem&#x27;, você ainda não tem um critério. Pergunte: como eu saberia que falhou?</p></div>
+      <div class="grid cols-2" style="margin-top:18px;gap:24px">
+        <div>
+          <h3 style="font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3)">O que entregar</h3>
+          <ul class="clean" style="margin-top:8px"><li>spec.md de até uma página com critérios de aceite numerados</li>
+<li>Rascunho do plano devolvido pelo agente, com suas anotações sobre o que ele assumiu</li></ul>
+        </div>
+        <div>
+          <h3 style="font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3)">Critérios de aceite do exercício</h3>
+          <ul class="clean" style="margin-top:8px"><li>Cada critério pode ser testado e dá resposta sim ou não.</li>
+<li>Existe ao menos um caso de borda tratado por regra de negócio.</li>
+<li>A seção &#x27;fora do escopo&#x27; tem pelo menos duas linhas.</li>
+<li>Você percebeu alguma lacuna do cliente que só apareceu quando tentou escrever o critério.</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="armadilhas" style="padding:0">
+    <h2>Armadilhas comuns</h2>
+    <div class="grid cols-1" style="margin-top:18px;gap:12px">
+      <div class="card"><h3>Spec gigante</h3><p>Documento de 10 páginas costuma ser sinal de que a primeira fatia ainda não foi escolhida. Uma página, uma entrega.</p></div>
+<div class="card"><h3>Deixar o agente decidir regra de negócio</h3><p>Ele decide bem por padrão de mercado. O problema é o seu cliente não usar o padrão de mercado. Decisão de negócio é sua e vem escrita.</p></div>
+<div class="card"><h3>Plano aceito sem ler</h3><p>Se você não consegue explicar o plano em três frases para um colega, ainda não deveria autorizar a execução.</p></div>
+    </div>
+  </section>
+
+  <section id="slides" style="padding:0">
+    <h2>Slides do encontro</h2>
+    <div class="card" style="margin-top:16px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+      <div>
+        <h3 style="margin-bottom:4px">Baralho da Semana 2</h3>
+        <p>9 slides para conduzir o encontro do início ao fechamento. Setas do teclado navegam, Esc volta para o curso.</p>
+      </div>
+      <a href="slides.html#s2-0" style="background:var(--solid);color:#fff;text-decoration:none;padding:11px 18px;border-radius:10px;font-weight:600;font-size:14px;white-space:nowrap">▶ Apresentar</a>
+    </div>
+  </section>
+
+  
+  <div class="callout warn" style="margin-top:36px"><p><b>Para a próxima semana:</b> Trazer uma spec de uma funcionalidade real do seu projeto e o AGENTS.md dele, se já existir, para as próximas semanas.</p></div>
+
+  <div class="pager">
+    <a href="semana-1.html"><small>← Anterior</small>Semana 1 · Prompt engineering e como a IA funciona</a>
+    <a class="next" href="semana-3.html"><small>Próxima →</small>Semana 3 · Contexto é tudo</a>
+  </div>
+</main>
+
+<aside class="toc" aria-label="Nesta página">
+  <p>Nesta aula</p>
+  <a href="#objetivos">O que você leva</a>
+<a href="#conceitos">Conceitos</a>
+<a href="#roteiro">Roteiro do encontro</a>
+<a href="#exercicio">Exercício da semana</a>
+<a href="#armadilhas">Armadilhas</a>
+<a href="#slides">Slides</a>
+</aside>
+</div>
+<footer class="site-footer"><div class="wrap">
+<div><b>Código com IA</b> · Curso online de codificação agêntica para devs júnior. Feito na Polônia, em português.</div>
+<div>8 semanas · encontros ao vivo · prática semanal</div>
+</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
