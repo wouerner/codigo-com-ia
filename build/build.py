@@ -62,7 +62,7 @@ def head(title, desc, page_class=""):
 <meta property="og:image:height" content="630">
 <meta name="theme-color" content="#16181c">
 <script>try{var t=localStorage.getItem("curso-ia-theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=3">
 </head>
 <body%s>
 """ % (esc(title), esc(desc), esc(title), esc(desc), (' class="%s"' % page_class) if page_class else "")
@@ -95,7 +95,7 @@ def footer():
 <div><b>Código com IA</b> · Curso online de codificação agêntica para devs júnior. Feito na Polônia, em português.</div>
 <div>8 semanas · encontros ao vivo · prática semanal</div>
 </div></footer>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=3"></script>
 """
 
 

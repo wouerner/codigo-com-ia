@@ -17,7 +17,7 @@ Site do curso online de codificação agêntica para desenvolvedores júnior. Oi
 | `site/slides.html` | 78 slides em 8 baralhos, um por encontro. Setas do teclado navegam, Esc volta ao curso. |
 | `site/projeto.html` | Projeto final, cronograma, entregáveis, rubrica e modelo de postmortem. |
 | `site/recursos.html` | Modelo de `AGENTS.md`, checklist de revisão de PR, antipadrões, cuidados operacionais e glossário. |
-| `site/assets/` | Estilos, interações (tema claro/escuro, checklists salvos no navegador, navegação dos slides) e imagem de preview. |
+| `site/assets/` | Estilos, fonte monoespaçada embutida, interações (tema claro/escuro, checklists salvos no navegador, navegação dos slides) e imagem de preview. |
 | `build/` | Gerador em Python: conteúdo das semanas em módulos separados e templates HTML. Só é necessário para editar e regerar o site. |
 | `plano-do-curso.md` | Plano pedagógico original em Markdown, com a ementa das 8 semanas. |
 
@@ -48,6 +48,11 @@ python3 build/gen_og.py       # requer as fontes DejaVu
 ```
 
 Depois de regerar, publique a pasta `site/` em qualquer hospedagem estática. O site está publicado via OpenBot (publicação válida por 30 dias, renovável).
+
+## Fontes
+
+- Texto e títulos: `system-ui` e Georgia, fontes do sistema (sem download).
+- Código, rótulos e números monoespaçados: **Hurmit Nerd Font** (Hermit 2.0 com o patch do projeto Nerd Fonts), licença SIL Open Font License 1.1, © 2013 Pablo Caro. O woff2 foi reduzido a um subconjunto latino de 227 caracteres (os ícones do patch Nerd Fonts não são usados no site) e embutido em base64 no início de `site/assets/style.css`, com o texto da licença em comentário. Isso evita criar mais arquivos e mantém o site dentro do limite de 20 arquivos da hospedagem. Origem: [Nerd Fonts releases](https://github.com/ryanoasis/nerd-fonts/releases) (`Hermit.zip`, v3.5.1).
 
 ## Funcionalidades do site
 
