@@ -62,9 +62,10 @@ def head(title, desc, page_class=""):
 <meta property="og:image:height" content="630">
 <meta name="theme-color" content="#faf7fa">
 <script>try{var t=localStorage.getItem("curso-ia-theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=8">
+<link rel="stylesheet" href="assets/style.css?v=9">
 </head>
 <body%s>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 """ % (esc(title), esc(desc), esc(title), esc(desc), (' class="%s"' % page_class) if page_class else "")
 
 
@@ -144,7 +145,7 @@ def build_index():
     )
     doc += header("curso")
     doc += """
-<main>
+<main id="conteudo">
 <section class="hero">
   <div class="wrap">
     <p class="hero-meta">Curso online, início em 04/01/2027, segundas e quintas às 21h</p>
@@ -253,6 +254,16 @@ def build_index():
     </div>
   </div>
 </section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div>
+      <h2>Pronto para dirigir agentes de IA?</h2>
+      <p>Turma com início em 04/01/2027 (segundas e quintas às 21h). Inscrição de R$ 10,00 paga apenas após aprovação pelo LinkedIn.</p>
+    </div>
+    <a class="btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSe6az9_JnEHQsYiDcVWmDUyw3YcUIhagbJRLgAKlxLz4Nl9hQ/viewform?usp=header" target="_blank" rel="noopener noreferrer">Inscrever-se no curso</a>
+  </div>
+</section>
 </main>
 """
     doc = doc.replace("@@CARDS@@", "\n".join(cards))
@@ -304,7 +315,7 @@ def build_week(w):
 </div></header>
 
 <div class="wrap article">
-<main>
+<main id="conteudo">
   <section id="objetivos" style="padding:0">
     <h2 style="margin-top:0">O que você leva desta semana</h2>
     <ul class="ticks" style="margin-top:16px">
@@ -501,7 +512,7 @@ def build_projeto():
 </div></header>
 
 <div class="wrap article">
-<main>
+<main id="conteudo">
   <section style="padding:0">
     <h2 style="margin-top:0">Dois caminhos</h2>
     <div class="grid cols-2" style="margin-top:20px">
@@ -623,7 +634,7 @@ def build_recursos():
 </div></header>
 
 <div class="wrap article">
-<main>
+<main id="conteudo">
   <section id="materiais" style="padding:0">
     <h2 style="margin-top:0">Materiais de apoio</h2>
     <div class="grid cols-3" style="margin-top:18px">
