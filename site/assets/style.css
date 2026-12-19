@@ -190,10 +190,11 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; overflow-x: clip; }
 
 body {
   margin: 0;
+  overflow-x: clip;
   background: var(--bg);
   color: var(--ink);
   font-family: var(--sans);
@@ -281,21 +282,18 @@ a:hover { color: var(--c3); }
 }
 .eyebrow {
   display: inline-flex; align-items: center; gap: 8px;
-  font-family: var(--mono); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  font-family: var(--sans); font-size: 13px; font-weight: 600;
   color: var(--accent); margin: 0 0 18px;
   background: var(--accent-soft); padding: 5px 12px; border-radius: 999px;
 }
-.eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
 h1 {
   font-family: var(--serif); font-weight: 700; letter-spacing: -.03em;
   font-size: clamp(36px, 5.6vw, 62px); line-height: 1.06; margin: 0 0 22px;
+  overflow-wrap: break-word; min-width: 0;
 }
 h1 em {
-  font-style: italic;
-  background: var(--brand-grad);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  font-style: normal;
+  color: var(--accent);
 }
 .lead { font-size: clamp(16.5px, 1.9vw, 20px); color: var(--ink-2); max-width: 64ch; margin: 0 0 28px; }
 .meta-row { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -313,6 +311,7 @@ section { padding: 60px 0; }
 h2 {
   font-family: var(--serif); font-weight: 700; letter-spacing: -.025em;
   font-size: clamp(24px, 3.2vw, 35px); line-height: 1.15; margin: 0;
+  overflow-wrap: break-word; min-width: 0;
 }
 h3 { font-size: 17.5px; font-weight: 700; letter-spacing: -.015em; margin: 0 0 8px; }
 .section-head p { color: var(--ink-3); margin: 0; font-size: 14.5px; }
@@ -334,11 +333,12 @@ h3 { font-size: 17.5px; font-weight: 700; letter-spacing: -.015em; margin: 0 0 8
 .week-card::before {
   content: ""; position: absolute; inset: 0 0 auto 0; height: 4px;
   background: var(--wc, var(--accent));
-  transition: height .18s ease;
+  transform-origin: top;
+  transition: transform .18s ease;
 }
 .week-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--wc, var(--line-2)); color: inherit; }
-.week-card:hover::before { height: 6px; }
-.week-num { font-family: var(--mono); font-size: 11.5px; font-weight: 700; color: var(--wc, var(--accent)); letter-spacing: .06em; text-transform: uppercase; }
+.week-card:hover::before { transform: scaleY(1.5); }
+.week-num { font-family: var(--sans); font-size: 12.5px; font-weight: 700; color: var(--wc, var(--accent)); }
 .week-card h3 { font-size: 16.5px; margin: 0; line-height: 1.32; }
 .week-card p { margin: 0; font-size: 13.5px; color: var(--ink-2); line-height: 1.52; }
 .week-card .arrow { margin-top: auto; padding-top: 8px; font-size: 13px; font-weight: 700; color: var(--ink-3); transition: transform .18s ease, color .18s ease; }
@@ -615,4 +615,8 @@ body.slides-body {
   .slide { padding: 68px 26px 70px; }
   .slide .cols { grid-template-columns: 1fr; gap: 20px; }
   .timeline-row { grid-template-columns: 64px 1fr; gap: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }

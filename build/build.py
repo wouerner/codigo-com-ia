@@ -62,7 +62,7 @@ def head(title, desc, page_class=""):
 <meta property="og:image:height" content="630">
 <meta name="theme-color" content="#faf7fa">
 <script>try{var t=localStorage.getItem("curso-ia-theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=7">
 </head>
 <body%s>
 """ % (esc(title), esc(desc), esc(title), esc(desc), (' class="%s"' % page_class) if page_class else "")
