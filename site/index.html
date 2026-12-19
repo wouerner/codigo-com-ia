@@ -15,7 +15,7 @@
 <meta property="og:image:height" content="630">
 <meta name="theme-color" content="#faf7fa">
 <script>try{var t=localStorage.getItem("curso-ia-theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=7">
+<link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
 <header class="site-header"><div class="wrap">
@@ -26,24 +26,24 @@
 <a href="index.html#semanas">Semanas</a>
 <a href="slides.html">Slides</a>
 <a href="recursos.html">Recursos</a>
-<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Alternar tema claro e escuro"><span aria-hidden="true">☾</span></button>
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Alternar tema claro e escuro"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
 </nav></div></header>
 <main>
 <section class="hero">
   <div class="wrap">
-    <p class="eyebrow">Curso online · início em 04/01/2027 · segundas e quintas às 21h</p>
-    <h1>Código com IA:<br>do prompt ao <em>deploy</em></h1>
-    <p class="lead">Um curso para devs júnior entrarem na era da codificação agêntica sem virar apertadores de botão. Você aprende a dirigir o agente: dar contexto, escrever testes, revisar com critério e entregar uma feature de verdade.</p>
+    <p class="hero-meta">Curso online, início em 04/01/2027, segundas e quintas às 21h</p>
+    <h1>Código com IA:<br>do prompt ao deploy</h1>
+    <p class="lead">Aprenda a dirigir agentes de IA com contexto, testes e revisão de código.</p>
     <div class="meta-row">
       <span class="chip"><b>7</b> encontros ao vivo</span>
-      <span class="chip"><b>Seg e Qui</b> · a partir das 21h</span>
+      <span class="chip"><b>Seg e Qui</b> a partir das 21h</span>
       <span class="chip"><b>90 min</b> por encontro</span>
     </div>
-    <div class="meta-row" style="margin-top:26px">
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSe6az9_JnEHQsYiDcVWmDUyw3YcUIhagbJRLgAKlxLz4Nl9hQ/viewform?usp=header" target="_blank" rel="noopener noreferrer" style="background:var(--solid);color:#fff;text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600;font-size:14.5px">Inscrever-se no curso ↗</a>
-      <a href="#cronograma" style="border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600;font-size:14.5px">Ver cronograma</a>
-      <a href="requisitos.html" style="border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600;font-size:14.5px">Requisitos e agentes grátis</a>
-      <a href="slides.html" style="border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600;font-size:14.5px">Abrir os slides</a>
+    <div class="meta-row" style="margin-top:24px">
+      <a class="btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSe6az9_JnEHQsYiDcVWmDUyw3YcUIhagbJRLgAKlxLz4Nl9hQ/viewform?usp=header" target="_blank" rel="noopener noreferrer">Inscrever-se no curso</a>
+      <a class="btn-secondary" href="#cronograma">Ver cronograma</a>
+      <a class="btn-secondary" href="requisitos.html">Requisitos e agentes grátis</a>
+      <a class="btn-secondary" href="slides.html">Abrir os slides</a>
     </div>
   </div>
 </section>
@@ -55,14 +55,14 @@
       <p>A programação mudou, e ninguém está preparando os novos profissionais para essa realidade.</p>
     </div>
     <p style="max-width:64ch;color:var(--ink-2);font-size:18px;margin-top:0">A <strong>SouJunior</strong> agora está fazendo a sua parte. Quem está começando não precisa competir com a IA escrevendo mais rápido: precisa aprender a <strong>dirigir</strong> o agente, decompor o problema, dar contexto, revisar com critério e provar que o código funciona. O curso ensina o ciclo inteiro, não atalhos de prompt.</p>
-    <div class="flow" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:26px;font-family:var(--mono);font-size:13px">
+    <div class="flow" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px;font-family:var(--mono);font-size:13px">
       <span class="chip">Problema</span><span style="color:var(--ink-3)">→</span>
       <span class="chip">Especificar</span><span style="color:var(--ink-3)">→</span>
       <span class="chip">Planejar com agente</span><span style="color:var(--ink-3)">→</span>
       <span class="chip">Teste que falha</span><span style="color:var(--ink-3)">→</span>
       <span class="chip">Implementar em passos</span><span style="color:var(--ink-3)">→</span>
       <span class="chip">Revisar e provar</span><span style="color:var(--ink-3)">→</span>
-      <span class="chip" style="background:var(--solid);color:#fff;border-color:var(--solid)">PR e deploy</span>
+      <span class="chip chip-solid">PR e deploy</span>
     </div>
   </div>
 </section>
@@ -75,43 +75,43 @@
     </div>
     <div class="grid cols-4">
       <a class="week-card" href="semana-1.html">
-<span class="week-num">SEMANA 01</span>
+<span class="week-num">Semana 01</span>
 <h3>Prompt engineering e como a IA funciona</h3>
 <p>O que é, como funciona e por que critérios de aceite mudam a resposta.</p>
 <span class="arrow">Abrir aula →</span>
 </a>
 <a class="week-card" href="semana-2.html">
-<span class="week-num">SEMANA 02</span>
+<span class="week-num">Semana 02</span>
 <h3>Do desejo à especificação</h3>
 <p>Transformar pedido vago em critérios que dá para conferir.</p>
 <span class="arrow">Abrir aula →</span>
 </a>
 <a class="week-card" href="semana-3.html">
-<span class="week-num">SEMANA 03</span>
+<span class="week-num">Semana 03</span>
 <h3>Contexto é tudo</h3>
 <p>Como dar ao agente o contexto certo, sem afogar ele em informação.</p>
 <span class="arrow">Abrir aula →</span>
 </a>
 <a class="week-card" href="semana-4.html">
-<span class="week-num">SEMANA 04</span>
+<span class="week-num">Semana 04</span>
 <h3>Ciclo agêntico na prática</h3>
 <p>Implementar uma feature com testes antes do código e passos pequenos.</p>
 <span class="arrow">Abrir aula →</span>
 </a>
 <a class="week-card" href="semana-5.html">
-<span class="week-num">SEMANA 05</span>
+<span class="week-num">Semana 05</span>
 <h3>Revisar código de IA</h3>
 <p>Achar o que funciona na superfície e quebra na vida real.</p>
 <span class="arrow">Abrir aula →</span>
 </a>
 <a class="week-card" href="semana-6.html">
-<span class="week-num">SEMANA 06</span>
+<span class="week-num">Semana 06</span>
 <h3>Debug agêntico</h3>
 <p>Quando o agente se perde: reproduzir, isolar, provar.</p>
 <span class="arrow">Abrir aula →</span>
 </a>
 <a class="week-card" href="semana-7.html">
-<span class="week-num">SEMANA 07</span>
+<span class="week-num">Semana 07</span>
 <h3>Manter e evoluir</h3>
 <p>Refatorar código legado sem quebrar o que já funciona.</p>
 <span class="arrow">Abrir aula →</span>
@@ -124,16 +124,16 @@
   <div class="wrap">
     <div class="section-head">
       <h2>Cronograma da turma</h2>
-      <p>Início em 4 de janeiro de 2027 · 2 encontros por semana, segundas e quintas-feiras, a partir das 21h.</p>
+      <p>Início em 4 de janeiro de 2027, com 2 encontros por semana às segundas e quintas-feiras a partir das 21h.</p>
     </div>
     <div class="timeline">
-      <div class="timeline-row"><div class="timeline-time">Seg · 04/01 · 21h</div><div><h3><a href="semana-1.html">Encontro 1 · Prompt engineering e como a IA funciona</a></h3><p>Como o modelo gera código, anatomia de um bom prompt e critérios de aceite.</p></div></div>
-      <div class="timeline-row"><div class="timeline-time">Qui · 07/01 · 21h</div><div><h3><a href="semana-2.html">Encontro 2 · Do pedido à especificação</a></h3><p>Transformar pedido vago em especificação testável e casos de borda.</p></div></div>
-      <div class="timeline-row"><div class="timeline-time">Seg · 11/01 · 21h</div><div><h3><a href="semana-3.html">Encontro 3 · Contexto é tudo</a></h3><p>Escrever AGENTS.md e entregar contexto cirúrgico para o agente.</p></div></div>
-      <div class="timeline-row"><div class="timeline-time">Qui · 14/01 · 21h</div><div><h3><a href="semana-4.html">Encontro 4 · Ciclo agêntico</a></h3><p>Feature com testes antes do código e commits pequenos.</p></div></div>
-      <div class="timeline-row"><div class="timeline-time">Seg · 18/01 · 21h</div><div><h3><a href="semana-5.html">Encontro 5 · Revisar código de IA</a></h3><p>Encontrar dependência desnecessária, segredos e falhas de validação.</p></div></div>
-      <div class="timeline-row"><div class="timeline-time">Qui · 21/01 · 21h</div><div><h3><a href="semana-6.html">Encontro 6 · Debug agêntico</a></h3><p>Sair do loop quando o agente insiste no mesmo erro.</p></div></div>
-      <div class="timeline-row"><div class="timeline-time">Seg · 25/01 · 21h</div><div><h3><a href="semana-7.html">Encontro 7 · Manter e evoluir</a></h3><p>Refatorar código legado sem quebrar testes e fechar a trilha.</p></div></div>
+      <div class="timeline-row"><div class="timeline-time">Seg, 04/01 às 21h</div><div><h3><a href="semana-1.html">Encontro 1: Prompt engineering e como a IA funciona</a></h3><p>Como o modelo gera código, anatomia de um bom prompt e critérios de aceite.</p></div></div>
+      <div class="timeline-row"><div class="timeline-time">Qui, 07/01 às 21h</div><div><h3><a href="semana-2.html">Encontro 2: Do pedido à especificação</a></h3><p>Transformar pedido vago em especificação testável e casos de borda.</p></div></div>
+      <div class="timeline-row"><div class="timeline-time">Seg, 11/01 às 21h</div><div><h3><a href="semana-3.html">Encontro 3: Contexto é tudo</a></h3><p>Escrever AGENTS.md e entregar contexto cirúrgico para o agente.</p></div></div>
+      <div class="timeline-row"><div class="timeline-time">Qui, 14/01 às 21h</div><div><h3><a href="semana-4.html">Encontro 4: Ciclo agêntico</a></h3><p>Feature com testes antes do código e commits pequenos.</p></div></div>
+      <div class="timeline-row"><div class="timeline-time">Seg, 18/01 às 21h</div><div><h3><a href="semana-5.html">Encontro 5: Revisar código de IA</a></h3><p>Encontrar dependência desnecessária, segredos e falhas de validação.</p></div></div>
+      <div class="timeline-row"><div class="timeline-time">Qui, 21/01 às 21h</div><div><h3><a href="semana-6.html">Encontro 6: Debug agêntico</a></h3><p>Sair do loop quando o agente insiste no mesmo erro.</p></div></div>
+      <div class="timeline-row"><div class="timeline-time">Seg, 25/01 às 21h</div><div><h3><a href="semana-7.html">Encontro 7: Manter e evoluir</a></h3><p>Refatorar código legado sem quebrar testes e fechar a trilha.</p></div></div>
     </div>
   </div>
 </section>
@@ -152,9 +152,8 @@
         <div class="timeline-row"><div class="timeline-time">10 min</div><div><h3>Fechamento</h3><p>Checklist da semana, combinados e a ponte para o próximo encontro.</p></div></div>
       </div>
       <div class="card">
-        <span class="tag">Formato</span>
         <h3>Online, ao vivo e com prática</h3>
-        <p style="margin-bottom:14px">Os encontros acontecem online, duas vezes por semana (segundas e quintas-feiras, a partir das 21h), com 90 minutos cada. Entre um encontro e outro, cada pessoa pratica no próprio repositório, com revisões entre colegas.</p>
+        <p style="margin-bottom:16px">Os encontros acontecem online, duas vezes por semana (segundas e quintas-feiras, a partir das 21h), com 90 minutos cada. Entre um encontro e outro, cada pessoa pratica no próprio repositório, com revisões entre colegas.</p>
         <ul class="ticks">
           <li>Turma pequena: 15 a 25 pessoas</li>
           <li>Exercícios em evolução: cada semana usa o que a anterior produziu</li>
@@ -170,12 +169,12 @@
   <div class="wrap">
     <div class="section-head"><h2>O que você sai sabendo fazer</h2></div>
     <div class="grid cols-3">
-      <div class="card"><span class="tag">Sem 1</span><h3>Prompt engineering na prática</h3><p>Entender como a IA funciona e montar prompts com contexto, restrições, exemplos e critérios de aceite.</p></div>
-      <div class="card"><span class="tag">Sem 2</span><h3>Especificar antes de pedir</h3><p>Transformar um pedido vago em uma spec de uma página com critérios testáveis e casos de borda.</p></div>
-      <div class="card"><span class="tag">Sem 3–4</span><h3>Dirigir o agente</h3><p>Dar contexto cirúrgico, planejar antes de codar e implementar com teste primeiro, em commits pequenos.</p></div>
-      <div class="card"><span class="tag">Sem 5–6</span><h3>Revisar e depurar</h3><p>Achar defeito em código que parece pronto e consertar bug com reprodução, hipótese e prova.</p></div>
-      <div class="card"><span class="tag">Sem 7</span><h3>Refatorar com rede</h3><p>Mexer em legado sem quebrar comportamento, usando testes de caracterização e passos reversíveis.</p></div>
-      <div class="card"><span class="tag">Sempre</span><h3>Assinar o que entrega</h3><p>Transparência sobre o que a IA fez e responsabilidade sobre cada linha do PR.</p></div>
+      <div class="card"><h3>Semana 1: Prompt engineering na prática</h3><p>Entender como a IA funciona e montar prompts com contexto, restrições, exemplos e critérios de aceite.</p></div>
+      <div class="card"><h3>Semana 2: Especificar antes de pedir</h3><p>Transformar um pedido vago em uma spec de uma página com critérios testáveis e casos de borda.</p></div>
+      <div class="card"><h3>Semanas 3 e 4: Dirigir o agente</h3><p>Dar contexto cirúrgico, planejar antes de codar e implementar com teste primeiro, em commits pequenos.</p></div>
+      <div class="card"><h3>Semanas 5 e 6: Revisar e depurar</h3><p>Achar defeito em código que parece pronto e consertar bug com reprodução, hipótese e prova.</p></div>
+      <div class="card"><h3>Semana 7: Refatorar com rede</h3><p>Mexer em legado sem quebrar comportamento, usando testes de caracterização e passos reversíveis.</p></div>
+      <div class="card"><h3>Sempre: Assinar o que entrega</h3><p>Transparência sobre o que a IA fez e responsabilidade sobre cada linha do PR.</p></div>
     </div>
   </div>
 </section>
@@ -205,8 +204,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>Feito com preguiça por <a href="https://github.com/wouerner" target="_blank" rel="noopener noreferrer"><b>Wouerner</b></a> · <a href="https://www.soujunior.tech/" target="_blank" rel="noopener noreferrer">SouJunior</a> · CNPJ 32.944.459/0001-30</span>
-      <span>7 encontros · seg e qui às 21h · prática guiada</span>
+      <span>Feito com preguiça por <a href="https://github.com/wouerner" target="_blank" rel="noopener noreferrer"><b>Wouerner</b></a>, iniciativa <a href="https://www.soujunior.tech/" target="_blank" rel="noopener noreferrer">SouJunior</a> (CNPJ 32.944.459/0001-30)</span>
+      <span>7 encontros ao vivo, segundas e quintas às 21h</span>
     </div>
   </div>
 </footer>
