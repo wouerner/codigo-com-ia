@@ -9,14 +9,14 @@ WEEK_1 = {
  "objetivos": [
    "Explicar o que é prompt engineering e por que ele é comunicação técnica, não adivinhação.",
    "Descrever como um modelo de linguagem gera código: tokens, previsão, contexto e limites.",
-   "Montar um prompt com papel, tarefa única, contexto, restrições, critérios de aceite e formato de saída.",
+   "Montar um prompt com perfil de atuação, tarefa única, contexto, restrições, critérios de aceite e formato de saída.",
    "Reconhecer prompts fracos e reescrevê-los com exemplos e critérios que dá para verificar.",
  ],
  "conceitos": [
    {"t": "O que é prompt engineering", "d": "É a prática de organizar a instrução, o contexto e os exemplos para obter do modelo uma resposta útil, confiável e verificável. Envolve decidir o que pedir, o que mostrar, o que proibir, como exemplificar e em que formato a resposta deve voltar. Não existe frase secreta: existe pedido claro e iteração com verificação."},
    {"t": "Como a IA gera código", "d": "O modelo quebra o texto em pedaços chamados tokens e prevê o próximo, por probabilidade. Ele aprendeu isso lendo milhões de repositórios, então imita muito bem o estilo de programar de gente de verdade. Mas imitar não é conferir: ele não roda o seu código e não conhece o seu sistema a menos que você mostre."},
    {"t": "Contexto é o que ele vê", "d": "Tudo o que o modelo considera são as regras do projeto, o seu pedido, os arquivos anexados e o histórico da conversa. O que não está lá, ele preenche com o padrão mais comum. Na maioria das vezes o erro nasce aí: não por falta de inteligência, mas por falta de informação ou de critério."},
-   {"t": "Anatomia de um prompt que funciona", "d": "Seis blocos: papel e projeto (onde estamos), tarefa única e específica, contexto real (arquivos, trechos, logs), restrições e o que não fazer, critérios de aceite (quando está pronto) e formato da resposta (como você quer receber). Nem todo prompt precisa dos seis, mas o problema quase sempre é um bloco que faltou."},
+   {"t": "Anatomia de um prompt que funciona", "d": "Seis blocos: perfil de atuação e projeto (onde estamos), tarefa única e específica, contexto real (arquivos, trechos, logs), restrições e o que não fazer, critérios de aceite (quando está pronto) e formato da resposta (como você quer receber). Nem todo prompt precisa dos seis, mas o problema quase sempre é um bloco que faltou."},
    {"t": "Técnicas que ajudam de verdade", "d": "Few-shot: mostrar um ou dois exemplos de entrada e saída esperada. Formato estruturado: pedir lista, tabela, JSON ou diff. Decomposição: uma tarefa por pedido. Planejar antes: pedir o plano e aprovar antes do código. Estado do erro: colar a saída real, não resumir. Iteração: verificar, apontar a diferença e pedir de novo."},
    {"t": "Critérios de aceite são a prova", "d": "O prompt diz o que você quer; o critério de aceite diz como saber se veio. 'Validar bem o CSV' não é critério. 'Linha sem vírgula vai para a lista de erros com o número da linha e o arquivo vazio retorna lista vazia sem quebrar' é. Sem critério testável, o agente escolhe o padrão médio dele, e você descobre o defeito tarde."},
  ],
@@ -32,7 +32,7 @@ WEEK_1 = {
    "passos": [
      "Em um repositório novo, envie ao seu agente só a frase do cliente, sem explicação extra. Salve o código gerado como versão A e guarde o prompt usado.",
      "Leia a versão A linha por linha e liste pelo menos 3 problemas reais: suposição sobre o separador, falta de tratamento de célula vazia, validação fraca de e-mail, erro engolido. Para cada um, escreva por que ele passa despercebido.",
-     "Monte o prompt B com os seis blocos do material de apoio: papel e projeto, tarefa única, contexto, restrições inclusive o que não fazer, critérios de aceite numerados e formato da resposta. Use os exemplos do guia como referência.",
+     "Monte o prompt B com os seis blocos do material de apoio: perfil de atuação e projeto, tarefa única, contexto, restrições inclusive o que não fazer, critérios de aceite numerados e formato da resposta. Use os exemplos do guia como referência.",
      "Envie o prompt B e salve o código como versão B. Rode as duas versões com um caso normal e dois casos de borda (arquivo vazio, linha malformada).",
      "Compare: aponte três diferenças concretas e uma coisa que a versão B ainda errou ou exagerou. Em seguida, teste um ajuste fino de prompt (um exemplo a mais ou uma restrição mais clara) e diga o que mudou.",
      "Guarde os dois prompts no arquivo prompts.md, separados, com três linhas de reflexão sobre o que cada bloco acrescentou.",
