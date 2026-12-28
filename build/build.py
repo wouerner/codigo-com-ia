@@ -190,7 +190,7 @@ def build_index():
       <span class="chip">Problema</span><span style="color:var(--ink-3)">→</span>
       <span class="chip">Especificar</span><span style="color:var(--ink-3)">→</span>
       <span class="chip">Planejar com agente</span><span style="color:var(--ink-3)">→</span>
-      <span class="chip">Teste que falha</span><span style="color:var(--ink-3)">→</span>
+      <span class="chip">Teste que falha (TDD)</span><span style="color:var(--ink-3)">→</span>
       <span class="chip">Implementar em passos</span><span style="color:var(--ink-3)">→</span>
       <span class="chip">Revisar e provar</span><span style="color:var(--ink-3)">→</span>
       <span class="chip chip-solid">PR e deploy</span>
@@ -220,7 +220,7 @@ def build_index():
       <div class="timeline-row"><div class="timeline-time">Seg, 04/01 às 21h</div><div><h3><a href="semana-1.html">Encontro 1: Prompt engineering e como a IA funciona</a></h3><p>Como o modelo gera código, anatomia de um bom prompt e critérios de aceite.</p></div></div>
       <div class="timeline-row"><div class="timeline-time">Qui, 07/01 às 21h</div><div><h3><a href="semana-2.html">Encontro 2: Do pedido à especificação</a></h3><p>Transformar pedido vago em especificação testável e casos de borda.</p></div></div>
       <div class="timeline-row"><div class="timeline-time">Seg, 11/01 às 21h</div><div><h3><a href="semana-3.html">Encontro 3: Contexto é tudo</a></h3><p>Escrever AGENTS.md e entregar contexto cirúrgico para o agente.</p></div></div>
-      <div class="timeline-row"><div class="timeline-time">Qui, 14/01 às 21h</div><div><h3><a href="semana-4.html">Encontro 4: Ciclo agêntico</a></h3><p>Feature com testes antes do código e commits pequenos.</p></div></div>
+      <div class="timeline-row"><div class="timeline-time">Qui, 14/01 às 21h</div><div><h3><a href="semana-4.html">Encontro 4: Ciclo agêntico</a></h3><p>Feature com TDD (testes antes do código) e commits pequenos.</p></div></div>
       <div class="timeline-row"><div class="timeline-time">Seg, 18/01 às 21h</div><div><h3><a href="semana-5.html">Encontro 5: Revisar código de IA</a></h3><p>Encontrar dependência desnecessária, segredos e falhas de validação.</p></div></div>
       <div class="timeline-row"><div class="timeline-time">Qui, 21/01 às 21h</div><div><h3><a href="semana-6.html">Encontro 6: Debug agêntico</a></h3><p>Sair do loop quando o agente insiste no mesmo erro.</p></div></div>
       <div class="timeline-row"><div class="timeline-time">Seg, 25/01 às 21h</div><div><h3><a href="semana-7.html">Encontro 7: Manter e evoluir</a></h3><p>Refatorar código legado sem quebrar testes e fechar a trilha.</p></div></div>
@@ -261,7 +261,7 @@ def build_index():
     <div class="grid cols-3">
       <div class="card"><h3>Semana 1: Prompt engineering na prática</h3><p>Entender como a IA funciona e montar prompts com contexto, restrições, exemplos e critérios de aceite.</p></div>
       <div class="card"><h3>Semana 2: Especificar antes de pedir</h3><p>Transformar um pedido vago em uma spec de uma página com critérios testáveis e casos de borda.</p></div>
-      <div class="card"><h3>Semanas 3 e 4: Dirigir o agente</h3><p>Dar contexto cirúrgico, planejar antes de codar e implementar com teste primeiro, em commits pequenos.</p></div>
+      <div class="card"><h3>Semanas 3 e 4: Dirigir o agente</h3><p>Dar contexto cirúrgico, planejar antes de codar e implementar com TDD (teste primeiro), em commits pequenos.</p></div>
       <div class="card"><h3>Semanas 5 e 6: Revisar e depurar</h3><p>Achar defeito em código que parece pronto e consertar bug com reprodução, hipótese e prova.</p></div>
       <div class="card"><h3>Semana 7: Refatorar com rede</h3><p>Mexer em legado sem quebrar comportamento, usando testes de caracterização e passos reversíveis.</p></div>
       <div class="card"><h3>Sempre: Assinar o que entrega</h3><p>Transparência sobre o que a IA fez e responsabilidade sobre cada linha do PR.</p></div>

@@ -64,7 +64,7 @@
   <section id="conceitos" style="padding:0">
     <h2>Conceitos</h2>
     <div class="grid cols-2" style="margin-top:20px">
-      <div class="card"><span class="tag">Conceito</span><h3>Teste primeiro, agente depois</h3><p>Você escreve o teste (ou revisa o teste que o agente propôs) antes do código de produção. Assim o &#x27;pronto&#x27; deixa de ser opinião do modelo e vira uma condição objetiva: o teste passa e os antigos continuam passando.</p></div>
+      <div class="card"><span class="tag">Conceito</span><h3>TDD com agente (Red → Green → Refactor)</h3><p>Desenvolvimento Orientado a Testes (TDD) é escrever o teste que falha antes do código (Red), pedir ao agente a menor implementação para o teste passar (Green) e limpar o código mantendo tudo verde (Refactor). Com IA, o TDD faz o &#x27;pronto&#x27; deixar de ser opinião do modelo e virar uma condição objetiva.</p></div>
 <div class="card"><span class="tag">Conceito</span><h3>Passos pequenos e commits pequenos</h3><p>Uma alteração por vez: um teste, uma implementação mínima, um commit. Quando algo quebra, você sabe exatamente onde olhar. Agente que altera 12 arquivos de uma vez dificulta saber o que causou o quê.</p></div>
 <div class="card"><span class="tag">Conceito</span><h3>Verificação independente</h3><p>Rode você mesmo os testes, o lint e o app. Não aceite como prova a frase &#x27;os testes passam&#x27;. Peça o output real e confira com seus olhos.</p></div>
 <div class="card"><span class="tag">Conceito</span><h3>Loop de correção</h3><p>Agente erra, você mostra a saída do erro, ele corrige. Isso funciona duas ou três vezes. Se o mesmo erro voltar depois disso, pare: o problema é de contexto, de plano ou de requisito, não de tentativa.</p></div>
@@ -74,8 +74,8 @@
   <section id="roteiro" style="padding:0">
     <h2>Roteiro do encontro</h2>
     <div class="timeline" style="margin-top:14px">
-      <div class="timeline-row"><div class="timeline-time">0–15 min</div><div><h3>Conceito</h3><p>O ciclo completo e por que ele protege o dev júnior.</p></div></div>
-<div class="timeline-row"><div class="timeline-time">15–55 min</div><div><h3>Ao vivo</h3><p>Instrutor implementa uma feature pequena do zero: critérios, testes que falham, agente, correção, review, commit. Mostra uma vez o agente em loop e como sair.</p></div></div>
+      <div class="timeline-row"><div class="timeline-time">0–15 min</div><div><h3>Conceito</h3><p>O ciclo completo e o papel do TDD (Red, Green, Refactor) para proteger o dev júnior.</p></div></div>
+<div class="timeline-row"><div class="timeline-time">15–55 min</div><div><h3>Ao vivo</h3><p>Instrutor implementa uma feature pequena do zero em TDD: critérios, teste que falha (Red), agente implementa (Green), refatora (Refactor), review, commit. Mostra uma vez o agente em loop e como sair.</p></div></div>
 <div class="timeline-row"><div class="timeline-time">55–78 min</div><div><h3>Prática guiada</h3><p>Turma começa a feature da semana ao vivo, tirando dúvidas de ferramenta e de git.</p></div></div>
 <div class="timeline-row"><div class="timeline-time">78–90 min</div><div><h3>Fechamento</h3><p>Como saber que está pronto, dúvidas, combinados para a semana 5.</p></div></div>
     </div>
