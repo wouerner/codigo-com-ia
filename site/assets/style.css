@@ -616,6 +616,42 @@ body.slides-body {
 .deck-nav button:hover { background: var(--slide-btn-hover); }
 .progress { position: fixed; left: 0; bottom: 0; height: 4px; background: var(--slide-accent); z-index: 21; }
 
+/* Top announcement banner */
+.top-banner {
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 14px;
+  line-height: 1.4;
+}
+.top-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  padding-block: 10px;
+  text-align: center;
+}
+.top-banner strong { font-weight: 700; }
+.top-banner-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 180ms ease-out, opacity 180ms ease-out;
+}
+.top-banner-btn:hover { opacity: 0.92; transform: translateY(-1px); }
+.top-banner-btn:active { transform: translateY(0); }
+.top-banner-btn:focus-visible { outline: 2px solid var(--bg); outline-offset: 2px; }
+
 /* Responsive */
 @media (max-width: 940px) {
   .article { grid-template-columns: minmax(0, 1fr); gap: 0; }
